@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Performance hub: runs name the sensors they used (motion sensors and barometer), the shared card shows the website
+- Performance hub PDF: a readable pull chart (speed and G axes, time axis, gear shifts, end speed)
+
 ## 1.0.0-rc28
 
 - Bug fixes and performance improvements

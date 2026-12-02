@@ -251,7 +251,7 @@
         },
         {
           "q": "Can I time 0-100 km/h or 100-200 km/h on a Golf GTI / R without a GPS box?",
-          "a": "Yes. VAG Scope's Performance Hub fuses OBD vehicle speed with your phone's 100 Hz IMU sensors to time pulls and estimate power on a virtual dyno, with zero GPS permission."
+          "a": "Yes. VAG Scope's Performance Hub fuses OBD vehicle speed with your phone's 100 Hz IMU sensors to time pulls and estimate power on a virtual dyno. GPS is not used."
         },
         {
           "q": "Which adapter works fastest on a Golf 7?",
@@ -269,7 +269,7 @@
         },
         {
           "q": "Peut-on mesurer un 0-100 ou 100-200 km/h sur une Golf GTI ou R ?",
-          "a": "Oui. Le Performance Hub fusionne la vitesse lue sur la prise OBD avec les capteurs 100 Hz du téléphone pour chronométrer vos accélérations et tracer un passage au banc virtuel, sans permission GPS."
+          "a": "Oui. Le Performance Hub fusionne la vitesse lue sur la prise OBD avec les capteurs 100 Hz du téléphone pour chronométrer vos accélérations et tracer un passage au banc virtuel, sans GPS."
         },
         {
           "q": "Où est la prise OBD sur une Golf 7 ?",
@@ -1378,7 +1378,7 @@
       "en": [
         {
           "q": "Can I use Performance Hub to log 100-200 km/h on a Leon Cupra 5F?",
-          "a": "Yes. Performance Hub fuses ECU vehicle speed with 100 Hz phone IMU data for centisecond 0-100 and 100-200 km/h timing plus virtual dyno curves, with zero GPS permission."
+          "a": "Yes. Performance Hub fuses ECU vehicle speed with 100 Hz phone IMU data for centisecond 0-100 and 100-200 km/h timing plus virtual dyno curves. GPS is not used."
         },
         {
           "q": "Does the Seat Leon 5F have SFD protection?",

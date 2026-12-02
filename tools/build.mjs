@@ -568,7 +568,7 @@ ${badges}        </div>
       'Pre-purchase health check: fault codes, cross-module mileage comparison and VIN check in one signed PDF report.',
       'Full control-unit scan, advanced identification and fault clearing with automatic backup and confirmation.',
       'Searchable live data (measuring blocks / UDS DIDs), 60-second charts, CSV logging and Android Auto dashboards.',
-      'Performance Hub: 0-500 km/h timing (100 Hz OBD + phone IMU fusion), virtual dyno, JPG cards and signed PDF run sheets, without GPS permission.',
+      'Performance Hub: 0-500 km/h timing (100 Hz OBD + phone IMU fusion), virtual dyno, JPG cards and signed PDF run sheets, without GPS.',
       m.sfd
         ? 'Coding and adaptations: offline writes work on non-SFD modules; online SFD unlock for protected 2020+ modules is not supported because the app has no network permission.'
         : 'Coding, long coding, gateway installation list, adaptations, basic settings, output tests and service reset with automatic backup and read-back.',
