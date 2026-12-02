@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>0-100 timer and virtual dyno with ELM327 | VAG Scope</title>
-  <meta name="description" content="How to time 0-100, 100-200 and the quarter mile with an OBD adapter and the phone's motion sensors, what a virtual dyno can and cannot tell you.">
+  <title>Virtual dyno and 0-100 timer, OBD + phone | VAG Scope</title>
+  <meta name="description" content="A PerfExpert alternative for VW, Audi, Seat and Škoda: time 0-100 and 100-200, estimate wheel power from OBD speed and phone sensors, no GPS box.">
   <meta name="theme-color" content="#0b3f4b">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,15 +23,15 @@
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://mtmagicapps.github.io/vag-scope/guides/vag-performance-timer-virtual-dyno-elm327/">
-  <meta property="og:title" content="0-100 timer and virtual dyno with ELM327 | VAG Scope">
-  <meta property="og:description" content="How to time 0-100, 100-200 and the quarter mile with an OBD adapter and the phone's motion sensors, what a virtual dyno can and cannot tell you.">
+  <meta property="og:title" content="Virtual dyno and 0-100 timer, OBD + phone | VAG Scope">
+  <meta property="og:description" content="A PerfExpert alternative for VW, Audi, Seat and Škoda: time 0-100 and 100-200, estimate wheel power from OBD speed and phone sensors, no GPS box.">
   <meta property="og:image" content="https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope: check a used VW, Audi, Seat or Škoda before you buy">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"0-100 timing and a virtual dyno with an ELM327 and your phone","description":"How to time 0-100, 100-200 and the quarter mile with an OBD adapter and the phone's motion sensors, what a virtual dyno can and cannot tell you.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/guides/vag-performance-timer-virtual-dyno-elm327/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"0-100 timing and a virtual dyno with an ELM327 and your phone","item":"https://mtmagicapps.github.io/vag-scope/guides/vag-performance-timer-virtual-dyno-elm327/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Virtual dyno and 0-100 timer over OBD: a PerfExpert alternative","description":"A PerfExpert alternative for VW, Audi, Seat and Škoda: time 0-100 and 100-200, estimate wheel power from OBD speed and phone sensors, no GPS box.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/guides/vag-performance-timer-virtual-dyno-elm327/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Virtual dyno and 0-100 timer over OBD: a PerfExpert alternative","item":"https://mtmagicapps.github.io/vag-scope/guides/vag-performance-timer-virtual-dyno-elm327/"}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -61,24 +61,54 @@
   <main id="main">
     <article class="wrap doc guide">
       <p class="doc-back"><a href="/vag-scope/guides/">← All guides</a></p>
-      <h1>0-100 timing and a virtual dyno with an ELM327 and your phone</h1>
+      <h1>Virtual dyno and 0-100 timer over OBD: a PerfExpert alternative</h1>
       <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
-      <p class="answer">Speed read over OBD, refined by the phone's motion sensors, can time a run to about a hundredth of a second without a GPS box. A virtual dyno estimates wheel power from that speed, the car's weight and drag. It is good for comparing your own runs, and an estimate rather than a certificate.</p>
-      <h2 id="where-you-may-do-this">Where you may do this</h2>
-      <p>Only on a closed circuit, a drag strip or a road where full acceleration is legal, with the phone mounted and a passenger for anything that needs a tap. The app asks you to acknowledge this before the first run, and it never needs touching while moving.</p>
-      <h2 id="how-the-timer-works">How the timer works</h2>
-      <p>The car's own speed, read from the engine unit over OBD, arrives roughly ten to twenty-five times a second on a good BLE adapter. That is too coarse on its own for a hundredth of a second. Between two readings the app uses the phone's accelerometer and gyroscope at 100 Hz, anchored to the OBD values, so the run is worked out finely and the start is found to the moment the car actually moved. The barometer of the phone, where it has one, gives the road's slope and the density altitude. GPS is not used.</p>
-      <p>That gives you 0-100, 100-200, the quarter mile, braking distances and any range you choose. The cockpit asks which pull you want first, and records only that pull and the splits inside it.</p>
-      <h2 id="keeping-a-fair-comparison">Keeping a fair comparison</h2>
-      <p>Three things spoil comparisons. Slope: a downhill of more than one percent marks the run invalid. Weather and heat soak: the run stores the intake temperature before and after. Rollout: drag strips subtract the first foot, which makes times look quicker, so any run with rollout enabled says so everywhere it appears.</p>
-      <p>Oil, coolant and gearbox temperatures are shown before launch. A cold engine or a hot-soaked gearbox is a reason to wait, and the app shows it plainly.</p>
-      <h2 id="what-the-virtual-dyno-can-tell-you">What the virtual dyno can tell you</h2>
-      <p>During a full-throttle pull in one gear, acceleration, weight, aerodynamic drag, rolling resistance, gear and slope give the power at the wheels. Enter the weight with driver and fuel; a figure from a vehicle inspection report is best. Use the same gear, the same road and a warm engine each time.</p>
-      <p>The result is repeatable for the same car on the same road, and it is suited to before-and-after comparison. It is an estimate of wheel power, so do not compare it directly with a crank figure from a brochure or with another car on another road. The crank estimate the app shows assumes a drivetrain loss and is labelled as such.</p>
-      <h2 id="sharing-a-result">Sharing a result</h2>
-      <p>You can share a dark picture card for a forum, or a signed PDF with the car's VIN, the splits or the curve and the sensors that took part. A signature shows that the file has not changed since it was made. It does not prove the road was flat or the weight right, so put those numbers next to it.</p>
-      <h2 id="try-it-without-a-car">Try it without a car</h2>
-      <p>The demo RS6 C6 is a fictional 1,300 hp car for looking at the screens, and the demo S3, A1 and ID.4 show how pulls differ. Choose a pull, and the app plays a simulated run in real time. The <a href="/vag-scope/guides/vag-live-data-logging-boost-fuel/">live data guide</a> shows how to watch boost and temperatures on your own car.</p>
+      <p class="answer">VAG Scope times 0-100, 100-200 and the quarter mile and estimates wheel power on VW, Audi, Seat and Škoda cars, using the car's own speed over an ELM327 adapter and the phone's 100 Hz motion sensors. Unlike PerfExpert, which needs no adapter, it reads the car, so it also logs oil, coolant, gearbox and intake temperatures.</p>
+      <h2 id="what-is-a-virtual-dyno">What is a virtual dyno?</h2>
+      <p>A virtual dyno works out power from how hard the car accelerates. Speed over time gives acceleration. Acceleration, total weight, aerodynamic drag, rolling resistance and road slope give the force at the wheels, and force times speed is power. Nothing is bolted to the car and no rollers are involved.</p>
+      <p>It answers one question well: did this change make my car faster than it was last week, on the same road? It answers &quot;what would a chassis dyno print?&quot; less well, because weight, slope, wind and tyres all enter the sum.</p>
+      <h2 id="perfexpert-alternative-how-the-approaches-differ">PerfExpert alternative: how the approaches differ</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col"></th><th scope="col">VAG Scope</th><th scope="col">PerfExpert</th><th scope="col">GPS timing box</th><th scope="col">Chassis dyno</th></tr></thead>
+        <tbody>
+          <tr><td data-label="">Speed source</td><td data-label="VAG Scope">car's control unit over OBD, refined at 100 Hz</td><td data-label="PerfExpert">phone sensors</td><td data-label="GPS timing box">GPS receiver</td><td data-label="Chassis dyno">rollers</td></tr>
+          <tr><td data-label="">Hardware</td><td data-label="VAG Scope">open ELM327 adapter</td><td data-label="PerfExpert">none, external GPS optional</td><td data-label="GPS timing box">the box</td><td data-label="Chassis dyno">workshop</td></tr>
+          <tr><td data-label="">Power and torque curve</td><td data-label="VAG Scope">yes, wheel power with a crank estimate</td><td data-label="PerfExpert">yes</td><td data-label="GPS timing box">depends on the app</td><td data-label="Chassis dyno">yes</td></tr>
+          <tr><td data-label="">Engine data during the run</td><td data-label="VAG Scope">oil, coolant, gearbox, intake, RPM, boost</td><td data-label="PerfExpert">no link to the car</td><td data-label="GPS timing box">no</td><td data-label="Chassis dyno">depends</td></tr>
+          <tr><td data-label="">Cars</td><td data-label="VAG Scope">VW, Audi, Seat, Škoda, Cupra</td><td data-label="PerfExpert">any</td><td data-label="GPS timing box">any</td><td data-label="Chassis dyno">any</td></tr>
+          <tr><td data-label="">Also does</td><td data-label="VAG Scope">fault codes, live data, coding, mileage and VIN checks</td><td data-label="PerfExpert">performance only</td><td data-label="GPS timing box">timing</td><td data-label="Chassis dyno">power only</td></tr>
+          <tr><td data-label="">Price seen</td><td data-label="VAG Scope">one payment, €11.99 in France</td><td data-label="PerfExpert">€14.99 on Google Play in France, with in-app purchases</td><td data-label="GPS timing box">separate hardware</td><td data-label="Chassis dyno">per session</td></tr>
+        </tbody>
+      </table></div>
+      <p>PerfExpert details are from its Google Play listing on 2 December 2026, where its developer states a 2% deviation from a chassis dyno. We have not tested it against VAG Scope and make no accuracy claim about it. If you drive another make, or do not want an adapter, it is the more natural choice. If you drive a VW-group car and already own an adapter, the car can tell you more than the phone alone.</p>
+      <h2 id="how-does-it-time-0-100-without-gps">How does it time 0-100 without GPS?</h2>
+      <p>A good BLE adapter returns the car's speed about ten to twenty-five times a second, which is too coarse for hundredths on its own. Between readings, VAG Scope integrates the accelerometer and gyroscope at 100 Hz and anchors the result to each OBD value. It walks back to the moment the car really moved, so a slow first reading does not flatter the time. The phone's barometer, when it has one, supplies slope and density altitude. GPS is not used and the app never asks for your location.</p>
+      <p>The run sheet shows speed and longitudinal G against time, the gear shifts, every split, and the uncertainty.</p>
+      <h2 id="how-accurate-is-it">How accurate is it?</h2>
+      <p>Treat the figure as repeatable rather than absolute. Our design target is 2% between back-to-back pulls on the same road, and 3 to 5% of a chassis dyno when weight, drag and slope are entered correctly. Those are targets of the method, not a certificate for your car.</p>
+      <p>Three things decide whether you get close. Enter the real weight with driver and fuel; some vehicle inspection reports print a measured one. Use one gear for the whole pull, normally third, or fourth on very powerful cars. Keep the road flat: a run with more than one percent of downhill is marked invalid and left out of your personal bests.</p>
+      <h2 id="getting-a-pull-you-can-trust">Getting a pull you can trust</h2>
+      <ol>
+        <li>Use a closed track, a drag strip or a road where full acceleration is legal, with the phone fixed.</li>
+        <li>Warm the engine and gearbox; the app shows their temperatures before you go.</li>
+        <li>Enter weight once per car; they are stored by VIN.</li>
+        <li>Choose the pull before you set off. The app records only that pull.</li>
+        <li>Repeat in the same gear, in the same direction, three times, and compare the middle result.</li>
+        <li>Keep the PDF: it holds the VIN, the curve, the temperatures before and after, and the sensors used.</li>
+      </ol>
+      <h2 id="sharing-the-result">Sharing the result</h2>
+      <p>The dark picture card is for a forum or a chat. The PDF is signed, so a reader can tell whether the file was changed after export. A signature does not prove the road was flat or the weight right, which is why those figures are printed next to the result.</p>
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+      <h3 id="can-i-use-it-without-an-adapter">Can I use it without an adapter?</h3>
+      <p>Not for a real car. The speed comes from the car, so an ELM327 adapter is needed. The <a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">adapter guide</a> lists two that were tested. Without one, four demo cars play simulated pulls.</p>
+      <h3 id="does-a-virtual-dyno-show-crank-horsepower">Does a virtual dyno show crank horsepower?</h3>
+      <p>It measures wheel power. A crank estimate adds an assumed drivetrain loss for the layout, such as front-wheel drive or quattro, and is labelled as an estimate.</p>
+      <h3 id="can-i-compare-two-runs">Can I compare two runs?</h3>
+      <p>Yes. Set one run as the ghost and the other is drawn over it, with the time gained or lost along the run.</p>
+      <h3 id="which-cars-work">Which cars work?</h3>
+      <p>VW, Audi, Seat, Škoda and Cupra cars on TP 2.0 or UDS. Look yours up in the <a href="/vag-scope/models/">compatible models</a>.</p>
+      <h3 id="is-it-legal-to-use-on-the-road">Is it legal to use on the road?</h3>
+      <p>Full acceleration has to be legal and safe where you do it. Use a closed course. The app asks you to confirm this before the first pull and needs no touch while moving.</p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Related guides</h2>
         <ul class="guide-list">
