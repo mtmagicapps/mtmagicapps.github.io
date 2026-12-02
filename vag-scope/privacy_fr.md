@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-Date d'effet : 14 novembre 2026 · Application : VAG Scope · Développeur : VAG Scope developer · Contact : via la page de l'application sur Google Play
+Date d'effet : 2 décembre 2026 · Application : VAG Scope · Développeur : VAG Scope developer · Contact : via la page de l'application sur Google Play
 
 ## En bref
 
@@ -9,11 +9,11 @@ VAG Scope ne collecte, n'envoie ni ne vend aucune donnée. L'application n'a pas
 ## Ce que l'application lit
 
 - **Dans votre voiture**, par votre adaptateur OBD-II : valeurs de mesure, codes défauts, données d'environnement (freeze frames), identification des calculateurs, compteurs kilométriques et numéro d'identification du véhicule (VIN).
-- **Sur votre téléphone** : le nom et l'adresse Bluetooth de l'adaptateur choisi, et les procédures de diagnostic que vous choisissez vous-même.
+- **Sur votre téléphone** : le nom et l'adresse Bluetooth de l'adaptateur choisi, et les procédures de diagnostic que vous choisissez vous-même. Pendant une mesure du Hub performance, aussi les capteurs de mouvement du téléphone et, s'il en a un, son capteur de pression (pression de l'air) ; votre position n'est pas utilisée.
 
 ## Ce qui est enregistré sur votre téléphone
 
-Réglages, dernier adaptateur utilisé, groupes et noms choisis, tableaux de bord, procédures et leurs rapports, enregistrements (CSV), sauvegardes des défauts faites avant un effacement et valeurs précédentes enregistrées avant un codage, une adaptation ou une remise à zéro de l'entretien, journal des modifications envoyées à la voiture, journal du protocole, et vos contrôles kilométriques et contrôles du VIN enregistrés. Ces données sont dans le stockage privé de l'application, exclues des sauvegardes Android dans le cloud et des transferts d'appareil, et supprimées quand vous désinstallez l'application ou effacez ses données. Plusieurs écrans permettent aussi de les supprimer.
+Réglages, dernier adaptateur utilisé, groupes et noms choisis, tableaux de bord, procédures et leurs rapports, enregistrements (CSV), sauvegardes des défauts faites avant un effacement et valeurs précédentes enregistrées avant un codage, une adaptation ou une remise à zéro de l'entretien, journal des modifications envoyées à la voiture, journal du protocole, vos contrôles kilométriques, contrôles du VIN et bilans de santé enregistrés, ainsi que vos essais du Hub performance (avec le VIN de la voiture, les mesures des capteurs et de la voiture pendant l'essai, l'étiquette et les notes que vous ajoutez) et ses réglages. Ces données sont dans le stockage privé de l'application, exclues des sauvegardes Android dans le cloud et des transferts d'appareil, et supprimées quand vous désinstallez l'application ou effacez ses données. Plusieurs écrans permettent aussi de les supprimer.
 
 ## Quand des données quittent votre téléphone
 
@@ -29,6 +29,7 @@ Certains de ces liens sont des liens de parrainage. Si vous achetez via l'un d'e
 
 - **Bluetooth (appareils à proximité)** : pour trouver votre adaptateur OBD-II et communiquer avec lui.
 - **Localisation (Android 11 et versions antérieures uniquement)** : Android l'exige pour rechercher les adaptateurs Bluetooth Low Energy. L'application ne lit jamais votre position.
+- **Mouvements (iPhone)** : iOS la demande avant d'utiliser le capteur de pression dans le Hub performance.
 - **Notifications et service de premier plan** : pour garder l'adaptateur connecté pendant l'affichage sur Android Auto.
 
 ## Achat

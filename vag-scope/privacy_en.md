@@ -1,6 +1,6 @@
 # Privacy policy
 
-Effective date: 14 November 2026 · App: VAG Scope · Developer: VAG Scope developer · Contact: through the Google Play store page
+Effective date: 2 December 2026 · App: VAG Scope · Developer: VAG Scope developer · Contact: through the Google Play store page
 
 ## In short
 
@@ -9,11 +9,11 @@ VAG Scope does not collect, send or sell any data. The app has no internet permi
 ## What the app reads
 
 - **From your car**, through your OBD-II adapter: measuring values, fault codes, freeze-frame data, control-unit identification, distance counters and the vehicle identification number (VIN).
-- **From your phone**: the Bluetooth name and address of the adapter you choose, and diagnostic procedures you pick yourself.
+- **From your phone**: the Bluetooth name and address of the adapter you choose, and diagnostic procedures you pick yourself. While a Performance hub measurement is open, also the phone's motion sensors and, where it has one, its pressure sensor (air pressure); your position is not used.
 
 ## What is stored on your phone
 
-Settings, the last adapter used, the groups and names you chose, dashboards, procedures and their run reports, recordings (CSV), fault backups made before clearing and the previous values saved before a coding, an adaptation or a service reset, the journal of changes sent to the car, the protocol log, and your saved mileage and VIN checks. This data is kept in the app's private storage, is excluded from Android cloud backups and device transfer, and is deleted when you uninstall the app or clear its data. Several screens also let you delete it.
+Settings, the last adapter used, the groups and names you chose, dashboards, procedures and their run reports, recordings (CSV), fault backups made before clearing and the previous values saved before a coding, an adaptation or a service reset, the journal of changes sent to the car, the protocol log, your saved mileage, VIN and health checks, and your Performance hub runs (with the car's VIN, the sensor and car readings of the run, and the tag and notes you add) and settings. This data is kept in the app's private storage, is excluded from Android cloud backups and device transfer, and is deleted when you uninstall the app or clear its data. Several screens also let you delete it.
 
 ## When data leaves your phone
 
@@ -29,6 +29,7 @@ Some of these links are referral links. If you buy through one, the developer ma
 
 - **Bluetooth (nearby devices)**: to find and talk to your OBD-II adapter.
 - **Location (Android 11 and older only)**: Android requires it to scan for Bluetooth Low Energy adapters. The app never reads your location.
+- **Motion (iPhone)**: iOS asks for it before the pressure sensor is used in the Performance hub.
 - **Notifications and foreground service**: to keep the adapter connected while values are shown on Android Auto.
 
 ## Purchase

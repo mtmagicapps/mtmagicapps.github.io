@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.0-rc28
+
+- Bug fixes and performance improvements
+
+## 1.0.0-rc27
+
+- Performance hub: UI fixes
+- Fix bug preventing Android Auto from displaying values in some cases
+
 ## 1.0.0-rc26
 
 - Fix small UI and UX bugs
