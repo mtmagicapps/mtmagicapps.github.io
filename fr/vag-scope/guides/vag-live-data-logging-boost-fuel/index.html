@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mesures en direct VW et Audi sur téléphone | VAG Scope</title>
-  <meta name="description" content="Lire blocs de mesures et identifiants, trouver la bonne valeur par son nom, la suivre une minute sur un graphique, l'enregistrer et en faire un test.">
+  <meta name="description" content="Lire la pression de turbo, la pression d'essence ou la température de boîte sur VW, Audi, Seat, Škoda : trouver le bon bloc, tracer, enregistrer en CSV.">
   <meta name="theme-color" content="#0b3f4b">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
@@ -24,14 +24,14 @@
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://mtmagicapps.github.io/fr/vag-scope/guides/vag-live-data-logging-boost-fuel/">
   <meta property="og:title" content="Mesures en direct VW et Audi sur téléphone | VAG Scope">
-  <meta property="og:description" content="Lire blocs de mesures et identifiants, trouver la bonne valeur par son nom, la suivre une minute sur un graphique, l'enregistrer et en faire un test.">
+  <meta property="og:description" content="Lire la pression de turbo, la pression d'essence ou la température de boîte sur VW, Audi, Seat, Škoda : trouver le bon bloc, tracer, enregistrer en CSV.">
   <meta property="og:image" content="https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope : vérifiez une VW, Audi, Seat ou Škoda d’occasion avant de l’acheter">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Mesures en direct VW et Audi : pressions, CSV, tests guidés","description":"Lire blocs de mesures et identifiants, trouver la bonne valeur par son nom, la suivre une minute sur un graphique, l'enregistrer et en faire un test.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/vag-live-data-logging-boost-fuel/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Mesures en direct VW et Audi : pressions, CSV, tests guidés","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/vag-live-data-logging-boost-fuel/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Mesures en direct VW et Audi : turbo, essence, boîte, sur téléphone","description":"Lire la pression de turbo, la pression d'essence ou la température de boîte sur VW, Audi, Seat, Škoda : trouver le bon bloc, tracer, enregistrer en CSV.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/vag-live-data-logging-boost-fuel/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Mesures en direct VW et Audi : turbo, essence, boîte, sur téléphone","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/vag-live-data-logging-boost-fuel/"}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -61,30 +61,38 @@
   <main id="main">
     <article class="wrap doc guide">
       <p class="doc-back"><a href="/fr/vag-scope/guides/">← Tous les guides</a></p>
-      <h1>Mesures en direct VW et Audi : pressions, CSV, tests guidés</h1>
+      <h1>Mesures en direct VW et Audi : turbo, essence, boîte, sur téléphone</h1>
       <p class="guide-meta">Mis à jour le <time datetime="2026-12-02">2 décembre 2026</time></p>
-      <p class="answer">Sur les voitures du groupe VW, les mesures arrivent en blocs (TP 2.0, environ 2004-2010) ou par identifiants (UDS, environ 2012 et après). Cherchez la valeur par son nom, suivez-la sur un graphique en reproduisant le défaut, enregistrez-la en CSV, et pour une réponse reproductible lancez une procédure guidée.</p>
-      <h2 id="deux-familles-de-mesures">Deux familles de mesures</h2>
-      <p>Les calculateurs TP 2.0 rangent leurs valeurs dans des blocs numérotés, de quatre ou huit valeurs au plus. Sur un moteur turbo un peu ancien, le groupe 115 est celui où l'on va chercher la suralimentation. Les calculateurs UDS n'ont pas de groupes : chaque valeur porte un identifiant de quatre caractères, comme <code>F40C</code> pour le régime. Une voiture qui mélange les deux protocoles demande les deux, unité par unité.</p>
-      <p>Pas besoin de connaître les numéros. La recherche de VAG Scope porte à la fois sur les numéros de bloc, les noms de valeur et les codes de pièce, sans se soucier des majuscules ni des accents : tapez « suralimentation » ou « rail », le champ sort si les libellés le connaissent.</p>
-      <h2 id="bien-regarder-une-valeur">Bien regarder une valeur</h2>
-      <p>Un seul chiffre au ralenti ne prouve pas grand-chose. Prenez la valeur réelle et la valeur de consigne de la même grandeur, par exemple suralimentation réelle et consigne, mettez-les sur le même écran et regardez l'écart en reproduisant le défaut. Le graphique garde les soixante dernières secondes : arrêtez-vous pour regarder plutôt que de lire en roulant. Minimum et maximum restent sur la tuile.</p>
-      <p>Le nombre de groupes ouverts compte. Chacun prend du temps sur le bus : quatre valeurs bien choisies se rafraîchissent bien plus vite que neuf. Quand il faut de la vitesse, fermez le reste.</p>
-      <h2 id="enregistrer-en-csv">Enregistrer en CSV</h2>
-      <p>L'enregistrement écrit chaque lecture avec son heure, dans un fichier que n'importe quel tableur ouvre. C'est le format à donner sur un forum ou à un mécano, avec la voiture, le code moteur et le boîtier, car le même chiffre ne veut pas dire la même chose d'un moteur à l'autre.</p>
-      <h2 id="les-tableaux-de-bord-sur-l-ecran-de-la-voiture">Les tableaux de bord sur l'écran de la voiture</h2>
-      <p>Composez un tableau avec les quelques valeurs utiles, donnez à chacune ses seuils d'alerte, et il peut s'afficher sur Android Auto avec quatre valeurs au plus. Préparez-le à l'arrêt. En roulant, c'est pour un coup d'œil, jamais pour toucher.</p>
-      <h2 id="des-tests-guides-plutot-que-des-suppositions">Des tests guidés plutôt que des suppositions</h2>
-      <p>Une procédure est un petit fichier texte en lecture seule, d'extension <code>.vsp</code>, qui dit quoi faire, attend les conditions, mesure sur une fenêtre et compare à une limite. Deux sont livrées avec l'appli. L'une contrôle la pompe à essence basse pression d'une RS6 C6 par une accélération en deuxième, avec au moins 3,5 bar attendus. L'autre contrôle le convertisseur DC/DC 12 V des MEB comme l'ID.4, dont l'alimentation en mode READY doit rester à 13,0 V au moins.</p>
-      <p>Vous pouvez écrire la vôtre, ou demander à une IA d'en préparer une avec l'aide que l'appli partage, puis la relire avant de la lancer. Une procédure ne fait que lire. Elle ne peut pas écrire dans la voiture, et le rapport garde ensemble le graphique, le tableau des valeurs et le verdict.</p>
-      <h2 id="quand-les-chiffres-paraissent-faux">Quand les chiffres paraissent faux</h2>
-      <p>Regardez d'abord la tension de la batterie, puis l'unité, puis si le bloc correspond à la référence de votre calculateur. Une valeur qui ne bouge pas quand elle devrait est aussi intéressante qu'une valeur hors plage, mais elle peut aussi signifier que le groupe n'est pas utilisé sur votre moteur. Le <a href="/fr/vag-scope/guides/best-elm327-adapter-vw-audi/">guide des adaptateurs</a> aide si les lectures décrochent, et celui des <a href="/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/">codes défaut</a> dit ce que les défauts mémorisés ajoutent.</p>
+      <p class="answer">Connectez-vous au calculateur, cherchez la valeur par son nom (« turbo », « rail », « boîte »), mettez la valeur réelle à côté de la consigne et roulez. L'appli trace la dernière minute et enregistre en CSV. Sur les 2004-2010, ce sont des blocs de mesures ; ensuite, des identifiants UDS.</p>
+      <h2 id="ou-trouver-la-pression-de-turbo">Où trouver la pression de turbo ?</h2>
+      <p>Sur beaucoup de moteurs d'avant 2010, dans le groupe 115 du calculateur 01 : régime, charge, pression demandée, pression réelle. Sur les voitures plus récentes, il n'y a plus de groupes, chaque valeur a un identifiant à quatre caractères (<code>F40C</code> pour le régime, par exemple). Inutile de les retenir : la recherche accepte le nom de la valeur, le numéro de bloc ou le repère du composant (N75, G31).</p>
+      <h2 id="comparer-la-consigne-et-la-mesure">Comparer la consigne et la mesure</h2>
+      <p>Un chiffre isolé au ralenti ne sert pas à grand-chose. Affichez pression demandée et pression mesurée ensemble, puis faites une montée en charge. Si la mesure traîne derrière la consigne, cherchez la fuite de durite, la N75 ou la wastegate avant d'accuser le turbo. Même logique pour le rail : consigne et réelle.</p>
+      <p>N'ouvrez pas neuf groupes si vous en regardez deux. Chaque groupe prend du temps sur le bus, et une courbe à deux points par seconde ne montre pas un à-coup.</p>
+      <h2 id="enregistrer-un-log-exploitable">Enregistrer un log exploitable</h2>
+      <p>« Enregistrer en CSV » sort un fichier avec l'heure de chaque mesure. Avant de le poster sur un forum, précisez le code moteur, le rapport, l'adaptateur et les conditions. Une pleine charge en troisième de 2 000 tr/min à la zone rouge vaut mieux que cinq minutes de ville.</p>
+      <h2 id="afficher-les-valeurs-sur-android-auto">Afficher les valeurs sur Android Auto</h2>
+      <p>Un tableau de bord peut s'afficher sur l'écran de la voiture, avec quatre valeurs et leurs seuils d'alerte. Préparez-le à l'arrêt et ne touchez plus au téléphone.</p>
+      <h2 id="les-procedures-le-test-qui-conclut-tout-seul">Les procédures : le test qui conclut tout seul</h2>
+      <p>Une procédure <code>.vsp</code> lit les valeurs, attend les bonnes conditions, mesure et donne un verdict. Deux sont fournies :</p>
+      <ul>
+        <li>pompe basse pression de la RS6 C6 : pleine charge en deuxième, il faut au moins 3,5 bar ;</li>
+        <li>convertisseur DC/DC des MEB (ID.3, ID.4) : le réseau 12 V doit rester à 13,0 V ou plus en mode READY.</li>
+      </ul>
+      <p>Elles ne font que lire. On peut en écrire soi-même dans un simple fichier texte ; l'appli fournit de quoi le faire rédiger par une IA, à relire avant de lancer.</p>
+      <h2 id="questions-frequentes">Questions fréquentes</h2>
+      <h3 id="quel-adaptateur-pour-enregistrer-vite">Quel adaptateur pour enregistrer vite ?</h3>
+      <p>Un BLE rapide, type vLinker MC+. Les <a href="/fr/vag-scope/guides/best-elm327-adapter-vw-audi/">différences sont détaillées ici</a>.</p>
+      <h3 id="pourquoi-une-valeur-reste-t-elle-a-zero">Pourquoi une valeur reste-t-elle à zéro ?</h3>
+      <p>Soit le groupe n'est pas utilisé par votre moteur, soit le capteur ne répond plus. Vérifiez les <a href="/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/">défauts du calculateur</a> avant de conclure.</p>
+      <h3 id="peut-on-mesurer-un-0-100-avec-ca">Peut-on mesurer un 0-100 avec ça ?</h3>
+      <p>Pas avec les blocs, trop lents. C'est le rôle du <a href="/fr/vag-scope/guides/vag-performance-timer-virtual-dyno-elm327/">chrono et du banc virtuel</a>.</p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Autres guides utiles</h2>
         <ul class="guide-list">
-          <li><a href="/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/"><h3>Lire les codes défaut VW et Audi et leur contexte</h3><p>Lire les défauts de tous les calculateurs VAG, comprendre leur contexte, savoir où chercher d'abord, et pourquoi effacer un défaut ne répare rien.</p></a></li>
-          <li><a href="/fr/vag-scope/guides/reset-service-interval-vw-audi-phone/"><h3>Remettre à zéro l'entretien d'une VW ou d'une Audi avec un téléphone</h3><p>Remettre à zéro vidange et révision sur une voiture du groupe VW avec un téléphone et un ELM327 : choisir, vérifier la batterie, confirmer et relire.</p></a></li>
-          <li><a href="/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"><h3>SFD sur les VW, Audi, Seat et Škoda 2020+ : ce qui marche hors ligne</h3><p>Ce que protègent SFD et SFD2 sur Golf 8, Octavia 4, A3 8Y, ID.3 et ID.4, ce qu'un outil hors ligne peut encore lire, et ce qui exige internet.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/"><h3>Codes défaut VW et Audi : les lire et savoir où chercher</h3><p>Lire les codes défaut VW, Audi, Seat, Škoda sur tous les calculateurs, comprendre le kilométrage et les valeurs enregistrés, et quand effacer.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/reset-service-interval-vw-audi-phone/"><h3>Remise à zéro vidange VW et Audi avec un téléphone et un ELM327</h3><p>Remettre à zéro la vidange ou la révision d'une VW, Audi, Seat ou Škoda au téléphone : étapes, intervalle fixe ou long life, et que faire si ça refuse.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"><h3>SFD sur Golf 8, A3 8Y, Octavia 4, ID.3 : que peut-on encore faire ?</h3><p>SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : ce que le verrou bloque, ce qui se lit encore hors ligne et comment s'en rendre compte.</p></a></li>
         </ul>
       </section>
       <aside class="guide-cta" aria-labelledby="guide-cta-h">

@@ -19,7 +19,7 @@
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/models/vw-id4/">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/models/vw-id4/">
   <meta property="og:type" content="article">
-  <meta property="article:modified_time" content="2026-11-24">
+  <meta property="article:modified_time" content="2026-12-02">
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://mtmagicapps.github.io/vag-scope/models/vw-id4/">
@@ -30,7 +30,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope: check a used VW, Audi, Seat or Škoda before you buy">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Volkswagen ID.4 (2021-)","description":"VAG Scope on the VW ID.4 (MEB, 2021+): 29-bit CAN UDS EV diagnostics, 12 V DC/DC converter check, built-in demo car, live data and SFD boundary.","inLanguage":"en","datePublished":"2026-11-24","dateModified":"2026-11-24","url":"https://mtmagicapps.github.io/vag-scope/models/vw-id4/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"Car","name":"Volkswagen ID.4","brand":{"@type":"Brand","name":"Volkswagen"},"vehicleModelDate":"2021-"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Volkswagen ID.4 (2021-)","description":"VAG Scope on the VW ID.4 (MEB, 2021+): 29-bit CAN UDS EV diagnostics, 12 V DC/DC converter check, built-in demo car, live data and SFD boundary.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/models/vw-id4/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"Car","name":"Volkswagen ID.4","brand":{"@type":"Brand","name":"Volkswagen"},"vehicleModelDate":"2021-"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Compatible models","item":"https://mtmagicapps.github.io/vag-scope/models/"},{"@type":"ListItem","position":3,"name":"Volkswagen ID.4 (2021-)","item":"https://mtmagicapps.github.io/vag-scope/models/vw-id4/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I test VAG Scope's ID.4 support before buying an adapter?","acceptedAnswer":{"@type":"Answer","text":"Yes. A 2023 VW ID.4 GTX is built right into the home screen as a demo car, including 29-bit UDS control units and the 12 V DC/DC converter procedure."}},{"@type":"Question","name":"Why doesn't VAG Scope code SFD-locked modules on the ID.4?","acceptedAnswer":{"@type":"Answer","text":"MEB cars protect write access with SFD/SFD2, which requires an online manufacturer server token. VAG Scope deliberately has zero internet permission, so it stays 100% offline and read-focused on SFD units."}},{"@type":"Question","name":"Does an ELM327 adapter work on an electric VW ID.4?","acceptedAnswer":{"@type":"Answer","text":"Yes, provided the adapter handles 29-bit CAN extended addressing cleanly. A vLinker MC+ or vGate iCar Pro 2S is tested and recommended."}},{"@type":"Question","name":"Does this also apply to the VW ID.3, Škoda Enyaq and Audi Q4 e-tron?","acceptedAnswer":{"@type":"Answer","text":"Yes. They share the same MEB 29-bit CAN UDS architecture and 4-hex module addressing."}}]}</script>
   <!-- /build:head -->
@@ -63,7 +63,7 @@
     <article class="wrap doc model-page">
       <p class="doc-back"><a href="/vag-scope/models/">← All compatible models</a></p>
       <h1>Volkswagen ID.4 (E2 / E21, 2021-)</h1>
-      <p class="guide-meta">Updated <time datetime="2026-11-24">24 November 2026</time></p>
+      <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
       <p class="answer">Yes for EV diagnostics, live data and pre-purchase checks: VAG Scope supports the Volkswagen ID.4 (MEB, 2021+) over 29-bit CAN UDS with 4-hex module addresses and includes a built-in 2023 ID.4 GTX demo car. Because MEB modules use SFD/SFD2 write protection, offline reading and guided procedures work while online SFD write unlock is not supported.</p>
       <h2>Technical overview</h2>
       <div class="table-wrap"><table>
@@ -106,6 +106,8 @@
         <details data-faq><summary>Does an ELM327 adapter work on an electric VW ID.4?</summary><p>Yes, provided the adapter handles 29-bit CAN extended addressing cleanly. A vLinker MC+ or vGate iCar Pro 2S is tested and recommended.</p></details>
         <details data-faq><summary>Does this also apply to the VW ID.3, Škoda Enyaq and Audi Q4 e-tron?</summary><p>Yes. They share the same MEB 29-bit CAN UDS architecture and 4-hex module addressing.</p></details>
       </div>
+      <h2>Same-platform siblings (MEB)</h2>
+      <p class="peer-links"><a href="/vag-scope/models/vw-id3/">Volkswagen ID.3 (2020-)</a></p>
       <h2>Other models from Volkswagen</h2>
       <p class="peer-links"><a href="/vag-scope/models/vw-golf-5/">Volkswagen Golf 5 (2004-2008)</a> · <a href="/vag-scope/models/vw-golf-6/">Volkswagen Golf 6 (2009-2012)</a> · <a href="/vag-scope/models/vw-golf-7/">Volkswagen Golf 7 (2013-2020)</a> · <a href="/vag-scope/models/vw-golf-8/">Volkswagen Golf 8 (2020-)</a> · <a href="/vag-scope/models/vw-passat-b8/">Volkswagen Passat B8 (2015-2023)</a></p>
       <h2>Helpful guides for this car</h2>

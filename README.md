@@ -45,11 +45,12 @@ already printed in reports keep working.
   end of each, article structured data and sitemap dates. Titles stop at 70 characters, descriptions at 160.
 - Models: `vag-scope/models.json` lists the compatible generations (brand, model, years, chassis codes, platform,
   protocol, SFD note, OBD port, mileage reality, checkpoints, FAQs, EN/FR texts). The build writes the hub
-  `/vag-scope/models/` (protocol table, `ItemList` and `FAQPage` data) and a page per entry with `page: true` at
-  `/vag-scope/models/<slug>/`; entries with `page: false` stay in the hub and link to a sibling page.
+  `/vag-scope/models/` (protocol table, `ItemList` and `FAQPage` data) and a page per entry at
+  `/vag-scope/models/<slug>/` (`page: true`); every entry has one: the QR page's finder links
+  each car to its own page, and the audit fails on a car without one.
   `assets/models.js` is the hub's offline brand and search filter (the static list works without it).
 - `index.html`, `vag-scope/index.html`: the pages. `vag-scope/check/`: landing page for the QR code on shared reports.
-  `llms.txt` also lists the flagship model pages.
+  `llms.txt` also lists the model pages.
 - `assets/site.css`: styles. `assets/site.js`: car-screen carousel and mailto contact form; `assets/models.js`: the
   models hub filter (the EN/FR choice is
   remembered by a small script the build writes inline in each page's `<head>`).

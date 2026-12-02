@@ -63,58 +63,57 @@
       <p class="doc-back"><a href="/fr/vag-scope/guides/">← Tous les guides</a></p>
       <h1>Banc virtuel et chrono 0-100 OBD : alternative à PerfExpert</h1>
       <p class="guide-meta">Mis à jour le <time datetime="2026-12-02">2 décembre 2026</time></p>
-      <p class="answer">VAG Scope chronomètre 0-100, 100-200 et 400 m et estime la puissance aux roues des VW, Audi, Seat et Škoda, avec la vitesse de la voiture lue par un ELM327 et les capteurs 100 Hz du téléphone. À la différence de PerfExpert, qui se passe de boîtier, elle lit la voiture et note donc aussi les températures d'huile, d'eau, de boîte et d'admission.</p>
+      <p class="answer">VAG Scope chronomètre le 0-100, le 100-200 et le 400 m, et calcule la puissance aux roues à partir de la vitesse lue à la prise OBD et des capteurs du téléphone à 100 Hz. PerfExpert travaille avec le téléphone seul ; VAG Scope lit la voiture et relève en plus les températures d'huile, d'eau, de boîte et d'admission.</p>
       <h2 id="qu-est-ce-qu-un-banc-virtuel">Qu'est-ce qu'un banc virtuel ?</h2>
-      <p>Un banc virtuel déduit la puissance de l'accélération. La vitesse dans le temps donne l'accélération. Avec le poids total, la traînée, la résistance au roulement et la pente, on obtient l'effort aux roues ; multiplié par la vitesse, c'est la puissance. Rien à visser sur la voiture, pas de rouleaux.</p>
-      <p>Il répond bien à une question : ce changement a-t-il rendu ma voiture plus rapide que la semaine dernière, sur la même route ? Il répond moins bien à « que dirait un banc à rouleaux ? », car le poids, la pente, le vent et les pneus entrent tous dans le calcul.</p>
-      <h2 id="alternative-a-perfexpert-ce-qui-change">Alternative à PerfExpert : ce qui change</h2>
+      <p>C'est un calcul : si on connaît le poids de la voiture et son accélération, on connaît l'effort aux roues, et donc la puissance. On retire la traînée, le roulement et la pente, et on obtient une courbe sans passer sur des rouleaux.</p>
+      <p>C'est parfait pour comparer avant et après un filtre ou une reprog, sur la même route et dans les mêmes conditions. Pour annoncer un chiffre de chevaux au bar, un banc à rouleaux reste plus sûr, car une erreur de 50 kg ou un peu de vent se retrouve dans le résultat.</p>
+      <h2 id="alternative-a-perfexpert-quelles-differences">Alternative à PerfExpert : quelles différences ?</h2>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col"></th><th scope="col">VAG Scope</th><th scope="col">PerfExpert</th><th scope="col">Boîtier GPS</th><th scope="col">Banc à rouleaux</th></tr></thead>
         <tbody>
-          <tr><td data-label="">Source de vitesse</td><td data-label="VAG Scope">calculateur de la voiture par OBD, affinée à 100 Hz</td><td data-label="PerfExpert">capteurs du téléphone</td><td data-label="Boîtier GPS">récepteur GPS</td><td data-label="Banc à rouleaux">rouleaux</td></tr>
-          <tr><td data-label="">Matériel</td><td data-label="VAG Scope">ELM327 ouvert</td><td data-label="PerfExpert">aucun, GPS externe en option</td><td data-label="Boîtier GPS">le boîtier</td><td data-label="Banc à rouleaux">atelier</td></tr>
-          <tr><td data-label="">Courbe de puissance et couple</td><td data-label="VAG Scope">oui, aux roues, avec estimation moteur</td><td data-label="PerfExpert">oui</td><td data-label="Boîtier GPS">selon l'appli</td><td data-label="Banc à rouleaux">oui</td></tr>
-          <tr><td data-label="">Données moteur pendant l'essai</td><td data-label="VAG Scope">huile, eau, boîte, admission, régime, pression</td><td data-label="PerfExpert">pas de lien avec la voiture</td><td data-label="Boîtier GPS">non</td><td data-label="Banc à rouleaux">selon l'atelier</td></tr>
-          <tr><td data-label="">Voitures</td><td data-label="VAG Scope">VW, Audi, Seat, Škoda, Cupra</td><td data-label="PerfExpert">toutes</td><td data-label="Boîtier GPS">toutes</td><td data-label="Banc à rouleaux">toutes</td></tr>
+          <tr><td data-label="">Vitesse</td><td data-label="VAG Scope">lue dans la voiture, affinée à 100 Hz</td><td data-label="PerfExpert">capteurs du téléphone</td><td data-label="Boîtier GPS">GPS</td><td data-label="Banc à rouleaux">rouleaux</td></tr>
+          <tr><td data-label="">Matériel</td><td data-label="VAG Scope">ELM327</td><td data-label="PerfExpert">aucun, GPS externe en option</td><td data-label="Boîtier GPS">le boîtier</td><td data-label="Banc à rouleaux">le garage</td></tr>
+          <tr><td data-label="">Courbe puissance et couple</td><td data-label="VAG Scope">oui, aux roues, moteur estimé</td><td data-label="PerfExpert">oui</td><td data-label="Boîtier GPS">selon l'appli</td><td data-label="Banc à rouleaux">oui</td></tr>
+          <tr><td data-label="">Données moteur</td><td data-label="VAG Scope">huile, eau, boîte, admission, régime, pression</td><td data-label="PerfExpert">pas de lien avec la voiture</td><td data-label="Boîtier GPS">non</td><td data-label="Banc à rouleaux">selon le garage</td></tr>
+          <tr><td data-label="">Marques</td><td data-label="VAG Scope">VW, Audi, Seat, Škoda, Cupra</td><td data-label="PerfExpert">toutes</td><td data-label="Boîtier GPS">toutes</td><td data-label="Banc à rouleaux">toutes</td></tr>
           <tr><td data-label="">Fait aussi</td><td data-label="VAG Scope">défauts, mesures, codage, kilométrage, VIN</td><td data-label="PerfExpert">la performance seulement</td><td data-label="Boîtier GPS">le chrono</td><td data-label="Banc à rouleaux">la puissance</td></tr>
-          <tr><td data-label="">Prix relevé</td><td data-label="VAG Scope">un paiement, 11,99 € en France</td><td data-label="PerfExpert">14,99 € sur Google Play en France, avec achats intégrés</td><td data-label="Boîtier GPS">matériel à part</td><td data-label="Banc à rouleaux">à la séance</td></tr>
+          <tr><td data-label="">Prix relevé</td><td data-label="VAG Scope">11,99 € en France, une fois</td><td data-label="PerfExpert">14,99 € sur Google Play en France, avec achats intégrés</td><td data-label="Boîtier GPS">matériel à part</td><td data-label="Banc à rouleaux">au passage</td></tr>
         </tbody>
       </table></div>
-      <p>Les informations sur PerfExpert viennent de sa fiche Google Play du 2 décembre 2026, où son éditeur annonce 2 % d'écart avec un banc à rouleaux. Nous ne l'avons pas comparée à VAG Scope et n'affirmons rien sur sa précision. Si vous roulez dans une autre marque ou ne voulez pas de boîtier, elle est le choix le plus simple. Si vous avez une voiture du groupe VW et déjà un boîtier, la voiture en dit plus que le téléphone seul.</p>
+      <p>Les informations sur PerfExpert sortent de sa fiche Google Play, lue le 2 décembre 2026. Son éditeur y annonce 2 % d'écart avec un banc à rouleaux. Nous n'avons pas comparé les deux applis et ne disons rien de sa précision. Pour une autre marque, ou si vous ne voulez rien brancher, prenez PerfExpert. Avec une voiture du groupe et un ELM327 dans le vide-poche, VAG Scope vous montre aussi ce que fait le moteur.</p>
       <h2 id="comment-chronometrer-un-0-100-sans-gps">Comment chronométrer un 0-100 sans GPS ?</h2>
-      <p>Un bon boîtier BLE donne la vitesse de la voiture dix à vingt-cinq fois par seconde, trop peu pour le centième à lui seul. Entre deux lectures, VAG Scope intègre accéléromètre et gyroscope à 100 Hz et recale sur chaque valeur OBD. Elle remonte jusqu'au moment où la voiture a vraiment bougé : une première lecture lente n'embellit pas le temps. Le baromètre du téléphone, s'il existe, donne la pente et l'altitude-densité. Le GPS n'est pas utilisé.</p>
-      <p>La fiche montre vitesse et G longitudinal dans le temps, les passages de rapport, chaque temps intermédiaire et l'incertitude.</p>
-      <h2 id="quelle-precision">Quelle précision ?</h2>
-      <p>Prenez le chiffre comme répétable plutôt qu'absolu. L'objectif de conception est de 2 % entre deux essais sur la même route, et de 3 à 5 % d'un banc à rouleaux quand poids, traînée et pente sont bien renseignés. Ce sont des objectifs de la méthode, pas un certificat pour votre voiture.</p>
-      <p>Trois choses décident du résultat. Le vrai poids avec conducteur et carburant ; certains rapports de contrôle technique l'impriment. Un seul rapport pendant tout l'essai, en général la troisième, la quatrième sur les très puissantes. Une route plate : au-delà de 1 % de descente, l'essai est noté invalide et ne compte pas dans vos records.</p>
-      <h2 id="faire-un-essai-fiable">Faire un essai fiable</h2>
+      <p>Un bon boîtier BLE donne la vitesse dix à vingt-cinq fois par seconde. Entre deux relevés, l'accéléromètre et le gyroscope du téléphone comblent les trous, et chaque valeur OBD recale le calcul. L'appli retrouve aussi l'instant exact où la voiture a bougé, sinon on gagnerait un ou deux dixièmes pour rien.</p>
+      <p>Le baromètre sert à la pente et à l'altitude-densité, si votre téléphone en a un. Le GPS n'est pas utilisé.</p>
+      <h2 id="quelle-precision-attendre">Quelle précision attendre ?</h2>
+      <p>Nous visons 2 % d'écart entre deux essais sur la même route, et 3 à 5 % par rapport à un banc à rouleaux si poids, traînée et pente sont justes. Ce sont nos objectifs, pas une mesure faite sur votre voiture.</p>
+      <p>Trois choses comptent. Le poids réel, avec vous et le plein. Le rapport, un seul du début à la fin : la troisième en général, la quatrième si ça pousse fort. La route, plate. Au-delà de 1 % de descente, l'essai est déclaré invalide et ne rentre pas dans vos records.</p>
+      <h2 id="comment-faire-un-essai-propre">Comment faire un essai propre ?</h2>
       <ol>
-        <li>Circuit fermé, piste ou route où l'accélération à fond est légale, téléphone fixé.</li>
-        <li>Moteur et boîte chauds ; l'appli affiche les températures avant de partir.</li>
-        <li>Le poids une fois par voiture, gardé par VIN.</li>
-        <li>Choisissez l'essai avant de partir. L'appli n'enregistre que celui-là.</li>
-        <li>Même rapport, même sens, trois fois, et gardez le résultat du milieu.</li>
-        <li>Conservez le PDF : VIN, courbe, températures avant et après, capteurs utilisés.</li>
+        <li>Circuit, piste ou portion où l'accélération à fond est autorisée. Téléphone bien fixé.</li>
+        <li>Huile et boîte chaudes. Les températures s'affichent avant le départ.</li>
+        <li>Poids saisi une fois, il est gardé avec le VIN.</li>
+        <li>Choisissez l'essai à l'arrêt, puis ne touchez plus à rien.</li>
+        <li>Trois passages, même sens, même rapport. Gardez celui du milieu.</li>
+        <li>Exportez le PDF : VIN, courbe, températures et capteurs utilisés y sont.</li>
       </ol>
-      <h2 id="partager-le-resultat">Partager le résultat</h2>
-      <p>La carte sombre convient à un forum ou une conversation. Le PDF est signé : le lecteur voit si le fichier a été modifié après l'export. Une signature ne prouve ni que la route était plate ni que le poids était juste, d'où ces chiffres imprimés à côté.</p>
+      <p>La carte sombre est faite pour les forums et les discussions. Le PDF est signé, donc une retouche après export se voit. La signature ne garantit évidemment ni le poids saisi ni la pente.</p>
       <h2 id="questions-frequentes">Questions fréquentes</h2>
       <h3 id="peut-on-s-en-servir-sans-boitier">Peut-on s'en servir sans boîtier ?</h3>
-      <p>Pas sur une vraie voiture. La vitesse vient de la voiture, il faut donc un ELM327. Le <a href="/fr/vag-scope/guides/best-elm327-adapter-vw-audi/">guide des adaptateurs</a> en cite deux testés. Sans boîtier, quatre voitures de démonstration jouent des essais simulés.</p>
-      <h3 id="le-banc-virtuel-donne-t-il-les-chevaux-moteur">Le banc virtuel donne-t-il les chevaux moteur ?</h3>
-      <p>Il mesure la puissance aux roues. L'estimation au moteur ajoute une perte de transmission supposée selon l'architecture, traction ou quattro par exemple, et se présente comme une estimation.</p>
-      <h3 id="peut-on-comparer-deux-essais">Peut-on comparer deux essais ?</h3>
-      <p>Oui. Mettez un essai en fantôme : l'autre se dessine par-dessus, avec le temps gagné ou perdu tout au long.</p>
-      <h3 id="quelles-voitures">Quelles voitures ?</h3>
-      <p>VW, Audi, Seat, Škoda et Cupra en TP 2.0 ou UDS. Cherchez la vôtre dans les <a href="/fr/vag-scope/models/">modèles compatibles</a>.</p>
+      <p>Sur une vraie voiture, non, puisque la vitesse vient de la prise. Voici les <a href="/fr/vag-scope/guides/best-elm327-adapter-vw-audi/">adaptateurs testés</a>. Pour essayer, quatre voitures de démonstration simulent des passages.</p>
+      <h3 id="est-ce-que-ca-donne-les-chevaux-moteur">Est-ce que ça donne les chevaux moteur ?</h3>
+      <p>La mesure est aux roues. Le chiffre moteur ajoute des pertes de transmission supposées, traction ou quattro, et il est affiché comme une estimation.</p>
+      <h3 id="peut-on-superposer-deux-passages">Peut-on superposer deux passages ?</h3>
+      <p>Oui, mettez-en un en fantôme : vous voyez où le second gagne ou perd.</p>
+      <h3 id="quelles-voitures-sont-compatibles">Quelles voitures sont compatibles ?</h3>
+      <p>Les VW, Audi, Seat, Škoda et Cupra en TP 2.0 ou UDS. La vôtre est peut-être dans la <a href="/fr/vag-scope/models/">liste</a>.</p>
       <h3 id="est-ce-legal-sur-route">Est-ce légal sur route ?</h3>
-      <p>L'accélération à fond doit être légale et sûre là où vous la faites. Préférez un circuit fermé. L'appli vous le fait confirmer avant le premier essai et ne demande aucun appui en roulant.</p>
+      <p>Les limitations s'appliquent comme d'habitude. Faites-le sur circuit ; l'appli le rappelle avant le premier essai et n'a besoin d'aucun appui en roulant.</p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Autres guides utiles</h2>
         <ul class="guide-list">
-          <li><a href="/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/"><h3>Lire les codes défaut VW et Audi et leur contexte</h3><p>Lire les défauts de tous les calculateurs VAG, comprendre leur contexte, savoir où chercher d'abord, et pourquoi effacer un défaut ne répare rien.</p></a></li>
-          <li><a href="/fr/vag-scope/guides/reset-service-interval-vw-audi-phone/"><h3>Remettre à zéro l'entretien d'une VW ou d'une Audi avec un téléphone</h3><p>Remettre à zéro vidange et révision sur une voiture du groupe VW avec un téléphone et un ELM327 : choisir, vérifier la batterie, confirmer et relire.</p></a></li>
-          <li><a href="/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"><h3>SFD sur les VW, Audi, Seat et Škoda 2020+ : ce qui marche hors ligne</h3><p>Ce que protègent SFD et SFD2 sur Golf 8, Octavia 4, A3 8Y, ID.3 et ID.4, ce qu'un outil hors ligne peut encore lire, et ce qui exige internet.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/"><h3>Codes défaut VW et Audi : les lire et savoir où chercher</h3><p>Lire les codes défaut VW, Audi, Seat, Škoda sur tous les calculateurs, comprendre le kilométrage et les valeurs enregistrés, et quand effacer.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/reset-service-interval-vw-audi-phone/"><h3>Remise à zéro vidange VW et Audi avec un téléphone et un ELM327</h3><p>Remettre à zéro la vidange ou la révision d'une VW, Audi, Seat ou Škoda au téléphone : étapes, intervalle fixe ou long life, et que faire si ça refuse.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"><h3>SFD sur Golf 8, A3 8Y, Octavia 4, ID.3 : que peut-on encore faire ?</h3><p>SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : ce que le verrou bloque, ce qui se lit encore hors ligne et comment s'en rendre compte.</p></a></li>
         </ul>
       </section>
       <aside class="guide-cta" aria-labelledby="guide-cta-h">

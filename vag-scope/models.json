@@ -3,7 +3,12 @@
     "slug": "vw-golf-5",
     "brand": "Volkswagen",
     "model": "Golf 5",
-    "codes": ["Mk5", "1K", "1K1", "1K5"],
+    "codes": [
+      "Mk5",
+      "1K",
+      "1K1",
+      "1K5"
+    ],
     "years": "2004-2008",
     "platform": "PQ35",
     "protocol": "tp20",
@@ -33,7 +38,7 @@
     },
     "mileageReality": {
       "en": "On 2004-2008 PQ35 TP 2.0 cars, many control units do not expose a standalone odometer block, though the instrument cluster, EDC16 diesel ECU and fault-code freeze frames often record distance. VAG Scope compares whatever units answer and shows the evidence, though agreement is only one clue alongside service invoices and MOT/inspection history.",
-      "fr": "Sur les Golf 5 en TP 2.0 (2004-2008), tous les calculateurs ne gardent pas un compteur indépendant, mais le combiné d'instruments, certains calculateurs TDI EDC16 et les trames figées de défauts enregistrent souvent le kilométrage. Le contrôle croise les valeurs disponibles pour vous donner un indice concret, sans jamais remplacer factures et contrôle technique."
+      "fr": "Sur les Golf 5 en TP 2.0 (2004-2008), tous les calculateurs ne gardent pas un compteur indépendant, mais le combiné d'instruments, certains calculateurs TDI EDC16 et les relevés de défauts enregistrent souvent le kilométrage. Le contrôle croise les valeurs disponibles pour vous donner un indice concret, sans jamais remplacer factures et contrôle technique."
     },
     "checkpoints": {
       "en": [
@@ -83,7 +88,7 @@
         },
         {
           "q": "Le contrôle kilométrique fonctionne-t-il sur toutes les Golf 5 ?",
-          "a": "Les moteurs TDI EDC16 et les trames figées de défauts donnent souvent de bonnes indications, alors que certains calculateurs essence de 2004-2007 ne publient pas de distance. Le résultat reste toujours indicatif."
+          "a": "Les moteurs TDI EDC16 et les relevés de défauts donnent souvent de bonnes indications, alors que certains calculateurs essence de 2004-2007 ne publient pas de distance. Le résultat reste toujours indicatif."
         }
       ]
     }
@@ -92,7 +97,12 @@
     "slug": "vw-golf-6",
     "brand": "Volkswagen",
     "model": "Golf 6",
-    "codes": ["Mk6", "5K", "5K1", "AJ5"],
+    "codes": [
+      "Mk6",
+      "5K",
+      "5K1",
+      "AJ5"
+    ],
     "years": "2009-2012",
     "platform": "PQ35",
     "protocol": "mixed",
@@ -122,7 +132,7 @@
     },
     "mileageReality": {
       "en": "Golf 6 models with UDS engine ECUs (1.6 TDI / 2.0 TDI Common Rail and newer TSI) and DSG gearboxes generally expose mileage both in measuring data and in fault freeze frames, making cross-checks much richer than on the Mk5. Always treat agreement as indicative alongside service history.",
-      "fr": "Grâce aux calculateurs moteur UDS (1.6 TDI, 2.0 TDI Common Rail, TSI récents) et aux boîtes DSG, la Golf 6 expose nettement plus souvent le kilométrage dans les mesures et les trames figées de défauts que la Golf 5. Comme toujours, c'est un faisceau d'indices à croiser avec les factures."
+      "fr": "Grâce aux calculateurs moteur UDS (1.6 TDI, 2.0 TDI Common Rail, TSI récents) et aux boîtes DSG, la Golf 6 expose nettement plus souvent le kilométrage dans les mesures et les relevés de défauts que la Golf 5. Comme toujours, c'est un faisceau d'indices à croiser avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -134,7 +144,7 @@
       "fr": [
         "Sur 1.6 TDI et 2.0 TDI Common Rail, contrôlez la masse de cendres d'huile du FAP, la pression différentielle au ralenti, la distance depuis la dernière régénération et les défauts de vanne EGR.",
         "Sur les moteurs 1.2 TSI et 1.4 TSI EA111, vérifiez l'absence de ratés d'allumage et les valeurs de déphasage liées à la distribution.",
-        "Sur boîte DSG7 DQ200 (carter sec), interrogez 02 Boîte automatique pour repérer d'éventuelles alertes de pression hydraulique ou de mécatronique.",
+        "Sur boîte DSG7 DQ200 (embrayages secs), interrogez 02 Boîte automatique pour repérer d'éventuelles alertes de pression hydraulique ou de mécatronique.",
         "Contrôlez 19 Passerelle CAN et 09 Centrale électrique pour vérifier l'état du codage et l'absence de fuite de courant après ajout d'accessoires."
       ]
     },
@@ -181,7 +191,13 @@
     "slug": "vw-golf-7",
     "brand": "Volkswagen",
     "model": "Golf 7",
-    "codes": ["Mk7", "Mk7.5", "5G", "5G1", "BA5"],
+    "codes": [
+      "Mk7",
+      "Mk7.5",
+      "5G",
+      "5G1",
+      "BA5"
+    ],
     "years": "2013-2020",
     "platform": "MQB",
     "protocol": "uds11",
@@ -270,7 +286,12 @@
     "slug": "vw-golf-8",
     "brand": "Volkswagen",
     "model": "Golf 8",
-    "codes": ["Mk8", "CD", "CD1", "CG5"],
+    "codes": [
+      "Mk8",
+      "CD",
+      "CD1",
+      "CG5"
+    ],
     "years": "2020-",
     "platform": "MQB-evo",
     "protocol": "uds29",
@@ -300,7 +321,7 @@
     },
     "mileageReality": {
       "en": "MQB-evo cars expose distance across multiple UDS modules and fault freeze frames. Even when SFD restricts write operations, read-only mileage, VIN and fault scans run completely offline on a Golf 8, making VAG Scope well suited for used Golf 8 inspections.",
-      "fr": "Les plateformes MQB-evo conservent le kilométrage dans plusieurs calculateurs UDS et trames figées. Même lorsque SFD bloque l'écriture, toute la lecture (bilan de santé, kilométrage, VIN et défauts) reste accessible hors ligne avant d'acheter une Golf 8 d'occasion."
+      "fr": "Les plateformes MQB-evo conservent le kilométrage dans plusieurs calculateurs UDS et relevés de défauts. Même lorsque SFD bloque l'écriture, toute la lecture (bilan de santé, kilométrage, VIN et défauts) reste accessible hors ligne avant d'acheter une Golf 8 d'occasion."
     },
     "checkpoints": {
       "en": [
@@ -359,7 +380,12 @@
     "slug": "vw-passat-b8",
     "brand": "Volkswagen",
     "model": "Passat B8",
-    "codes": ["B8", "3G", "3G2", "3G5"],
+    "codes": [
+      "B8",
+      "3G",
+      "3G2",
+      "3G5"
+    ],
     "years": "2015-2023",
     "platform": "MQB",
     "protocol": "uds11",
@@ -448,7 +474,12 @@
     "slug": "vw-id4",
     "brand": "Volkswagen",
     "model": "ID.4",
-    "codes": ["E2", "E21", "GTX", "MEB"],
+    "codes": [
+      "E2",
+      "E21",
+      "GTX",
+      "MEB"
+    ],
     "years": "2021-",
     "platform": "MEB",
     "protocol": "uds29",
@@ -478,7 +509,7 @@
     },
     "mileageReality": {
       "en": "On MEB electric vehicles, the instrument/cockpit electronics, drive control units and gateway expose distance and fault freeze frames over 29-bit UDS. Running the Health Check before buying a used EV captures faults, mileage readings and VINs in one signed PDF.",
-      "fr": "Sur la plateforme électrique MEB, plusieurs calculateurs UDS 29 bits publient distance et trames figées de défauts. Le bilan de santé avant achat rassemble défauts, kilométrage et VIN dans un rapport PDF signé hors ligne."
+      "fr": "Sur la plateforme électrique MEB, plusieurs calculateurs UDS 29 bits publient distance et relevés de défauts. Le bilan de santé avant achat rassemble défauts, kilométrage et VIN dans un rapport PDF signé hors ligne."
     },
     "checkpoints": {
       "en": [
@@ -537,7 +568,12 @@
     "slug": "audi-a1-8x",
     "brand": "Audi",
     "model": "Audi A1 (8X)",
-    "codes": ["8X", "8X1", "8XA", "PQ25"],
+    "codes": [
+      "8X",
+      "8X1",
+      "8XA",
+      "PQ25"
+    ],
     "years": "2010-2018",
     "platform": "PQ25",
     "protocol": "mixed",
@@ -567,7 +603,7 @@
     },
     "mileageReality": {
       "en": "On the PQ25 platform, UDS engine ECUs (1.6 TDI, 1.4 TFSI / 1.0 TFSI) and S-tronic gearboxes typically expose distance alongside the instrument cluster and fault freeze frames. Always treat agreement as one clue next to invoices and inspection records.",
-      "fr": "Sur la plateforme PQ25, le calculateur moteur UDS, la boîte S-tronic et les trames figées de défauts complètent souvent le combiné d'instruments pour croiser le kilométrage avant achat, en gardant à l'esprit que le résultat reste indicatif."
+      "fr": "Sur la plateforme PQ25, le calculateur moteur UDS, la boîte S-tronic et les relevés de défauts complètent souvent le combiné d'instruments pour croiser le kilométrage avant achat, en gardant à l'esprit que le résultat reste indicatif."
     },
     "checkpoints": {
       "en": [
@@ -626,7 +662,12 @@
     "slug": "audi-a3-8p",
     "brand": "Audi",
     "model": "Audi A3 (8P)",
-    "codes": ["8P", "8P1", "8PA", "Sportback"],
+    "codes": [
+      "8P",
+      "8P1",
+      "8PA",
+      "Sportback"
+    ],
     "years": "2004-2012",
     "platform": "PQ35",
     "protocol": "tp20",
@@ -656,7 +697,7 @@
     },
     "mileageReality": {
       "en": "On 2004-2009 TP 2.0 builds, only selected modules (cluster, EDC16 TDI ECU and fault freeze frames) store distance. Later 2009-2012 Common Rail TDI and TFSI UDS cars provide richer multi-unit mileage evidence. Agreement never proves genuine mileage.",
-      "fr": "Sur les A3 8P de 2004 à 2009 en TP 2.0, le combiné, certains TDI EDC16 et les trames figées de défauts fournissent les meilleurs indices. Les versions restylées 2009-2012 en UDS offrent davantage de points de comparaison."
+      "fr": "Sur les A3 8P de 2004 à 2009 en TP 2.0, le combiné, certains TDI EDC16 et les relevés de défauts fournissent les meilleurs indices. Les versions restylées 2009-2012 en UDS offrent davantage de points de comparaison."
     },
     "checkpoints": {
       "en": [
@@ -715,7 +756,12 @@
     "slug": "audi-a3-8v",
     "brand": "Audi",
     "model": "Audi A3 / S3 (8V)",
-    "codes": ["8V", "8V1", "8VA", "S3 8V"],
+    "codes": [
+      "8V",
+      "8V1",
+      "8VA",
+      "S3 8V"
+    ],
     "years": "2012-2020",
     "platform": "MQB",
     "protocol": "uds11",
@@ -745,7 +791,7 @@
     },
     "mileageReality": {
       "en": "MQB 11-bit UDS cars like the A3/S3 8V store distance across multiple independent units (engine, S-tronic, ABS, cluster, gateway) plus fault freeze frames, making pre-purchase verification thorough and quick. Agreement remains indicative only.",
-      "fr": "Sur la base MQB de l'A3/S3 8V, le moteur, la boîte S-tronic, l'ABS, le combiné et la passerelle publient souvent leur kilométrage ou des trames figées. Un bilan très complet avant achat, tout en restant un indice à croiser avec l'historique."
+      "fr": "Sur la base MQB de l'A3/S3 8V, le moteur, la boîte S-tronic, l'ABS, le combiné et la passerelle publient souvent leur kilométrage ou des relevés de défauts. Un bilan très complet avant achat, tout en restant un indice à croiser avec l'historique."
     },
     "checkpoints": {
       "en": [
@@ -804,7 +850,13 @@
     "slug": "audi-a4-b8",
     "brand": "Audi",
     "model": "Audi A4 (B8)",
-    "codes": ["B8", "B8.5", "8K", "8K2", "8K5"],
+    "codes": [
+      "B8",
+      "B8.5",
+      "8K",
+      "8K2",
+      "8K5"
+    ],
     "years": "2008-2015",
     "platform": "MLB",
     "protocol": "uds11",
@@ -834,7 +886,7 @@
     },
     "mileageReality": {
       "en": "The MLB A4 B8 stores mileage across several UDS units (engine, S-tronic/Multitronic, ABS, cluster) and fault freeze frames. Because B8s are popular high-mileage estate and saloon buys, running the Health Check before paying catches mismatched donor units or logged contradictions.",
-      "fr": "L'A4 B8 MLB enregistre la distance dans plusieurs calculateurs UDS (moteur, boîte, ABS, combiné) et dans les trames figées de défauts. Sur ce modèle très diffusé en occasion, le bilan de santé permet de repérer rapidement un module remplacé ou un écart manifeste."
+      "fr": "L'A4 B8 MLB enregistre la distance dans plusieurs calculateurs UDS (moteur, boîte, ABS, combiné) et dans les relevés de défauts. Sur ce modèle très diffusé en occasion, le bilan de santé permet de repérer rapidement un module remplacé ou un écart manifeste."
     },
     "checkpoints": {
       "en": [
@@ -893,7 +945,12 @@
     "slug": "audi-a4-b9",
     "brand": "Audi",
     "model": "Audi A4 (B9)",
-    "codes": ["B9", "8W", "8W2", "8W5"],
+    "codes": [
+      "B9",
+      "8W",
+      "8W2",
+      "8W5"
+    ],
     "years": "2016-2023",
     "platform": "MLB-evo",
     "protocol": "uds11",
@@ -982,7 +1039,13 @@
     "slug": "audi-a6-c6",
     "brand": "Audi",
     "model": "Audi A6 / RS6 (C6)",
-    "codes": ["C6", "4F", "4F2", "4F5", "RS6 C6"],
+    "codes": [
+      "C6",
+      "4F",
+      "4F2",
+      "4F5",
+      "RS6 C6"
+    ],
     "years": "2004-2011",
     "platform": "C6 (4F)",
     "protocol": "tp20",
@@ -1012,7 +1075,7 @@
     },
     "mileageReality": {
       "en": "On the C6 (4F) TP 2.0 platform, the instrument cluster, EDC16/EDC17 diesel ECUs and fault-code freeze frames often record mileage, while some petrol ECUs expose fewer dedicated distance channels. Always weigh OBD readings alongside service history and MOT/inspection records.",
-      "fr": "Sur la plateforme C6 (4F) en TP 2.0, le combiné d'instruments, les calculateurs TDI et les trames figées de défauts fournissent de précieux relevés, alors que certains calculateurs essence exposent peu de compteurs dédiés. Le résultat reste toujours un indice."
+      "fr": "Sur la plateforme C6 (4F) en TP 2.0, le combiné d'instruments, les calculateurs TDI et les relevés de défauts fournissent de précieux relevés, alors que certains calculateurs essence exposent peu de compteurs dédiés. Le résultat reste toujours un indice."
     },
     "checkpoints": {
       "en": [
@@ -1071,7 +1134,13 @@
     "slug": "audi-a6-c7",
     "brand": "Audi",
     "model": "Audi A6 (C7)",
-    "codes": ["C7", "C7.5", "4G", "4G2", "4G5"],
+    "codes": [
+      "C7",
+      "C7.5",
+      "4G",
+      "4G2",
+      "4G5"
+    ],
     "years": "2011-2018",
     "platform": "C7 (4G)",
     "protocol": "uds11",
@@ -1101,7 +1170,7 @@
     },
     "mileageReality": {
       "en": "The C7 (4G) stores distance and fault freeze-frame mileages across engine, gearbox, ABS, cluster and chassis modules, making pre-purchase cross-checks very informative on imported or high-mileage motorway cruisers.",
-      "fr": "La génération C7 (4G) enregistre distance et trames figées de défauts dans le moteur, la boîte, l'ABS, le combiné et le châssis : très utile avant d'acheter une routière souvent importée ou très kilométrée."
+      "fr": "La génération C7 (4G) enregistre distance et relevés de défauts dans le moteur, la boîte, l'ABS, le combiné et le châssis : très utile avant d'acheter une routière souvent importée ou très kilométrée."
     },
     "checkpoints": {
       "en": [
@@ -1143,7 +1212,7 @@
         },
         {
           "q": "Puis-je contrôler le kilométrage d'une A6 C7 importée ?",
-          "a": "Oui : le bilan de santé croise le compteur avec les valeurs des autres calculateurs UDS et les trames figées dans un PDF signé (résultat toujours indicatif)."
+          "a": "Oui : le bilan de santé croise le compteur avec les valeurs des autres calculateurs UDS et les relevés de défauts dans un PDF signé (résultat toujours indicatif)."
         },
         {
           "q": "VAG Scope marche-t-elle sur S6 et RS6 C7 ?",
@@ -1160,7 +1229,12 @@
     "slug": "skoda-octavia-3",
     "brand": "Škoda",
     "model": "Octavia 3",
-    "codes": ["5E", "Mk3", "vRS", "MQB"],
+    "codes": [
+      "5E",
+      "Mk3",
+      "vRS",
+      "MQB"
+    ],
     "years": "2013-2020",
     "platform": "MQB",
     "protocol": "uds11",
@@ -1249,7 +1323,12 @@
     "slug": "seat-leon-3",
     "brand": "Seat",
     "model": "Leon 3",
-    "codes": ["5F", "Mk3", "Cupra 5F", "MQB"],
+    "codes": [
+      "5F",
+      "Mk3",
+      "Cupra 5F",
+      "MQB"
+    ],
     "years": "2012-2020",
     "platform": "MQB",
     "protocol": "uds11",
@@ -1338,7 +1417,12 @@
     "slug": "seat-leon-4",
     "brand": "Seat",
     "model": "Leon 4 & Cupra",
-    "codes": ["KL", "KL1", "KL8", "Formentor"],
+    "codes": [
+      "KL",
+      "KL1",
+      "KL8",
+      "Formentor"
+    ],
     "years": "2020-",
     "platform": "MQB-evo",
     "protocol": "uds29",
@@ -1368,7 +1452,7 @@
     },
     "mileageReality": {
       "en": "MQB-evo 29-bit UDS modules and fault freeze frames expose cross-checkable mileage and VINs even when SFD locks writes, making pre-purchase Health Checks fast and completely offline.",
-      "fr": "Même avec SFD en écriture, les calculateurs UDS 29 bits et trames figées des MQB-evo exposent kilométrage et VIN en lecture seule pour un bilan de santé hors ligne avant achat."
+      "fr": "Même avec SFD en écriture, les calculateurs UDS 29 bits et relevés de défauts des MQB-evo exposent kilométrage et VIN en lecture seule pour un bilan de santé hors ligne avant achat."
     },
     "checkpoints": {
       "en": [
@@ -1427,288 +1511,1506 @@
     "slug": "vw-passat-b6",
     "brand": "Volkswagen",
     "model": "Passat B6",
-    "codes": ["B6", "3C", "3C2", "3C5"],
+    "codes": [
+      "B6",
+      "3C",
+      "3C2",
+      "3C5"
+    ],
     "years": "2005-2010",
     "platform": "PQ46",
     "protocol": "tp20",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-golf-5",
     "frName": "la Volkswagen Passat B6",
     "note": {
       "en": "CAN TP 2.0 platform covering engine, DSG, electronic parking brake (EPB), ABS and comfort modules without a Windows laptop.",
       "fr": "Plateforme TP 2.0 couvrant moteur, DSG, frein de parking électrique (EPB), ABS et confort sans PC portable."
+    },
+    "seoTitle": {
+      "en": "VW Passat B6 (3C) OBD diagnostics",
+      "fr": "Diagnostic VW Passat B6 (3C, 2005-2010)"
+    },
+    "metaDesc": {
+      "en": "VW Passat B6 (3C, 2005-2010) diagnostics from a phone: TP 2.0 scan of every unit, parking brake, steering lock, TDI and DSG checks, mileage and VIN.",
+      "fr": "Passer la valise sur une Passat B6 (3C, 2005-2010) au téléphone : TP 2.0, frein de parking électrique, antivol de direction, TDI, DSG, kilométrage, VIN."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Volkswagen Passat B6 (3C, 2005-2010) by protocol. Almost every unit on it uses TP 2.0 over CAN, which a plain OBD-II app does not speak, so use an open ELM327 adapter that handles raw CAN frames well.",
+      "fr": "Oui, VAG Scope prend en charge la Volkswagen Passat B6 (3C, 2005-2010) par son protocole. Presque tous ses calculateurs parlent TP 2.0, que les applis OBD classiques ignorent. Prenez un ELM327 ouvert qui tient bien les trames CAN."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, next to the steering column, above the pedals.",
+      "fr": "Sous le tableau de bord côté conducteur, près de la colonne de direction, au-dessus des pédales."
+    },
+    "mileageReality": {
+      "en": "On a B6 the cluster, some diesel engine units and the faults stored with a mileage are the usual sources. Many TP 2.0 units keep no distance at all, so \"insufficient data\" is common and says nothing bad about the car.",
+      "fr": "Sur une B6, le kilométrage se retrouve surtout dans le combiné, certains calculateurs diesel et les défauts datés au compteur. Beaucoup de modules TP 2.0 ne gardent rien : « Données insuffisantes » est donc fréquent et ne veut pas dire que la voiture cache quelque chose."
+    },
+    "checkpoints": {
+      "en": [
+        "Read unit 53 (parking brake): the electric brake motors and their switch are a known weak point of the B6.",
+        "An electronic steering lock that fails leaves faults in the comfort and immobiliser units and can stop the car from starting. Ask about any past no-start.",
+        "On the 2.0 TDI with unit injectors, ask whether the oil pump drive has been replaced, and treat any oil pressure fault as urgent.",
+        "On the 2.0 TFSI, ask about the cam follower of the high-pressure fuel pump and compare specified and actual rail pressure under load."
+      ],
+      "fr": [
+        "Lisez le calculateur 53 (frein de parking) : les moteurs d'étrier et le bouton sont un point faible connu de la B6.",
+        "L'antivol de direction électrique finit parfois par lâcher, et la voiture ne démarre plus. Cherchez ses défauts côté confort et antidémarrage, et demandez si c'est déjà arrivé.",
+        "Sur le 2.0 TDI injecteurs-pompes, demandez si l'entraînement de pompe à huile a été refait. Un défaut de pression d'huile ne se discute pas.",
+        "Sur le 2.0 TFSI, demandez l'état du poussoir de pompe haute pression et comparez la pression de rail à sa consigne en charge."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Why does my OBD app only see the engine on a Passat B6?",
+          "a": "Because the other units only answer in TP 2.0, the VW-group transport of those years. The app has to speak it."
+        },
+        {
+          "q": "Does VAG Scope read the electric parking brake?",
+          "a": "Yes, unit 53 is read like the others: faults, measuring blocks, and the basic settings and output tests it accepts."
+        },
+        {
+          "q": "Is the Passat CC read the same way?",
+          "a": "The CC sits on the same platform. Early ones behave like a B6, later ones mix in UDS, and the app works it out unit by unit."
+        },
+        {
+          "q": "Can the service interval be reset?",
+          "a": "Yes, from the cluster, with the old values saved first and the new ones read back."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Pourquoi mon appli OBD ne voit que le moteur de la Passat B6 ?",
+          "a": "Parce que les autres calculateurs ne répondent qu'en TP 2.0, le protocole du groupe à l'époque. Il faut une appli qui le parle."
+        },
+        {
+          "q": "Le frein de parking électrique se lit-il ?",
+          "a": "Oui, le calculateur 53 se lit comme les autres : défauts, blocs de mesures, et les réglages de base et tests actionneurs qu'il accepte."
+        },
+        {
+          "q": "Et la Passat CC ?",
+          "a": "Même plateforme. Les premières se lisent comme une B6, les suivantes mélangent de l'UDS, et l'appli s'adapte calculateur par calculateur."
+        },
+        {
+          "q": "Peut-on remettre la vidange à zéro ?",
+          "a": "Oui, depuis le combiné. Les anciennes valeurs sont gardées et les nouvelles relues."
+        }
+      ]
     }
   },
   {
     "slug": "vw-passat-b7",
     "brand": "Volkswagen",
     "model": "Passat B7",
-    "codes": ["B7", "36", "362", "365"],
+    "codes": [
+      "B7",
+      "36",
+      "362",
+      "365"
+    ],
     "years": "2010-2014",
     "platform": "PQ46",
     "protocol": "mixed",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-golf-6",
     "frName": "la Volkswagen Passat B7",
     "note": {
       "en": "Mixes 11-bit UDS (engine, cluster) and TP 2.0 (older chassis and comfort units). Handled automatically unit by unit.",
       "fr": "Mélange UDS 11 bits (moteur, combiné) et TP 2.0 (châssis et confort). Géré automatiquement module par module."
+    },
+    "seoTitle": {
+      "en": "VW Passat B7 OBD diagnostics",
+      "fr": "Diagnostic VW Passat B7 (2010-2014)"
+    },
+    "metaDesc": {
+      "en": "VW Passat B7 (2010-2014) diagnostics from a phone: mixed TP 2.0 and UDS, TDI emissions recall, DSG, parking brake, fleet mileage and VIN checks.",
+      "fr": "Passat B7 (2010-2014) au téléphone : TP 2.0 et UDS mélangés, rappel antipollution TDI, DSG, frein de parking, kilométrage de flotte et VIN."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Volkswagen Passat B7 (2010-2014) by protocol. Engine and cluster are usually on UDS while chassis and comfort units stay on TP 2.0; the app picks the right one for each unit.",
+      "fr": "Oui, VAG Scope prend en charge la Volkswagen Passat B7 (2010-2014) par son protocole. Moteur et combiné sont en général en UDS, châssis et confort encore en TP 2.0. L'appli choisit le bon pour chaque calculateur."
+    },
+    "obdPort": {
+      "en": "In the driver's footwell, under the dashboard and to the left of the steering column on left-hand-drive cars.",
+      "fr": "Au-dessus du pédalier côté conducteur, à gauche de la colonne de direction."
+    },
+    "mileageReality": {
+      "en": "A B7 gives more to compare than a B6, because its UDS engine and gearbox units often keep a distance and date faults by mileage. Many were company cars, so check the result against invoices and test reports.",
+      "fr": "La B7 donne plus de points de comparaison que la B6 : moteur et boîte en UDS gardent souvent une distance et notent le kilométrage des défauts. Beaucoup viennent de flottes, alors croisez avec les factures et le contrôle technique."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 1.6 and 2.0 TDI, confirm the emissions recall by VIN and read the EGR and particulate filter faults.",
+        "On the 1.8 and 2.0 TSI of those years, ask about oil use and timing chain work, and look at misfire counts.",
+        "Scan unit 02 on DSG cars. The 7-speed dry-clutch box and the wet-clutch 6-speed do not fail in the same way, so find out which one is fitted.",
+        "Read unit 53 for the parking brake and unit 10 or 55 for park assist and headlight levelling, often disturbed by a repaired bumper."
+      ],
+      "fr": [
+        "Sur 1.6 et 2.0 TDI, faites confirmer le rappel antipollution avec le VIN et lisez les défauts d'EGR et de FAP.",
+        "Sur 1.8 et 2.0 TSI de ces années-là, demandez la consommation d'huile et les factures de chaîne, et regardez les ratés.",
+        "Scannez le calculateur 02 si elle a une DSG. La 7 à sec et la 6 à bain d'huile n'ont pas les mêmes pannes : sachez laquelle vous achetez.",
+        "Lisez le 53 pour le frein de parking, puis le 10 et le 55 pour l'aide au stationnement et les phares, souvent touchés après un pare-chocs refait."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Is the Passat B7 TP 2.0 or UDS?",
+          "a": "Both. The app detects it for each control unit and needs no setting."
+        },
+        {
+          "q": "Can I code a Passat B7 offline?",
+          "a": "Yes, it predates SFD. Each write asks first and the old value is saved."
+        },
+        {
+          "q": "Does it show the state of the particulate filter?",
+          "a": "Where the engine unit publishes it, yes: soot load, ash mass and differential pressure in live data."
+        },
+        {
+          "q": "Is the Alltrack covered?",
+          "a": "Yes, it adds the four-wheel-drive unit 22, read like the others."
+        }
+      ],
+      "fr": [
+        {
+          "q": "La Passat B7 est-elle en TP 2.0 ou en UDS ?",
+          "a": "Les deux. L'appli le détecte pour chaque calculateur, il n'y a rien à choisir."
+        },
+        {
+          "q": "Peut-on coder une B7 hors ligne ?",
+          "a": "Oui, elle date d'avant le SFD. Chaque écriture demande confirmation et l'ancienne valeur est gardée."
+        },
+        {
+          "q": "Voit-on l'état du FAP ?",
+          "a": "Oui si le calculateur moteur le publie : taux de suie, masse de cendres et pression différentielle en mesures en direct."
+        },
+        {
+          "q": "L'Alltrack est-elle compatible ?",
+          "a": "Oui. Elle a en plus le calculateur 22 pour les quatre roues motrices."
+        }
+      ]
     }
   },
   {
     "slug": "vw-polo-6r",
     "brand": "Volkswagen",
     "model": "Polo 6R / 6C",
-    "codes": ["6R", "6C"],
+    "codes": [
+      "6R",
+      "6C"
+    ],
     "years": "2009-2017",
     "platform": "PQ25",
     "protocol": "mixed",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "audi-a1-8x",
     "frName": "la Volkswagen Polo 6R / 6C",
     "note": {
       "en": "Shares PQ25 electronics with the Audi A1 8X: mixed TP 2.0 and 11-bit UDS on 6R, mostly 11-bit UDS on 6C facelift.",
       "fr": "Partage l'électronique PQ25 de l'Audi A1 8X : mixte TP 2.0 et UDS 11 bits sur 6R, majoritairement UDS 11 bits sur 6C."
+    },
+    "seoTitle": {
+      "en": "VW Polo 6R / 6C OBD diagnostics",
+      "fr": "Diagnostic VW Polo 6R et 6C (2009-2017)"
+    },
+    "metaDesc": {
+      "en": "VW Polo 6R and 6C (2009-2017) diagnostics from a phone: TP 2.0 and UDS, 1.2 TSI chain, DSG7, 1.6 TDI, mileage and VIN checks before buying.",
+      "fr": "Polo 6R et 6C (2009-2017) au téléphone : TP 2.0 et UDS, chaîne du 1.2 TSI, DSG7, 1.6 TDI, contrôle du kilométrage et du VIN avant achat."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Volkswagen Polo 6R and 6C (2009-2017) by protocol. A 6R mixes TP 2.0 and UDS, a 6C is mostly UDS. It shares its electronics with the Audi A1 8X, which is one of the demo cars in the app.",
+      "fr": "Oui, VAG Scope prend en charge la Volkswagen Polo 6R et 6C (2009-2017) par son protocole. La 6R mélange TP 2.0 et UDS, la 6C est presque toute en UDS. Elle partage son électronique avec l'Audi A1 8X, que vous pouvez essayer en démo dans l'appli."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, close to the bonnet release.",
+      "fr": "Sous le tableau de bord côté conducteur, près de la tirette de capot."
+    },
+    "mileageReality": {
+      "en": "A small car has fewer units, so there is less to compare: often the engine, the cluster, the ABS and the DSG if fitted. Two sources that agree already help. Town cars with a low odometer deserve a look at their service record.",
+      "fr": "Une petite voiture a moins de calculateurs, donc moins de points de comparaison : en général moteur, combiné, ABS et DSG. Deux sources d'accord, c'est déjà utile. Pour une citadine très peu kilométrée, regardez de près le carnet."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 1.2 TSI with a chain, listen to a truly cold start and read misfire and camshaft faults in unit 01.",
+        "On the 7-speed DSG, crawl in traffic, then read unit 02 for clutch and mechatronics faults.",
+        "On the first GTI with the 1.4 twincharged engine, ask about oil consumption and look at misfires cylinder by cylinder.",
+        "On the 1.6 TDI, check injector, EGR and particulate filter faults, especially on a car that only does short trips."
+      ],
+      "fr": [
+        "Sur le 1.2 TSI à chaîne, écoutez un vrai démarrage à froid et lisez les ratés et les défauts d'arbre à cames dans le 01.",
+        "Avec la DSG7, roulez au pas dans les bouchons, puis lisez le 02 : embrayages et mécatronique.",
+        "Sur la première GTI en 1.4 compresseur et turbo, posez la question de l'huile et regardez les ratés cylindre par cylindre.",
+        "Sur le 1.6 TDI, cherchez injecteurs, EGR et FAP, surtout si la voiture ne fait que de petits trajets."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Does the Audi A1 demo show what a Polo looks like?",
+          "a": "Closely. The A1 8X shares the platform and mixes both protocols in the same way."
+        },
+        {
+          "q": "Will a cheap clone adapter do for a Polo 6R?",
+          "a": "It may read the engine, then drop on the TP 2.0 units. A vLinker MC+ or a vGate iCar Pro 2S avoids it."
+        },
+        {
+          "q": "Does a Polo 6C have SFD?",
+          "a": "No. Reading, coding and adaptation work offline."
+        },
+        {
+          "q": "Where is the fault mileage shown?",
+          "a": "Under each fault, in its context, when the unit stored it."
+        }
+      ],
+      "fr": [
+        {
+          "q": "La démo Audi A1 ressemble-t-elle à une Polo ?",
+          "a": "Beaucoup. L'A1 8X a la même plateforme et mélange les deux protocoles de la même façon."
+        },
+        {
+          "q": "Un clone à dix euros suffit-il sur une Polo 6R ?",
+          "a": "Pour le moteur, peut-être. Sur les modules en TP 2.0 il décroche. Un vLinker MC+ ou un vGate iCar Pro 2S évite le problème."
+        },
+        {
+          "q": "La Polo 6C a-t-elle le SFD ?",
+          "a": "Non. Lecture, codage et adaptations se font hors ligne."
+        },
+        {
+          "q": "Où voit-on le kilométrage d'un défaut ?",
+          "a": "Sous le défaut, dans son contexte, si le calculateur l'a enregistré."
+        }
+      ]
     }
   },
   {
     "slug": "vw-polo-aw",
     "brand": "Volkswagen",
     "model": "Polo AW",
-    "codes": ["AW", "AW1", "MQB-A0"],
+    "codes": [
+      "AW",
+      "AW1",
+      "MQB-A0"
+    ],
     "years": "2017-",
     "platform": "MQB-A0",
     "protocol": "uds11",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-golf-7",
     "frName": "la Volkswagen Polo AW",
     "note": {
       "en": "MQB-A0 11-bit UDS platform; late facelift builds may add SFD on selected units while offline reads and health checks work normally.",
       "fr": "Plateforme MQB-A0 en UDS 11 bits ; quelques versions restylées récentes peuvent activer SFD sur certains modules, lecture hors ligne OK."
+    },
+    "seoTitle": {
+      "en": "VW Polo AW (MQB-A0) OBD diagnostics",
+      "fr": "Diagnostic VW Polo AW (2017 et plus)"
+    },
+    "metaDesc": {
+      "en": "VW Polo AW (2017 on) diagnostics from a phone: 11-bit UDS scan, 1.0 TSI and DSG7 checks, GTI logs, mileage and VIN checks, SFD on late cars.",
+      "fr": "Polo AW (2017 et plus) au téléphone : scan UDS 11 bits, 1.0 TSI, DSG7, logs de GTI, kilométrage, VIN, et le SFD sur les dernières."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Volkswagen Polo AW (2017 on) by protocol. It is an 11-bit UDS car, so faults, live data, coding and adaptation work offline. Some late facelift units may carry SFD, which locks writing but not reading.",
+      "fr": "Oui, VAG Scope prend en charge la Volkswagen Polo AW (2017 et plus) par son protocole. Elle est en UDS 11 bits : défauts, mesures, codage et adaptations marchent hors ligne. Quelques modules des dernières restylées peuvent avoir le SFD, qui bloque l'écriture mais pas la lecture."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, above the pedals, behind no cover on most cars.",
+      "fr": "Sous le tableau de bord côté conducteur, au-dessus des pédales."
+    },
+    "mileageReality": {
+      "en": "Engine, gateway, ABS and cluster usually date their faults by mileage on this platform. Many Polos were rental or lease cars first, so a check on a three-year-old one is not wasted.",
+      "fr": "Moteur, passerelle, ABS et combiné notent en général le kilométrage de leurs défauts. Beaucoup de Polo ont commencé en location : même sur une voiture de trois ans, le contrôle vaut le coup."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 1.0 TSI, read misfire counters and any boost or wastegate actuator fault in unit 01.",
+        "On the 7-speed DSG, look at unit 02 for clutch adaptation and mechatronics faults, then try a hill start.",
+        "On the GTI, log specified and actual boost in one full-load pull before paying.",
+        "Read the front assist and parking sensors units: a fault there often means a repaired front end."
+      ],
+      "fr": [
+        "Sur le 1.0 TSI, lisez les compteurs de ratés et les défauts de suralimentation ou de wastegate dans le 01.",
+        "Avec la DSG7, regardez le 02 (embrayages, mécatronique), puis faites un démarrage en côte.",
+        "Sur la GTI, enregistrez pression de turbo demandée et mesurée sur une pleine charge avant de payer.",
+        "Lisez le radar avant et l'aide au stationnement : un défaut à cet endroit trahit souvent un avant refait."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Is there SFD on a Polo AW?",
+          "a": "Not on most. A few units of late facelift cars may be protected; the app shows the refusal if one is."
+        },
+        {
+          "q": "Can I log the Polo GTI?",
+          "a": "Yes, up to nine values at once with CSV export, and 0-100 and 100-200 in the Performance hub."
+        },
+        {
+          "q": "Are the Ibiza 6F, Arona and T-Cross the same?",
+          "a": "They share the platform and protocol, so reading works the same way."
+        },
+        {
+          "q": "Which adapter should I take?",
+          "a": "A fast BLE model such as the vLinker MC+ if you log, a vGate iCar Pro 2S otherwise."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Y a-t-il du SFD sur une Polo AW ?",
+          "a": "Sur la plupart, non. Quelques modules de restylées récentes peuvent l'avoir, et l'appli affiche alors le refus."
+        },
+        {
+          "q": "Peut-on faire des logs sur une Polo GTI ?",
+          "a": "Oui, jusqu'à neuf groupes à la fois avec export CSV, plus le 0-100 et le 100-200 dans le Hub performance."
+        },
+        {
+          "q": "Ibiza 6F, Arona et T-Cross, c'est pareil ?",
+          "a": "Même plateforme et même protocole, la lecture se fait de la même façon."
+        },
+        {
+          "q": "Quel boîtier choisir ?",
+          "a": "Un BLE rapide comme le vLinker MC+ si vous faites des logs, un vGate iCar Pro 2S sinon."
+        }
+      ]
     }
   },
   {
     "slug": "vw-tiguan-1",
     "brand": "Volkswagen",
     "model": "Tiguan 1 (5N)",
-    "codes": ["5N", "5N1", "5N2"],
+    "codes": [
+      "5N",
+      "5N1",
+      "5N2"
+    ],
     "years": "2007-2016",
     "platform": "PQ35",
     "protocol": "mixed",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-golf-6",
     "frName": "le Volkswagen Tiguan 1 (5N)",
     "note": {
       "en": "Early 5N models use TP 2.0 and facelifts mix TP 2.0 with 11-bit UDS, including Haldex AWD and EPB modules.",
       "fr": "Les premiers 5N sont en TP 2.0 puis les restylés mêlent TP 2.0 et UDS 11 bits, y compris Haldex et frein de parking électrique."
+    },
+    "seoTitle": {
+      "en": "VW Tiguan 1 (5N) OBD diagnostics",
+      "fr": "Diagnostic VW Tiguan 1 (5N, 2007-2016)"
+    },
+    "metaDesc": {
+      "en": "VW Tiguan 1 (5N, 2007-2016) diagnostics from a phone: TP 2.0 and UDS, Haldex, parking brake, 1.4 TSI chain, TDI filter, mileage and VIN checks.",
+      "fr": "Tiguan 1 (5N, 2007-2016) au téléphone : TP 2.0 et UDS, Haldex, frein de parking, chaîne du 1.4 TSI, FAP, kilométrage et VIN avant achat."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Volkswagen Tiguan 1 (5N, 2007-2016) by protocol. Early cars use TP 2.0 and later ones mix it with UDS. The four-wheel-drive and parking brake units are read along with the rest.",
+      "fr": "Oui, VAG Scope prend en charge le Volkswagen Tiguan 1 (5N, 2007-2016) par son protocole. Les premiers sont en TP 2.0, les suivants y ajoutent de l'UDS. Le Haldex et le frein de parking se lisent avec le reste."
+    },
+    "obdPort": {
+      "en": "In the driver's footwell, under the dashboard on the left side.",
+      "fr": "Au-dessus du pédalier côté conducteur, à gauche sous le tableau de bord."
+    },
+    "mileageReality": {
+      "en": "Expect little on a 2008 car and noticeably more on a 2012 one, where the engine and gearbox often hold a distance. A tow bar, worn rear tyres and a low odometer together are worth a question.",
+      "fr": "Peu de choses sur un 2008, nettement plus sur un 2012 où moteur et boîte gardent souvent une distance. Un attelage, des pneus arrière finis et un petit compteur : posez la question."
+    },
+    "checkpoints": {
+      "en": [
+        "Read unit 22 (four-wheel drive) on a 4Motion and ask for the oil change record of the rear coupling: its pump clogs when neglected.",
+        "On the 1.4 TSI, listen for the timing chain at cold start and check misfires and oil consumption.",
+        "On the 2.0 TDI, confirm the emissions recall by VIN, then read EGR and particulate filter faults.",
+        "With a panoramic roof, look for damp under the carpets and for odd faults in the comfort units: blocked drains end up there."
+      ],
+      "fr": [
+        "Sur un 4Motion, lisez le calculateur 22 et demandez les vidanges de Haldex. La pompe s'encrasse quand on l'oublie.",
+        "Sur le 1.4 TSI, écoutez la chaîne à froid, regardez les ratés et la consommation d'huile.",
+        "Sur le 2.0 TDI, faites confirmer le rappel antipollution avec le VIN, puis lisez EGR et FAP.",
+        "Avec le toit panoramique, soulevez les moquettes. Des évacuations bouchées finissent en défauts bizarres côté confort."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Does VAG Scope read the Haldex unit?",
+          "a": "Yes, as unit 22 on 4Motion cars, with faults and live data."
+        },
+        {
+          "q": "Is my 2008 Tiguan TP 2.0?",
+          "a": "Most of it, yes. The app finds out for each unit."
+        },
+        {
+          "q": "Can the parking brake be read?",
+          "a": "Yes, unit 53 gives faults, measuring blocks and the basic settings it accepts."
+        },
+        {
+          "q": "Can I reset the service reminder?",
+          "a": "Yes, from the cluster, with a backup and a read-back."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Peut-on lire le Haldex ?",
+          "a": "Oui, c'est le calculateur 22 des 4Motion, défauts et mesures comprises."
+        },
+        {
+          "q": "Mon Tiguan de 2008 est-il en TP 2.0 ?",
+          "a": "Pour l'essentiel, oui. L'appli vérifie calculateur par calculateur."
+        },
+        {
+          "q": "Le frein de parking électrique se lit-il ?",
+          "a": "Oui, au 53 : défauts, blocs de mesures et réglages de base acceptés par le calculateur."
+        },
+        {
+          "q": "Peut-on remettre l'entretien à zéro ?",
+          "a": "Oui, depuis le combiné, avec sauvegarde et relecture."
+        }
+      ]
     }
   },
   {
     "slug": "vw-tiguan-2",
     "brand": "Volkswagen",
     "model": "Tiguan 2 (AD)",
-    "codes": ["AD", "AD1", "BW2", "Allspace"],
+    "codes": [
+      "AD",
+      "AD1",
+      "BW2",
+      "Allspace"
+    ],
     "years": "2016-2023",
     "platform": "MQB",
     "protocol": "uds11",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-golf-7",
     "frName": "le Volkswagen Tiguan 2 (AD)",
     "note": {
       "en": "MQB 11-bit UDS SUV with full multi-unit scanning, mileage/VIN checks, live data, adaptations and offline coding.",
       "fr": "SUV MQB en UDS 11 bits : scan complet, contrôles kilométrage/VIN, mesures en direct, adaptations et codage hors ligne."
+    },
+    "seoTitle": {
+      "en": "VW Tiguan 2 (AD) OBD diagnostics",
+      "fr": "Diagnostic VW Tiguan 2 (AD, 2016-2023)"
+    },
+    "metaDesc": {
+      "en": "VW Tiguan 2 and Allspace (2016-2023) diagnostics from a phone: UDS scan, AdBlue and filter faults, DSG, 4Motion, mileage and VIN checks.",
+      "fr": "Tiguan 2 et Allspace (2016-2023) au téléphone : scan UDS, AdBlue, FAP, DSG, 4Motion, contrôle du kilométrage et du VIN avant achat."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Volkswagen Tiguan 2 and Allspace (2016-2023) by protocol. It is an MQB car on 11-bit UDS: scan, faults, live data, adaptation and coding work offline with an open ELM327 adapter.",
+      "fr": "Oui, VAG Scope prend en charge le Volkswagen Tiguan 2 et l'Allspace (2016-2023) par leur protocole. C'est du MQB en UDS 11 bits : scan, défauts, mesures, adaptations et codage se font hors ligne avec un ELM327 ouvert."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, near the bonnet release handle.",
+      "fr": "Sous le tableau de bord côté conducteur, près de la poignée de capot."
+    },
+    "mileageReality": {
+      "en": "MQB gives good coverage: engine, DSG, ABS, gateway and cluster usually have a distance or dated faults. Lease returns are common, so compare with the service record and look at which faults were stored at which mileage.",
+      "fr": "Le MQB est bavard : moteur, DSG, ABS, passerelle et combiné ont en général une distance ou des défauts datés au kilomètre. Beaucoup de Tiguan sortent de LLD, comparez avec le carnet."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 2.0 TDI, read AdBlue dosing, NOx sensor and particulate filter faults. An AdBlue warning is rarely cheap.",
+        "On a DSG, ask which gearbox it is and when its oil was changed, then read unit 02.",
+        "On a 4Motion, read unit 22 and compare the wear of the four tyres.",
+        "Read the front camera and radar units: calibration faults often follow a windscreen or bumper repair."
+      ],
+      "fr": [
+        "Sur le 2.0 TDI, lisez AdBlue, sondes NOx et FAP. Une alerte AdBlue se règle rarement pour trois sous.",
+        "Avec une DSG, demandez laquelle et de quand date la vidange, puis lisez le 02.",
+        "Sur un 4Motion, lisez le 22 et comparez l'usure des quatre pneus.",
+        "Lisez la caméra et le radar avant. Un défaut de calibrage suit souvent un pare-brise ou un pare-chocs remplacé."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Does the Tiguan 2 have SFD?",
+          "a": "The 2016-2023 cars on this platform generally do not. If a late unit refuses a write, the app shows its answer."
+        },
+        {
+          "q": "Is the Allspace the same?",
+          "a": "Yes for diagnosis: same platform and protocol."
+        },
+        {
+          "q": "Can I follow AdBlue and filter values?",
+          "a": "Yes, search for them by name in live data when the engine unit publishes them."
+        },
+        {
+          "q": "Does it work on the plug-in hybrid?",
+          "a": "The units answer over UDS, so faults and live data can be read."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Le Tiguan 2 a-t-il le SFD ?",
+          "a": "En général non sur les 2016-2023. Si un module récent refuse une écriture, l'appli affiche sa réponse."
+        },
+        {
+          "q": "L'Allspace se lit-il pareil ?",
+          "a": "Oui, même plateforme et même protocole."
+        },
+        {
+          "q": "Peut-on suivre l'AdBlue et le FAP ?",
+          "a": "Oui, cherchez-les par leur nom dans les mesures en direct, si le calculateur moteur les publie."
+        },
+        {
+          "q": "Et l'hybride rechargeable ?",
+          "a": "Ses calculateurs répondent en UDS, défauts et mesures se lisent donc aussi."
+        }
+      ]
     }
   },
   {
     "slug": "vw-id3",
     "brand": "Volkswagen",
     "model": "ID.3",
-    "codes": ["E1", "E11", "MEB"],
+    "codes": [
+      "E1",
+      "E11",
+      "MEB"
+    ],
     "years": "2020-",
     "platform": "MEB",
     "protocol": "uds29",
     "sfd": true,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-id4",
     "frName": "la Volkswagen ID.3",
     "note": {
       "en": "Shares MEB 29-bit CAN UDS electronics with the ID.4: offline scanning, EV telemetry and health checks work; online SFD unlock not supported.",
       "fr": "Même électronique MEB UDS 29 bits que l'ID.4 : scan, données batterie/DC-DC et bilan de santé hors ligne ; pas de déverrouillage SFD en ligne."
+    },
+    "seoTitle": {
+      "en": "VW ID.3 (MEB) OBD diagnostics",
+      "fr": "Diagnostic VW ID.3 (MEB, 2020 et plus)"
+    },
+    "metaDesc": {
+      "en": "VW ID.3 (2020 on) diagnostics from a phone: 29-bit UDS scan, 12 V and DC/DC test, faults, mileage and VIN checks, and the SFD limit.",
+      "fr": "ID.3 (2020 et plus) au téléphone : scan UDS 29 bits, test 12 V et DC/DC, défauts, kilométrage, VIN, et ce que le SFD bloque."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Volkswagen ID.3 (2020 on) by protocol. It reads the 29-bit UDS units, their faults and live data offline. Protected writes need an online SFD unlock, which the app does not do.",
+      "fr": "Oui, VAG Scope prend en charge la Volkswagen ID.3 (2020 et plus) par son protocole. Elle lit hors ligne les calculateurs en UDS 29 bits, leurs défauts et leurs mesures. L'écriture protégée demande un déverrouillage SFD en ligne, que l'appli ne fait pas."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, to the left of the steering column.",
+      "fr": "Sous le tableau de bord côté conducteur, à gauche de la colonne de direction."
+    },
+    "mileageReality": {
+      "en": "On MEB several units keep a distance or date their faults by mileage, so the check is usually informative. It says nothing about battery health: ask for a capacity test for that.",
+      "fr": "Sur MEB, plusieurs calculateurs gardent une distance ou datent leurs défauts au kilomètre, le contrôle est donc assez parlant. Il ne dit rien de la santé de la batterie : pour ça, demandez un test de capacité."
+    },
+    "checkpoints": {
+      "en": [
+        "Run the bundled 12 V DC/DC procedure: in READY mode the supply should stay at 13.0 V or more.",
+        "Look for low-voltage faults first. A weak 12 V battery sets off alerts in half the car.",
+        "Read the charging and thermal management units, and charge once on AC and once on DC if you can.",
+        "Ask which software version the car runs and whether the update campaigns were completed."
+      ],
+      "fr": [
+        "Lancez la procédure fournie pour le convertisseur DC/DC : en mode READY, le réseau 12 V doit rester à 13,0 V ou plus.",
+        "Cherchez d'abord les sous-tensions. Une batterie 12 V fatiguée met la moitié de la voiture en alerte.",
+        "Lisez la charge et la gestion thermique, et essayez si possible une charge sur borne AC et une sur borne rapide.",
+        "Demandez la version logicielle et si les campagnes de mise à jour ont été faites."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Which demo car is closest to an ID.3?",
+          "a": "The ID.4 GTX in the app. It has the same MEB electronics and the DC/DC procedure runs on it."
+        },
+        {
+          "q": "Does VAG Scope measure the battery capacity?",
+          "a": "No. It reads the values the units publish, and it is not a battery certificate."
+        },
+        {
+          "q": "Can I code an ID.3?",
+          "a": "Not the protected units. SFD needs a token from a manufacturer server and the app has no internet permission."
+        },
+        {
+          "q": "Is it safe to plug an adapter into an electric car?",
+          "a": "The socket is on the 12 V network. Stay parked, unplug the adapter afterwards."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Quelle voiture de démo se rapproche d'une ID.3 ?",
+          "a": "L'ID.4 GTX. Même électronique MEB, et la procédure DC/DC tourne dessus."
+        },
+        {
+          "q": "Peut-on mesurer la capacité de la batterie ?",
+          "a": "Non. L'appli lit ce que publient les calculateurs, elle ne délivre pas de certificat de batterie."
+        },
+        {
+          "q": "Peut-on coder une ID.3 ?",
+          "a": "Pas les modules protégés. Le SFD demande un jeton du constructeur et l'appli n'a pas accès à internet."
+        },
+        {
+          "q": "Peut-on brancher un boîtier sur une électrique ?",
+          "a": "Oui, la prise est sur le réseau 12 V. Restez garé et débranchez-le ensuite."
+        }
+      ]
     }
   },
   {
     "slug": "audi-a3-8y",
     "brand": "Audi",
     "model": "Audi A3 (8Y)",
-    "codes": ["8Y", "8Y1", "8YA", "S3 8Y"],
+    "codes": [
+      "8Y",
+      "8Y1",
+      "8YA",
+      "S3 8Y"
+    ],
     "years": "2020-",
     "platform": "MQB-evo",
     "protocol": "uds29",
     "sfd": true,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-golf-8",
     "frName": "l'Audi A3 (8Y)",
     "note": {
       "en": "MQB-evo 11-bit and 29-bit UDS architecture; offline scanning, faults, live data and mileage/VIN checks work, online SFD unlock not supported.",
       "fr": "Architecture MQB-evo en UDS 11 et 29 bits : scan, défauts, mesures en direct et bilans kilométrage/VIN hors ligne ; pas de SFD en ligne."
+    },
+    "seoTitle": {
+      "en": "Audi A3 8Y OBD diagnostics and SFD",
+      "fr": "Diagnostic Audi A3 8Y (2020+) et SFD"
+    },
+    "metaDesc": {
+      "en": "Audi A3 and S3 8Y (2020 on) diagnostics from a phone: 11 and 29-bit UDS scan, faults, live data, mileage and VIN checks, and the SFD limit.",
+      "fr": "Audi A3 et S3 8Y (2020 et plus) au téléphone : scan UDS 11 et 29 bits, défauts, mesures, kilométrage, VIN, et ce que le SFD bloque."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Audi A3 8Y (2020 on) by protocol. Scan, faults, live data, mileage and VIN checks work offline on 11 and 29-bit UDS. Coding a protected module needs an online SFD unlock, which the app does not do.",
+      "fr": "Oui, VAG Scope prend en charge l'Audi A3 8Y (2020 et plus) par son protocole. Scan, défauts, mesures, kilométrage et VIN se lisent hors ligne en UDS 11 et 29 bits. Pour coder un module protégé, il faut un déverrouillage SFD en ligne, que l'appli ne fait pas."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, left of the steering column.",
+      "fr": "Sous le tableau de bord côté conducteur, à gauche de la colonne de direction."
+    },
+    "mileageReality": {
+      "en": "Several units keep a distance or date their faults by mileage, so even a young car gives something to compare. On a three-year-old lease return, look at the mileage of the first stored faults.",
+      "fr": "Plusieurs calculateurs gardent une distance ou datent leurs défauts au kilomètre, il y a donc de quoi comparer même sur une voiture jeune. Sur un retour de LLD, regardez à quel kilométrage sont apparus les premiers défauts."
+    },
+    "checkpoints": {
+      "en": [
+        "Read every unit for low-voltage faults first: they explain many driver-assistance alerts on this generation.",
+        "On mild-hybrid versions, read the 48 V starter-generator and converter units.",
+        "On an S3 or RS 3, log boost, intake temperature and DSG temperature on one full-load pull.",
+        "Look for calibration faults in the camera and radar units after a windscreen or bumper repair."
+      ],
+      "fr": [
+        "Commencez par les sous-tensions : elles expliquent bien des alertes d'aides à la conduite sur cette génération.",
+        "Sur les micro-hybrides, lisez l'alterno-démarreur 48 V et le convertisseur.",
+        "Sur S3 et RS 3, enregistrez turbo, température d'admission et de DSG sur une pleine charge.",
+        "Cherchez les défauts de calibrage de caméra et de radar après un pare-brise ou un pare-chocs remplacé."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Can I code an Audi A3 8Y with an ELM327?",
+          "a": "Only modules that are not protected. The adapter is not the limit, the SFD token is."
+        },
+        {
+          "q": "Does reading also need SFD?",
+          "a": "No. Faults, live data, identification and coding can be read without it."
+        },
+        {
+          "q": "Does it time a 0-100 on an S3 8Y?",
+          "a": "Yes, the Performance hub reads speed from the car and the phone sensors."
+        },
+        {
+          "q": "Is it the same as a Golf 8?",
+          "a": "Same platform family and the same limits, with Audi units of its own."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Peut-on coder une A3 8Y avec un ELM327 ?",
+          "a": "Seulement les modules non protégés. Le boîtier n'y est pour rien, il manque le jeton SFD."
+        },
+        {
+          "q": "Faut-il le SFD pour lire ?",
+          "a": "Non. Défauts, mesures, identification et codage se lisent sans."
+        },
+        {
+          "q": "Peut-on chronométrer un 0-100 en S3 8Y ?",
+          "a": "Oui, le Hub performance utilise la vitesse de la voiture et les capteurs du téléphone."
+        },
+        {
+          "q": "Est-ce comme une Golf 8 ?",
+          "a": "Même famille de plateforme et mêmes limites, avec quelques calculateurs propres à Audi."
+        }
+      ]
     }
   },
   {
     "slug": "audi-a4-b7",
     "brand": "Audi",
     "model": "Audi A4 (B7)",
-    "codes": ["B7", "8E", "8EC", "8ED"],
+    "codes": [
+      "B7",
+      "8E",
+      "8EC",
+      "8ED"
+    ],
     "years": "2005-2008",
     "platform": "B7",
     "protocol": "tp20",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "audi-a6-c6",
     "frName": "l'Audi A4 (B7)",
     "note": {
       "en": "CAN TP 2.0 on main drivetrain modules (note: some early B7 comfort or K-line-only units do not sit on CAN-only ELM327 paths).",
       "fr": "CAN TP 2.0 sur les calculateurs principaux (certains anciens modules confort en ligne K pure ne passent pas via ELM327 CAN)."
+    },
+    "seoTitle": {
+      "en": "Audi A4 B7 (8E) OBD diagnostics",
+      "fr": "Diagnostic Audi A4 B7 (8E, 2005-2008)"
+    },
+    "metaDesc": {
+      "en": "Audi A4 B7 (8E, 2005-2008) diagnostics from a phone: TP 2.0 on the main units, K-line limits, 2.0 TFSI, TDI and Multitronic checks, mileage, VIN.",
+      "fr": "Audi A4 B7 (8E, 2005-2008) au téléphone : TP 2.0, limites de la K-line, 2.0 TFSI, TDI, Multitronic, contrôle du kilométrage et du VIN."
+    },
+    "answer": {
+      "en": "Mostly yes. VAG Scope reads the Audi A4 B7 (8E, 2005-2008) units that sit on CAN with TP 2.0, such as engine, gearbox and ABS. Some comfort units only speak K-line, which an ELM327 app of this kind does not cover.",
+      "fr": "En grande partie. VAG Scope lit les calculateurs de l'Audi A4 B7 (8E, 2005-2008) qui sont sur le CAN en TP 2.0 : moteur, boîte, ABS et quelques autres. Certains modules de confort ne parlent que K-line, et ceux-là ne sont pas pris en charge."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, above the pedals.",
+      "fr": "Sous le tableau de bord côté conducteur, au-dessus des pédales."
+    },
+    "mileageReality": {
+      "en": "A B7 stores little: the cluster, sometimes the engine, and the faults that carry a mileage. Expect \"insufficient data\" more often than not, and lean on invoices and test reports.",
+      "fr": "Une B7 garde peu de chose : le combiné, parfois le moteur, et les défauts datés au kilomètre. « Données insuffisantes » est la réponse la plus courante. Les factures et le contrôle technique feront le reste."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 2.0 TFSI, ask about the cam follower of the high-pressure pump and the crankcase breather, and compare rail pressure with its target.",
+        "On a Multitronic, drive slowly in traffic, feel for judder, ask for oil change invoices and read unit 02.",
+        "On the 2.7 and 3.0 TDI, read intake flap faults and listen for the chain at cold start.",
+        "On the 2.0 TDI with unit injectors, look at injector balance values and ask about the oil pump drive."
+      ],
+      "fr": [
+        "Sur le 2.0 TFSI, demandez le poussoir de pompe haute pression et le reniflard, et comparez la pression de rail à sa consigne.",
+        "Avec une Multitronic, roulez doucement dans les bouchons, cherchez les saccades, exigez les factures de vidange et lisez le 02.",
+        "Sur 2.7 et 3.0 TDI, lisez les défauts de volets d'admission et écoutez la chaîne à froid.",
+        "Sur le 2.0 TDI injecteurs-pompes, regardez l'équilibrage des injecteurs et demandez l'entraînement de pompe à huile."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Why do some B7 units not answer?",
+          "a": "They are on K-line only. The app reads the CAN units and says which ones stay silent."
+        },
+        {
+          "q": "Is the A4 B6 covered?",
+          "a": "No, it is largely a K-line car."
+        },
+        {
+          "q": "Can the engine be logged?",
+          "a": "Yes, measuring blocks by name or number, with charts and CSV."
+        },
+        {
+          "q": "Is the RS 4 B7 read the same way?",
+          "a": "Its main units are on CAN too, with the same K-line limit for some comfort units."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Pourquoi certains calculateurs de B7 ne répondent-ils pas ?",
+          "a": "Ils sont uniquement en K-line. L'appli lit ceux du CAN et indique ceux qui restent muets."
+        },
+        {
+          "q": "L'A4 B6 est-elle compatible ?",
+          "a": "Non, elle est en grande partie en K-line."
+        },
+        {
+          "q": "Peut-on faire des logs moteur ?",
+          "a": "Oui, blocs de mesures par nom ou par numéro, courbes et CSV."
+        },
+        {
+          "q": "Et la RS 4 B7 ?",
+          "a": "Ses calculateurs principaux sont aussi sur le CAN, avec la même limite pour une partie du confort."
+        }
+      ]
     }
   },
   {
     "slug": "audi-a6-c8",
     "brand": "Audi",
     "model": "Audi A6 (C8)",
-    "codes": ["C8", "4K", "4K2", "4K5"],
+    "codes": [
+      "C8",
+      "4K",
+      "4K2",
+      "4K5"
+    ],
     "years": "2018-",
     "platform": "MLB-evo",
     "protocol": "uds11",
     "sfd": true,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "audi-a4-b9",
     "frName": "l'Audi A6 (C8)",
     "note": {
       "en": "MLB-evo UDS architecture with SFD on newer model years; offline scanning, live data, mileage and VIN health checks work cleanly.",
       "fr": "Architecture MLB-evo en UDS avec SFD sur les millésimes récents ; scan, mesures et bilans kilométrage/VIN fonctionnent hors ligne."
+    },
+    "seoTitle": {
+      "en": "Audi A6 C8 (4K) OBD diagnostics and SFD",
+      "fr": "Diagnostic Audi A6 C8 (4K, 2018 et plus)"
+    },
+    "metaDesc": {
+      "en": "Audi A6 C8 (2018 on) diagnostics from a phone: UDS scan, faults, 48 V system, air suspension, live data, mileage and VIN checks, SFD limit.",
+      "fr": "Audi A6 C8 (2018 et plus) au téléphone : scan UDS, défauts, réseau 48 V, suspension pneumatique, mesures, kilométrage, VIN et limite du SFD."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Audi A6 C8 (4K, 2018 on) by protocol. Scan, faults, live data and the mileage and VIN checks work offline. On newer model years SFD locks writing to protected modules, which needs an online unlock.",
+      "fr": "Oui, VAG Scope prend en charge l'Audi A6 C8 (4K, 2018 et plus) par son protocole. Scan, défauts, mesures, kilométrage et VIN se lisent hors ligne. Sur les millésimes récents, le SFD bloque l'écriture des modules protégés, qui demande un déverrouillage en ligne."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, near the bonnet release.",
+      "fr": "Sous le tableau de bord côté conducteur, près de la tirette de capot."
+    },
+    "mileageReality": {
+      "en": "A C8 has many units and several keep a distance or date their faults by mileage. These are motorway cars with big mileages, so the check on an import or an auction car earns its keep.",
+      "fr": "La C8 a beaucoup de calculateurs, et plusieurs gardent une distance ou datent leurs défauts au kilomètre. Ces voitures avalent de l'autoroute : sur une importée ou une voiture de vente aux enchères, le contrôle est vite rentabilisé."
+    },
+    "checkpoints": {
+      "en": [
+        "Read the 48 V units (starter-generator, battery, converter) on mild hybrids and ask whether recalls on them were done.",
+        "Look at low-voltage faults and their mileage before chasing a list of driver-assistance alerts.",
+        "With air suspension, read its unit and look at the height after the car has been parked for an hour.",
+        "On the V6 TDI, read AdBlue, NOx and particulate filter faults."
+      ],
+      "fr": [
+        "Sur les micro-hybrides, lisez le réseau 48 V (alterno-démarreur, batterie, convertisseur) et demandez si les rappels ont été faits.",
+        "Regardez les sous-tensions et leur kilométrage avant de courir après dix alertes d'aides à la conduite.",
+        "Avec la suspension pneumatique, lisez son calculateur et vérifiez l'assiette après une heure à l'arrêt.",
+        "Sur le V6 TDI, lisez AdBlue, NOx et FAP."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Can I code an Audi A6 C8 offline?",
+          "a": "Only what is not protected. Recent model years lock many modules with SFD."
+        },
+        {
+          "q": "Does VAG Scope cover the A7 and the RS 6 C8?",
+          "a": "They share the platform, so reading works in the same way, with the same SFD limit."
+        },
+        {
+          "q": "Can I read faults without the dealer?",
+          "a": "Yes, on every unit that answers, with their context and a signed PDF."
+        },
+        {
+          "q": "Does it need internet?",
+          "a": "No. The app has no internet permission."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Peut-on coder une A6 C8 hors ligne ?",
+          "a": "Seulement ce qui n'est pas protégé. Les millésimes récents verrouillent beaucoup de modules avec le SFD."
+        },
+        {
+          "q": "A7 et RS 6 C8 sont-elles compatibles ?",
+          "a": "Même plateforme : la lecture est la même, la limite SFD aussi."
+        },
+        {
+          "q": "Peut-on lire les défauts sans passer chez Audi ?",
+          "a": "Oui, sur tous les calculateurs qui répondent, avec leur contexte et un PDF signé."
+        },
+        {
+          "q": "Faut-il une connexion ?",
+          "a": "Non, l'appli n'a pas accès à internet."
+        }
+      ]
     }
   },
   {
     "slug": "audi-q5-8r",
     "brand": "Audi",
     "model": "Audi Q5 (8R)",
-    "codes": ["8R", "8RB"],
+    "codes": [
+      "8R",
+      "8RB"
+    ],
     "years": "2008-2017",
     "platform": "MLB",
     "protocol": "uds11",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "audi-a4-b8",
     "frName": "l'Audi Q5 (8R)",
     "note": {
       "en": "MLB 11-bit UDS SUV sharing electronics with the A4 B8: full offline fault scans, mileage/VIN checks, live data and coding.",
       "fr": "SUV MLB UDS 11 bits proche de l'A4 B8 : scan complet, contrôles kilométrage/VIN, mesures en direct et codage hors ligne."
+    },
+    "seoTitle": {
+      "en": "Audi Q5 8R OBD diagnostics",
+      "fr": "Diagnostic Audi Q5 8R (2008-2017)"
+    },
+    "metaDesc": {
+      "en": "Audi Q5 8R (2008-2017) diagnostics from a phone: UDS scan, 2.0 TFSI oil use, S tronic, TDI filter, quattro checks, mileage and VIN before buying.",
+      "fr": "Audi Q5 8R (2008-2017) au téléphone : scan UDS, consommation d'huile du 2.0 TFSI, S tronic, FAP, quattro, kilométrage et VIN avant achat."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Audi Q5 8R (2008-2017) by protocol. It shares its UDS electronics with the A4 B8, so the whole car can be scanned, logged and coded offline with an open ELM327 adapter.",
+      "fr": "Oui, VAG Scope prend en charge l'Audi Q5 8R (2008-2017) par son protocole. Son électronique UDS est celle de l'A4 B8 : scan, mesures et codage de toute la voiture se font hors ligne avec un ELM327 ouvert."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, left of the steering column.",
+      "fr": "Sous le tableau de bord côté conducteur, à gauche de la colonne de direction."
+    },
+    "mileageReality": {
+      "en": "Engine, gearbox, ABS and cluster are the useful sources on an 8R, along with faults stored with a mileage. Replaced gearboxes and mechatronics units are not rare, and they bring their own history.",
+      "fr": "Sur un 8R, moteur, boîte, ABS et combiné sont les bonnes sources, avec les défauts datés au kilomètre. Les boîtes et mécatroniques remplacées ne sont pas rares, et elles arrivent avec leur propre passé."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 2.0 TFSI up to about 2012, ask how much oil it uses per 1,000 km and whether the chain tensioner was replaced.",
+        "On the 7-speed S tronic, read unit 02 for mechatronics and clutch pressure faults, then manoeuvre hot.",
+        "On the 2.0 and 3.0 TDI, read EGR, intake flap and particulate filter faults, and confirm recalls by VIN.",
+        "Compare the four tyres: uneven wear is hard on the centre differential."
+      ],
+      "fr": [
+        "Sur le 2.0 TFSI jusqu'en 2012 environ, demandez la consommation d'huile aux 1 000 km et si le tendeur de chaîne a été changé.",
+        "Avec la S tronic 7, lisez le 02 (mécatronique, pression d'embrayage), puis manœuvrez à chaud.",
+        "Sur 2.0 et 3.0 TDI, lisez EGR, volets d'admission et FAP, et faites confirmer les rappels avec le VIN.",
+        "Comparez les quatre pneus : une usure inégale fatigue le différentiel central."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Is the Q5 8R the same as an A4 B8?",
+          "a": "For diagnosis, nearly: same platform, same UDS, plus SUV-specific units."
+        },
+        {
+          "q": "Can I read the SQ5 TDI?",
+          "a": "Yes, with the same functions. Its gearbox is a torque converter automatic."
+        },
+        {
+          "q": "Is there SFD?",
+          "a": "No, it predates it."
+        },
+        {
+          "q": "Which values should I watch on a test drive?",
+          "a": "Boost specified and actual, gearbox temperature and misfire counts if it is a TFSI."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Un Q5 8R, c'est une A4 B8 ?",
+          "a": "Presque, côté diagnostic : même plateforme, même UDS, quelques calculateurs de SUV en plus."
+        },
+        {
+          "q": "Le SQ5 TDI se lit-il ?",
+          "a": "Oui, avec les mêmes fonctions. Sa boîte est une automatique à convertisseur."
+        },
+        {
+          "q": "Y a-t-il du SFD ?",
+          "a": "Non, il date d'avant."
+        },
+        {
+          "q": "Que regarder pendant l'essai ?",
+          "a": "Turbo demandé et mesuré, température de boîte, et les ratés si c'est un TFSI."
+        }
+      ]
     }
   },
   {
     "slug": "audi-q5-fy",
     "brand": "Audi",
     "model": "Audi Q5 (FY)",
-    "codes": ["FY", "FYB"],
+    "codes": [
+      "FY",
+      "FYB"
+    ],
     "years": "2017-2024",
     "platform": "MLB-evo",
     "protocol": "uds11",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "audi-a4-b9",
     "frName": "l'Audi Q5 (FY)",
     "note": {
       "en": "MLB-evo 11-bit UDS SUV; full offline reading, health checks and coding (selected 2022+ facelift modules may require online SFD for writes).",
       "fr": "SUV MLB-evo UDS 11 bits ; lecture, bilan de santé et codage hors ligne (quelques modules 2022+ peuvent demander SFD en ligne)."
+    },
+    "seoTitle": {
+      "en": "Audi Q5 FY OBD diagnostics",
+      "fr": "Diagnostic Audi Q5 FY (2017-2024)"
+    },
+    "metaDesc": {
+      "en": "Audi Q5 FY (2017-2024) diagnostics from a phone: UDS scan, AdBlue, S tronic, quattro ultra, live data, mileage and VIN checks, late SFD units.",
+      "fr": "Audi Q5 FY (2017-2024) au téléphone : scan UDS, AdBlue, S tronic, quattro ultra, mesures, kilométrage, VIN, et le SFD des derniers modèles."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Audi Q5 FY (2017-2024) by protocol. It is an 11-bit UDS car that can be scanned, logged and coded offline. Some modules of cars from about 2022 may need an online SFD unlock before a write.",
+      "fr": "Oui, VAG Scope prend en charge l'Audi Q5 FY (2017-2024) par son protocole. Il est en UDS 11 bits : scan, mesures et codage se font hors ligne. Quelques modules des voitures de 2022 et après peuvent demander un déverrouillage SFD en ligne avant d'écrire."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, near the bonnet release.",
+      "fr": "Sous le tableau de bord côté conducteur, près de la tirette de capot."
+    },
+    "mileageReality": {
+      "en": "Most main units keep a distance or date their faults by mileage. Lease and import cars dominate the market, so set the result next to the digital service record.",
+      "fr": "La plupart des gros calculateurs gardent une distance ou datent leurs défauts au kilomètre. Beaucoup de Q5 viennent de LLD ou d'import, mettez le résultat en face du carnet numérique."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 2.0 TDI, read AdBlue pump, NOx sensor and particulate filter faults.",
+        "On the 2.0 TFSI, look for coolant loss around the thermostat housing and read temperature faults in unit 01.",
+        "On the 7-speed S tronic, ask when the oil was changed and read unit 02.",
+        "On cars with quattro ultra, read unit 22 and check that four tyres match."
+      ],
+      "fr": [
+        "Sur le 2.0 TDI, lisez pompe AdBlue, sondes NOx et FAP.",
+        "Sur le 2.0 TFSI, cherchez une fuite de liquide vers le boîtier de thermostat et les défauts de température dans le 01.",
+        "Avec la S tronic 7, demandez la date de vidange et lisez le 02.",
+        "Avec quattro ultra, lisez le 22 et vérifiez que les quatre pneus sont les mêmes."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Does the Q5 FY have SFD?",
+          "a": "Most do not. From about 2022 some modules may be protected, and the app shows the refusal."
+        },
+        {
+          "q": "Can the PHEV be read?",
+          "a": "Yes, its units answer over UDS: faults, live data, mileage and VIN."
+        },
+        {
+          "q": "Is a Q5 FY like an A4 B9?",
+          "a": "Same platform family and the same protocol."
+        },
+        {
+          "q": "Does a clean mileage result prove the odometer?",
+          "a": "No. Units can be changed together, so check the records as well."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Le Q5 FY a-t-il le SFD ?",
+          "a": "La plupart, non. À partir de 2022 environ, quelques modules peuvent être protégés et l'appli affiche le refus."
+        },
+        {
+          "q": "L'hybride rechargeable se lit-il ?",
+          "a": "Oui, en UDS : défauts, mesures, kilométrage et VIN."
+        },
+        {
+          "q": "Q5 FY et A4 B9, même combat ?",
+          "a": "Même famille de plateforme et même protocole."
+        },
+        {
+          "q": "Un bon résultat garantit-il le compteur ?",
+          "a": "Non. Plusieurs calculateurs peuvent être corrigés ensemble, gardez un œil sur les papiers."
+        }
+      ]
     }
   },
   {
     "slug": "skoda-octavia-2",
     "brand": "Škoda",
     "model": "Octavia 2 (1Z)",
-    "codes": ["1Z", "1Z3", "1Z5"],
+    "codes": [
+      "1Z",
+      "1Z3",
+      "1Z5"
+    ],
     "years": "2004-2013",
     "platform": "PQ35",
     "protocol": "mixed",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-golf-6",
     "frName": "la Škoda Octavia 2 (1Z)",
     "note": {
       "en": "Early 1Z builds use TP 2.0 and post-2009 facelifts mix TP 2.0 with 11-bit UDS, switched automatically unit by unit.",
       "fr": "TP 2.0 sur les premières 1Z et mixte TP 2.0 + UDS 11 bits après le restylage de 2009, gérés automatiquement."
+    },
+    "seoTitle": {
+      "en": "Škoda Octavia 2 (1Z) OBD diagnostics",
+      "fr": "Diagnostic Škoda Octavia 2 (1Z, 2004-2013)"
+    },
+    "metaDesc": {
+      "en": "Škoda Octavia 2 (1Z, 2004-2013) diagnostics from a phone: TP 2.0 and UDS, 1.9 and 2.0 TDI, 1.4 TSI chain, DSG, taxi mileage and VIN checks.",
+      "fr": "Octavia 2 (1Z, 2004-2013) au téléphone : TP 2.0 et UDS, 1.9 et 2.0 TDI, chaîne du 1.4 TSI, DSG, kilométrage des taxis et VIN."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Škoda Octavia 2 (1Z, 2004-2013) by protocol. Early cars are TP 2.0 throughout; after the 2009 facelift engine and cluster often move to UDS, and the app follows unit by unit.",
+      "fr": "Oui, VAG Scope prend en charge la Škoda Octavia 2 (1Z, 2004-2013) par son protocole. Les premières sont toutes en TP 2.0 ; après le restylage de 2009, moteur et combiné passent souvent en UDS. L'appli suit calculateur par calculateur."
+    },
+    "obdPort": {
+      "en": "In the driver's footwell, under the dashboard beside the bonnet release.",
+      "fr": "Au-dessus du pédalier côté conducteur, à côté de la tirette de capot."
+    },
+    "mileageReality": {
+      "en": "Early cars keep little outside the cluster and some diesel units. Facelift cars give more. Many worked as taxis or fleet cars, so wear and paperwork count as much as the reading.",
+      "fr": "Les premières gardent peu de chose en dehors du combiné et de certains diesels. Les restylées en donnent plus. Beaucoup ont fait taxi ou voiture de société, l'usure et les factures comptent donc autant que la lecture."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 2.0 TDI with unit injectors, look for coolant loss and ask about cylinder head work.",
+        "On the 1.9 TDI, read boost specified and actual and the intake air and EGR values under load.",
+        "On the 1.4 TSI, listen for the chain at a cold start and read misfires.",
+        "On a DSG, find out if it is the dry-clutch 7-speed or the wet-clutch 6-speed, then read unit 02."
+      ],
+      "fr": [
+        "Sur le 2.0 TDI injecteurs-pompes, cherchez une perte de liquide de refroidissement et demandez si la culasse a été touchée.",
+        "Sur le 1.9 TDI, comparez turbo demandé et mesuré, et regardez débit d'air et EGR en charge.",
+        "Sur le 1.4 TSI, écoutez la chaîne à froid et lisez les ratés.",
+        "Avec une DSG, sachez si c'est la 7 à sec ou la 6 à bain d'huile, puis lisez le 02."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Is an Octavia 2 read like a Golf?",
+          "a": "Yes: a 1Z before 2009 reads like a Golf 5, after it like a Golf 6."
+        },
+        {
+          "q": "Can I code an Octavia 2 from a phone?",
+          "a": "Yes. There is no SFD, and each write asks first and saves the old coding."
+        },
+        {
+          "q": "Does it work on an RS?",
+          "a": "Yes, petrol and diesel, with logs of boost and fuel pressure."
+        },
+        {
+          "q": "The ABS light is on but my app sees nothing, why?",
+          "a": "The app only reads the engine. The ABS answers in TP 2.0 on these cars."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Une Octavia 2 se lit-elle comme une Golf ?",
+          "a": "Oui. Avant 2009, comme une Golf 5 ; après, comme une Golf 6."
+        },
+        {
+          "q": "Peut-on la coder au téléphone ?",
+          "a": "Oui, il n'y a pas de SFD. Chaque écriture demande confirmation et l'ancien codage est gardé."
+        },
+        {
+          "q": "Et l'Octavia RS ?",
+          "a": "Oui, essence et diesel, avec les logs de turbo et de pression d'essence ou de rail."
+        },
+        {
+          "q": "Voyant ABS allumé mais mon appli ne voit rien, pourquoi ?",
+          "a": "Elle ne lit que le moteur. Sur ces voitures, l'ABS répond en TP 2.0."
+        }
+      ]
     }
   },
   {
     "slug": "skoda-octavia-4",
     "brand": "Škoda",
     "model": "Octavia 4 (NX)",
-    "codes": ["NX", "NX3", "NX5"],
+    "codes": [
+      "NX",
+      "NX3",
+      "NX5"
+    ],
     "years": "2020-",
     "platform": "MQB-evo",
     "protocol": "uds29",
     "sfd": true,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-golf-8",
     "frName": "la Škoda Octavia 4 (NX)",
     "note": {
       "en": "MQB-evo 11-bit and 29-bit UDS architecture; offline scanning, faults, live data and health/mileage/VIN checks work, online SFD unlock not supported.",
       "fr": "MQB-evo UDS 11 et 29 bits : scan, défauts, mesures et bilans santé/kilométrage/VIN hors ligne ; pas de déverrouillage SFD en ligne."
+    },
+    "seoTitle": {
+      "en": "Škoda Octavia 4 (NX) OBD and SFD",
+      "fr": "Diagnostic Škoda Octavia 4 (NX) et SFD"
+    },
+    "metaDesc": {
+      "en": "Škoda Octavia 4 (NX, 2020 on) diagnostics from a phone: 11 and 29-bit UDS scan, software faults, live data, mileage and VIN checks, SFD limit.",
+      "fr": "Octavia 4 (NX, 2020 et plus) au téléphone : scan UDS 11 et 29 bits, défauts logiciels, mesures, kilométrage, VIN et limite du SFD."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Škoda Octavia 4 (NX, 2020 on) by protocol. Scan, faults, live data, mileage and VIN checks work offline. Writing to a protected module needs an online SFD unlock, which the app does not do.",
+      "fr": "Oui, VAG Scope prend en charge la Škoda Octavia 4 (NX, 2020 et plus) par son protocole. Scan, défauts, mesures, kilométrage et VIN se lisent hors ligne. Écrire dans un module protégé demande un déverrouillage SFD en ligne, que l'appli ne fait pas."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, left of the steering column.",
+      "fr": "Sous le tableau de bord côté conducteur, à gauche de la colonne de direction."
+    },
+    "mileageReality": {
+      "en": "Several units keep a distance or date their faults by mileage. Fleet and taxi use is common, and a two-year-old Octavia can have 120,000 km, so compare before trusting the seats.",
+      "fr": "Plusieurs calculateurs gardent une distance ou datent leurs défauts au kilomètre. Flottes et taxis en raffolent : une Octavia de deux ans peut avoir 120 000 km et une sellerie impeccable."
+    },
+    "checkpoints": {
+      "en": [
+        "On cars of 2020 and 2021, expect software and infotainment faults, and ask for the update history.",
+        "On eTSI versions, read the 48 V starter-generator and converter units.",
+        "On the 2.0 TDI, read AdBlue and NOx faults: this generation doses twice, so there is more hardware to fail.",
+        "Read low-voltage faults before judging a long list of driver-assistance alerts."
+      ],
+      "fr": [
+        "Sur les 2020 et 2021, attendez-vous à des défauts de logiciel et d'écran, et demandez l'historique des mises à jour.",
+        "Sur les eTSI, lisez l'alterno-démarreur 48 V et le convertisseur.",
+        "Sur le 2.0 TDI, lisez AdBlue et NOx. La double injection d'AdBlue fait plus de pièces à surveiller.",
+        "Regardez les sous-tensions avant de juger une longue liste d'alertes d'aides à la conduite."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Can I code an Octavia 4 without internet?",
+          "a": "Not the protected modules. SFD needs a manufacturer token."
+        },
+        {
+          "q": "Do I need SFD to clear faults?",
+          "a": "Reading is free. Clearing is usually accepted too, and the app shows the answer if a unit refuses."
+        },
+        {
+          "q": "Is it the same as a Golf 8?",
+          "a": "Same platform and protocol, so the same limits."
+        },
+        {
+          "q": "Does the app see the 48 V system?",
+          "a": "Yes, its units are read in the scan when fitted."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Peut-on coder une Octavia 4 sans internet ?",
+          "a": "Pas les modules protégés, le SFD exige un jeton du constructeur."
+        },
+        {
+          "q": "Faut-il le SFD pour effacer des défauts ?",
+          "a": "La lecture est libre. L'effacement passe en général aussi, et l'appli affiche la réponse si un calculateur refuse."
+        },
+        {
+          "q": "Est-ce comme une Golf 8 ?",
+          "a": "Même plateforme, même protocole, mêmes limites."
+        },
+        {
+          "q": "Le réseau 48 V se lit-il ?",
+          "a": "Oui, ses calculateurs apparaissent au scan si la voiture en est équipée."
+        }
+      ]
     }
   },
   {
     "slug": "skoda-superb-3",
     "brand": "Škoda",
     "model": "Superb 3 (3V)",
-    "codes": ["3V", "3V3", "3V5"],
+    "codes": [
+      "3V",
+      "3V3",
+      "3V5"
+    ],
     "years": "2015-2023",
     "platform": "MQB",
     "protocol": "uds11",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-passat-b8",
     "frName": "la Škoda Superb 3 (3V)",
     "note": {
       "en": "MQB 11-bit UDS saloon/estate sharing electronics with the Passat B8: offline scanning, health PDFs, live data and coding.",
       "fr": "Plateforme MQB UDS 11 bits proche de la Passat B8 : scan complet, rapports PDF santé/kilométrage/VIN, mesures et codage hors ligne."
+    },
+    "seoTitle": {
+      "en": "Škoda Superb 3 (3V) OBD diagnostics",
+      "fr": "Diagnostic Škoda Superb 3 (3V, 2015-2023)"
+    },
+    "metaDesc": {
+      "en": "Škoda Superb 3 (3V, 2015-2023) diagnostics from a phone: UDS scan, TDI AdBlue and filter, DSG, iV hybrid, fleet mileage and VIN checks, coding.",
+      "fr": "Superb 3 (3V, 2015-2023) au téléphone : scan UDS, AdBlue et FAP, DSG, hybride iV, kilométrage des VTC et flottes, VIN et codage."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Škoda Superb 3 (3V, 2015-2023) by protocol. It is an MQB car on 11-bit UDS, close to the Passat B8: full scan, live data, coding and the mileage and VIN checks work offline.",
+      "fr": "Oui, VAG Scope prend en charge la Škoda Superb 3 (3V, 2015-2023) par son protocole. C'est du MQB en UDS 11 bits, très proche de la Passat B8 : scan complet, mesures, codage, kilométrage et VIN se font hors ligne."
+    },
+    "obdPort": {
+      "en": "Under the dashboard on the driver's side, above the bonnet release.",
+      "fr": "Sous le tableau de bord côté conducteur, au-dessus de la tirette de capot."
+    },
+    "mileageReality": {
+      "en": "Engine, DSG, ABS, gateway and cluster give several points to compare. The Superb is a chauffeur and company car above all, so an odometer that looks low for its year deserves the in-depth check.",
+      "fr": "Moteur, DSG, ABS, passerelle et combiné donnent plusieurs points de comparaison. La Superb est avant tout une voiture de VTC et de société : un compteur bien sage pour l'année mérite le contrôle approfondi."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 2.0 TDI, read AdBlue, NOx and particulate filter faults and look at the soot and ash values.",
+        "On a DSG, ask for the oil change at the right interval and read unit 02, above all past 150,000 km.",
+        "On the iV plug-in hybrid, read the high-voltage battery, charger and heater units.",
+        "On a 4x4, read unit 22 and ask about the rear coupling service."
+      ],
+      "fr": [
+        "Sur le 2.0 TDI, lisez AdBlue, NOx et FAP, et regardez suie et cendres.",
+        "Avec une DSG, demandez les vidanges et lisez le 02, surtout passé 150 000 km.",
+        "Sur l'hybride iV, lisez la batterie haute tension, le chargeur et le chauffage.",
+        "Sur une 4x4, lisez le 22 et demandez l'entretien du coupleur arrière."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Is there SFD on a Superb 3?",
+          "a": "Generally not. Coding and adaptation work offline on these cars."
+        },
+        {
+          "q": "Is a Superb 3 read like a Passat B8?",
+          "a": "Yes, same platform and protocol."
+        },
+        {
+          "q": "Can I check a hire or chauffeur car?",
+          "a": "Yes, the in-depth mileage check reads every group of every unit; compare it with the invoices."
+        },
+        {
+          "q": "Does it read the adaptive dampers?",
+          "a": "Yes, as their own unit when the car has them."
+        }
+      ],
+      "fr": [
+        {
+          "q": "La Superb 3 a-t-elle le SFD ?",
+          "a": "En général non. Codage et adaptations se font hors ligne."
+        },
+        {
+          "q": "Se lit-elle comme une Passat B8 ?",
+          "a": "Oui, même plateforme et même protocole."
+        },
+        {
+          "q": "Peut-on contrôler une ancienne VTC ?",
+          "a": "Oui. Le contrôle approfondi lit tous les groupes de tous les calculateurs, à rapprocher des factures."
+        },
+        {
+          "q": "Les amortisseurs pilotés se lisent-ils ?",
+          "a": "Oui, ils ont leur propre calculateur si la voiture en est équipée."
+        }
+      ]
     }
   },
   {
     "slug": "seat-leon-2",
     "brand": "Seat",
     "model": "Leon 2 (1P)",
-    "codes": ["1P", "1P1"],
+    "codes": [
+      "1P",
+      "1P1"
+    ],
     "years": "2005-2012",
     "platform": "PQ35",
     "protocol": "mixed",
     "sfd": false,
     "status": "protocol",
-    "page": false,
+    "page": true,
     "sibling": "vw-golf-6",
     "frName": "la Seat Leon 2 (1P)",
     "note": {
       "en": "Shares PQ35 electronics with Golf 5/6: TP 2.0 on early builds, mixed TP 2.0 and 11-bit UDS on late facelifts.",
       "fr": "Partage l'électronique PQ35 des Golf 5/6 : TP 2.0 au début, mixte TP 2.0 et UDS 11 bits sur les versions restylées."
+    },
+    "seoTitle": {
+      "en": "Seat Leon 2 (1P) OBD diagnostics",
+      "fr": "Diagnostic Seat Leon 2 (1P, 2005-2012)"
+    },
+    "metaDesc": {
+      "en": "Seat Leon 2 (1P, 2005-2012) diagnostics from a phone: TP 2.0 and UDS, Cupra 2.0 TFSI logs, TDI and DSG checks, mileage and VIN before buying.",
+      "fr": "Leon 2 (1P, 2005-2012) au téléphone : TP 2.0 et UDS, logs de Cupra 2.0 TFSI, TDI, DSG, contrôle du kilométrage et du VIN avant achat."
+    },
+    "answer": {
+      "en": "Yes, VAG Scope covers the Seat Leon 2 (1P, 2005-2012) by protocol. It has the electronics of a Golf 5, then of a Golf 6 on late cars, so it mixes TP 2.0 and UDS and the app handles both in one scan.",
+      "fr": "Oui, VAG Scope prend en charge la Seat Leon 2 (1P, 2005-2012) par son protocole. Elle a l'électronique d'une Golf 5, puis celle d'une Golf 6 sur les dernières : l'appli lit TP 2.0 et UDS dans le même scan."
+    },
+    "obdPort": {
+      "en": "In the driver's footwell, under the dashboard on the left.",
+      "fr": "Au-dessus du pédalier côté conducteur, à gauche sous le tableau de bord."
+    },
+    "mileageReality": {
+      "en": "Expect the cluster, some diesel engine units and faults that carry a mileage, with more on late cars. Many Cupras and FRs have been tuned, so look at the engine unit's identification as well as its distance.",
+      "fr": "Comptez sur le combiné, certains diesels et les défauts datés au kilomètre, un peu plus sur les dernières. Beaucoup de FR et de Cupra sont passées par une reprog, regardez donc aussi l'identification du calculateur moteur."
+    },
+    "checkpoints": {
+      "en": [
+        "On the 2.0 TFSI (FR, Cupra), check the cam follower of the high-pressure pump and compare rail and boost with their targets in a pull.",
+        "On any FR or Cupra, ask about a remap and read the identification of the engine unit.",
+        "On the 1.4 and 1.8 TSI, listen for the chain at cold start and ask about oil.",
+        "On the 2.0 TDI, read injector, EGR and particulate filter faults."
+      ],
+      "fr": [
+        "Sur le 2.0 TFSI (FR, Cupra), contrôlez le poussoir de pompe haute pression et comparez rail et turbo à leur consigne en pleine charge.",
+        "Sur toute FR ou Cupra, posez la question de la reprog et lisez l'identification du 01.",
+        "Sur 1.4 et 1.8 TSI, écoutez la chaîne à froid et parlez consommation d'huile.",
+        "Sur le 2.0 TDI, lisez injecteurs, EGR et FAP."
+      ]
+    },
+    "faqs": {
+      "en": [
+        {
+          "q": "Which measuring block shows boost on a Leon Cupra 1P?",
+          "a": "On many engines of those years it is group 115 of unit 01: engine speed, load, specified and actual boost."
+        },
+        {
+          "q": "Can VAG Scope tell whether a Leon was remapped?",
+          "a": "Not for certain. It shows the identification and the values, and unusual targets are a reason to ask."
+        },
+        {
+          "q": "Does a Leon 2 have SFD?",
+          "a": "No, coding and adaptation work offline."
+        },
+        {
+          "q": "Can I time a 0-100?",
+          "a": "Yes, in the Performance hub, with the car speed and the phone sensors."
+        }
+      ],
+      "fr": [
+        {
+          "q": "Quel bloc donne la pression de turbo sur une Leon Cupra 1P ?",
+          "a": "Sur beaucoup de moteurs de ces années, le groupe 115 du calculateur 01 : régime, charge, pression demandée, pression mesurée."
+        },
+        {
+          "q": "Peut-on savoir si une Leon est reprogrammée ?",
+          "a": "Pas avec certitude. L'appli montre l'identification et les valeurs, et des consignes inhabituelles sont une bonne raison de demander."
+        },
+        {
+          "q": "La Leon 2 a-t-elle le SFD ?",
+          "a": "Non, codage et adaptations se font hors ligne."
+        },
+        {
+          "q": "Peut-on chronométrer un 0-100 ?",
+          "a": "Oui, dans le Hub performance, avec la vitesse de la voiture et les capteurs du téléphone."
+        }
+      ]
     }
   }
 ]

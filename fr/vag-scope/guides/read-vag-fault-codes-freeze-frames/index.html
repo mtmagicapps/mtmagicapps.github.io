@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Codes défaut VW et Audi : bien les lire | VAG Scope</title>
-  <meta name="description" content="Lire les défauts de tous les calculateurs VAG, comprendre leur contexte, savoir où chercher d'abord, et pourquoi effacer un défaut ne répare rien.">
+  <meta name="description" content="Lire les codes défaut VW, Audi, Seat, Škoda sur tous les calculateurs, comprendre le kilométrage et les valeurs enregistrés, et quand effacer.">
   <meta name="theme-color" content="#0b3f4b">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
@@ -24,14 +24,14 @@
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/">
   <meta property="og:title" content="Codes défaut VW et Audi : bien les lire | VAG Scope">
-  <meta property="og:description" content="Lire les défauts de tous les calculateurs VAG, comprendre leur contexte, savoir où chercher d'abord, et pourquoi effacer un défaut ne répare rien.">
+  <meta property="og:description" content="Lire les codes défaut VW, Audi, Seat, Škoda sur tous les calculateurs, comprendre le kilométrage et les valeurs enregistrés, et quand effacer.">
   <meta property="og:image" content="https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope : vérifiez une VW, Audi, Seat ou Škoda d’occasion avant de l’acheter">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Lire les codes défaut VW et Audi et leur contexte","description":"Lire les défauts de tous les calculateurs VAG, comprendre leur contexte, savoir où chercher d'abord, et pourquoi effacer un défaut ne répare rien.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Lire les codes défaut VW et Audi et leur contexte","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Codes défaut VW et Audi : les lire et savoir où chercher","description":"Lire les codes défaut VW, Audi, Seat, Škoda sur tous les calculateurs, comprendre le kilométrage et les valeurs enregistrés, et quand effacer.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Codes défaut VW et Audi : les lire et savoir où chercher","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/"}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -61,31 +61,45 @@
   <main id="main">
     <article class="wrap doc guide">
       <p class="doc-back"><a href="/fr/vag-scope/guides/">← Tous les guides</a></p>
-      <h1>Lire les codes défaut VW et Audi et leur contexte</h1>
+      <h1>Codes défaut VW et Audi : les lire et savoir où chercher</h1>
       <p class="guide-meta">Mis à jour le <time datetime="2026-12-02">2 décembre 2026</time></p>
-      <p class="answer">Lisez la mémoire de défauts de tous les calculateurs, pas seulement du moteur, et regardez le contexte de chaque défaut : kilométrage, valeurs et compteurs du moment. Exportez le rapport avant d'effacer, car l'effacement supprime ces preuves et ne répare pas la cause.</p>
-      <h2 id="un-defaut-est-un-message-pas-un-diagnostic">Un défaut est un message, pas un diagnostic</h2>
-      <p>Un calculateur mémorise un défaut quand une valeur qu'il surveille sort de ses limites. « Pression de suralimentation trop faible » dit ce que le module a mesuré. Il ne dit pas si c'est la durite, le capteur ou le turbo qui fatigue. Le défaut indique où commencer à chercher.</p>
-      <p>Voilà pourquoi un seul défaut dans un seul module suffit rarement. Une batterie faible laisse à elle seule une douzaine de sous-tensions dans toute la voiture, et un capteur de roue dans l'ABS peut expliquer la plainte de la boîte. Scannez d'abord la voiture entière.</p>
-      <h2 id="ce-que-le-contexte-ajoute">Ce que le contexte ajoute</h2>
-      <p>Au moment où le défaut est mémorisé, beaucoup de calculateurs enregistrent une petite photo : kilométrage, régime, température d'eau, nombre d'apparitions, parfois une date. Tous ne le font pas, et beaucoup ignorent la date exacte.</p>
-      <p>Trois questions rendent cette photo utile. Le kilométrage est-il récent ou le défaut a-t-il trois ans ? Est-ce arrivé à froid, à chaud, au ralenti ou en charge ? Une fois ou quarante ? Un événement unique à 40 000 km sur une voiture qui en a 180 000, c'est du passé. Quarante fois cette semaine, c'est du travail.</p>
-      <p>Deux pièges. Un kilométrage supérieur au compteur est une contradiction franche, expliquée dans le <a href="/fr/vag-scope/guides/used-car-mileage-check/">guide du kilométrage</a>. Une date en l'an 2000 veut en général seulement dire que le module n'a jamais connu l'heure.</p>
-      <h2 id="trier-avant-de-creuser">Trier avant de creuser</h2>
-      <p>Faites trois tas. Les défauts actuels avec un symptôme clair passent en premier. Les anciens et les sporadiques viennent après. Ceux qui apparaissent dans beaucoup de calculateurs au même kilométrage vont ensemble : un seul événement, une batterie à plat par exemple, les a tous provoqués.</p>
-      <p>VAG Scope affiche pour un défaut une partie « Où chercher », avec les causes probables et les pièces que la revue du constructeur lui associe. Prenez-la comme une liste de départ classée. Vérifiez d'abord ce qui est rapide et bon marché : connecteurs, durites, batterie, fusible.</p>
-      <h2 id="enregistrer-avant-d-effacer">Enregistrer avant d'effacer</h2>
-      <p>Exportez le rapport en PDF signé ou en texte. Le PDF garde ensemble le défaut, le contexte et le VIN complet : c'est le document à donner à un garage ou sur un forum. L'appli garde aussi une sauvegarde des défauts d'un calculateur avant de les effacer.</p>
-      <p>Effacer est une écriture. Cela supprime codes et contextes et remet à zéro les moniteurs, si bien qu'un contrôle antipollution peut échouer tant que la voiture n'a pas roulé un peu. En TP 2.0 comme en UDS, l'appli demande confirmation, refuse si la batterie est trop basse et note l'action dans un journal des modifications.</p>
-      <h2 id="ce-que-l-effacement-ne-fait-pas">Ce que l'effacement ne fait pas</h2>
-      <p>Il ne répare rien. Si le défaut revient en quelques trajets, la cause est toujours là et vous avez perdu la preuve. Si le but est seulement d'éteindre un voyant avant un contrôle, la réponse honnête est de chercher la cause.</p>
-      <p>Effacez après une réparation pour voir si le défaut revient, ou quand vous traquez un défaut sporadique sans les anciens. Puis relisez au bout de quelques jours, avec le même boîtier et une batterie chargée.</p>
+      <p class="answer">Lisez les défauts de toute la voiture, pas seulement du moteur, et regardez pour chacun le kilométrage, les conditions et le nombre d'apparitions enregistrés. C'est ce qui sépare une panne en cours d'un vieux souvenir. Sauvegardez le rapport avant d'effacer : après, ces informations sont perdues.</p>
+      <h2 id="que-veut-dire-un-code-defaut">Que veut dire un code défaut ?</h2>
+      <p>Qu'une valeur est sortie de ce que le calculateur attendait, rien de plus. « Pression de suralimentation trop faible » peut venir d'une durite fendue, d'un capteur, de la N75 ou du turbo. Celui qui change le turbo sur la seule foi du code se trompe souvent.</p>
+      <p>Lisez donc toute la voiture. Une batterie à plat laisse des sous-tensions dans dix calculateurs, et un capteur de roue fichu côté ABS fait râler la boîte.</p>
+      <h2 id="qu-est-ce-que-le-contexte-d-un-defaut">Qu'est-ce que le contexte d'un défaut ?</h2>
+      <p>Beaucoup de calculateurs notent, au moment du défaut, le kilométrage, le régime, la température d'eau, le nombre d'apparitions et parfois la date. On parle aussi de freeze frame.</p>
+      <p>Un défaut apparu une fois à 40 000 km sur une voiture de 180 000 : on l'oublie. Le même quarante fois depuis le mois dernier, toujours à froid : on tient une piste.</p>
+      <p>Deux cas particuliers. Un défaut noté à un kilométrage supérieur au compteur est une contradiction, voyez le <a href="/fr/vag-scope/guides/used-car-mileage-check/">guide du kilométrage</a>. Et une date en l'an 2000 veut en général dire que le module n'a jamais eu l'heure.</p>
+      <h2 id="dans-quel-ordre-traiter-les-defauts">Dans quel ordre traiter les défauts ?</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Ce que vous voyez</th><th scope="col">Par quoi commencer</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Ce que vous voyez">Sous-tension dans plein de calculateurs</td><td data-label="Par quoi commencer">batterie, alternateur, masses</td></tr>
+          <tr><td data-label="Ce que vous voyez">Défaut présent, avec un symptôme</td><td data-label="Par quoi commencer">celui-là en premier</td></tr>
+          <tr><td data-label="Ce que vous voyez">Défaut sporadique, peu d'apparitions</td><td data-label="Par quoi commencer">connecteur, faisceau, à surveiller</td></tr>
+          <tr><td data-label="Ce que vous voyez">Plusieurs défauts au même kilométrage</td><td data-label="Par quoi commencer">chercher l'événement commun</td></tr>
+          <tr><td data-label="Ce que vous voyez">Vieux défaut, rien depuis</td><td data-label="Par quoi commencer">le noter, puis effacer</td></tr>
+        </tbody>
+      </table></div>
+      <p>Dans VAG Scope, chaque défaut a une partie « Où chercher », avec les causes probables et les pièces que le constructeur lui associe. Commencez par ce qui ne coûte rien : un connecteur oxydé, un fusible, une durite.</p>
+      <h2 id="faut-il-effacer-les-codes-defaut">Faut-il effacer les codes défaut ?</h2>
+      <p>Après une réparation, oui, pour voir s'ils reviennent. Avant, non, sauf pour isoler un défaut sporadique. Effacer ne répare rien et remet à zéro les moniteurs d'antipollution. Pour le contrôle technique, il faudra rouler un peu avant de se présenter.</p>
+      <p>Exportez d'abord le rapport, en PDF signé ou en texte. Il garde le VIN, les défauts et leur contexte, et un garage ou un forum pourra travailler dessus. L'appli met de toute façon de côté les défauts du calculateur avant l'effacement, demande confirmation et refuse si la batterie est trop basse.</p>
+      <p>Relisez après quelques trajets. Si le défaut est de retour, la cause aussi.</p>
+      <h2 id="questions-frequentes">Questions fréquentes</h2>
+      <h3 id="pourquoi-mon-lecteur-obd-dit-aucun-defaut-avec-le-voyant-abs-allume">Pourquoi mon lecteur OBD dit « aucun défaut » avec le voyant ABS allumé ?</h3>
+      <p>Parce qu'il ne lit que le moteur. Il faut une appli qui parle <a href="/fr/vag-scope/guides/tp20-vw-audi-diagnostics-phone/">TP 2.0</a> ou UDS pour interroger l'ABS.</p>
+      <h3 id="peut-on-rouler-avec-un-defaut">Peut-on rouler avec un défaut ?</h3>
+      <p>Voyant orange fixe, en général oui, jusqu'au garage et sans insister. Voyant rouge ou moteur orange clignotant : on lève le pied et on s'arrête.</p>
+      <h3 id="un-defaut-peut-il-venir-du-boitier">Un défaut peut-il venir du boîtier ?</h3>
+      <p>Un mauvais adaptateur invente rarement un défaut, mais il fait tomber le scan ou rate des calculateurs. Refaites la lecture avec un <a href="/fr/vag-scope/guides/best-elm327-adapter-vw-audi/">boîtier correct</a>.</p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Autres guides utiles</h2>
         <ul class="guide-list">
-          <li><a href="/fr/vag-scope/guides/reset-service-interval-vw-audi-phone/"><h3>Remettre à zéro l'entretien d'une VW ou d'une Audi avec un téléphone</h3><p>Remettre à zéro vidange et révision sur une voiture du groupe VW avec un téléphone et un ELM327 : choisir, vérifier la batterie, confirmer et relire.</p></a></li>
-          <li><a href="/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"><h3>SFD sur les VW, Audi, Seat et Škoda 2020+ : ce qui marche hors ligne</h3><p>Ce que protègent SFD et SFD2 sur Golf 8, Octavia 4, A3 8Y, ID.3 et ID.4, ce qu'un outil hors ligne peut encore lire, et ce qui exige internet.</p></a></li>
-          <li><a href="/fr/vag-scope/guides/tp20-vw-audi-diagnostics-phone/"><h3>Diagnostiquer une VW ou Audi TP 2.0 (2004-2010) au téléphone</h3><p>Pourquoi une appli OBD générique ne voit que le moteur d'une Golf 5, A3 8P ou A6 C6, ce qu'est le TP 2.0, et comment lire toute la voiture.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/reset-service-interval-vw-audi-phone/"><h3>Remise à zéro vidange VW et Audi avec un téléphone et un ELM327</h3><p>Remettre à zéro la vidange ou la révision d'une VW, Audi, Seat ou Škoda au téléphone : étapes, intervalle fixe ou long life, et que faire si ça refuse.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"><h3>SFD sur Golf 8, A3 8Y, Octavia 4, ID.3 : que peut-on encore faire ?</h3><p>SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : ce que le verrou bloque, ce qui se lit encore hors ligne et comment s'en rendre compte.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/tp20-vw-audi-diagnostics-phone/"><h3>Golf 5, A3 8P, A6 C6 : passer la valise avec un téléphone (TP 2.0)</h3><p>Golf 5, A3 8P, A4 B7, A6 C6, Passat B6 : pourquoi les applis OBD ne voient que le moteur, ce qu'est le TP 2.0 et comment lire tous les calculateurs.</p></a></li>
         </ul>
       </section>
       <aside class="guide-cta" aria-labelledby="guide-cta-h">

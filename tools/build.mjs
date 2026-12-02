@@ -328,7 +328,7 @@ const MODEL_UI = {
     platformPeersH: 'Same-platform siblings',
     peersH: 'Other models from',
     guidesH: 'Helpful guides for this car',
-    updated: '2026-11-24',
+    updated: '2026-12-02',
   },
   fr: {
     hub: 'Modèles compatibles', all: '← Tous les modèles compatibles',
@@ -404,7 +404,7 @@ const MODEL_UI = {
     platformPeersH: 'Modèles sur la même plateforme',
     peersH: 'Autres modèles',
     guidesH: 'Guides utiles pour cette voiture',
-    updated: '2026-11-24',
+    updated: '2026-12-02',
   },
 };
 const CLUSTER_ORDER = ['buying', 'adapters', 'diy', 'performance', 'general'];
@@ -536,7 +536,7 @@ ${badges}        </div>
     </section>`;
   } else if (page.generated === 'model') {
     const m = page;
-    const car = `${m.brand} ${m.model}`;
+    const car = modelName(m);
     const codesStr = (m.codes || []).join(', ');
     const shortCodes = (m.codes || []).slice(0, 2).join(' / ');
     const proto = mui.proto[m.protocol];
@@ -568,7 +568,7 @@ ${badges}        </div>
     const whatH = lang === 'fr' ? `Ce que VAG Scope gère sur ${m.frName || car}` : mui.whatWorksH;
     main = `    <article class="wrap doc model-page">
       <p class="doc-back"><a href="/vag-scope/models/">${esc(mui.all)}</a></p>
-      <h1>${esc(car)} (${esc(shortCodes)}, ${esc(m.years)})</h1>
+      <h1>${esc(car.replace(/ \([^)]*\)$/, ''))} (${esc(shortCodes)}, ${esc(m.years)})</h1>
       <p class="guide-meta">${ui.updated} <time datetime="${mui.updated}">${fmtDate(mui.updated, lang)}</time></p>
       <p class="answer">${esc(m.answer[lang])}</p>
       <h2>${esc(mui.specH)}</h2>
@@ -595,8 +595,8 @@ ${worksList.map((w) => `        <li>${esc(w)}</li>`).join('\n')}
       <div class="faq-list">
 ${faqHtml}
       </div>${platformPeers.length ? `\n      <h2>${esc(mui.platformPeersH)} (${esc(m.platform)})</h2>
-      <p class="peer-links">${platformPeers.map((p) => `<a href="/vag-scope/models/${p.slug}/">${esc(p.brand)} ${esc(p.model)} (${esc(p.years)})</a>`).join(' · ')}</p>` : ''}${brandPeers.length ? `\n      <h2>${esc(mui.peersH)} ${esc(m.brand)}</h2>
-      <p class="peer-links">${brandPeers.map((p) => `<a href="/vag-scope/models/${p.slug}/">${esc(p.brand)} ${esc(p.model)} (${esc(p.years)})</a>`).join(' · ')}</p>` : ''}
+      <p class="peer-links">${platformPeers.map((p) => `<a href="/vag-scope/models/${p.slug}/">${esc(modelName(p))} (${esc(p.years)})</a>`).join(' · ')}</p>` : ''}${brandPeers.length ? `\n      <h2>${esc(mui.peersH)} ${esc(m.brand)}</h2>
+      <p class="peer-links">${brandPeers.map((p) => `<a href="/vag-scope/models/${p.slug}/">${esc(modelName(p))} (${esc(p.years)})</a>`).join(' · ')}</p>` : ''}
       <h2>${esc(mui.guidesH)}</h2>
       <ul>
         <li><a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">${lang === 'fr' ? 'Quel adaptateur ELM327 Bluetooth choisir' : 'Best ELM327 Bluetooth adapter for VW, Audi, Seat and Škoda'}</a></li>
@@ -688,7 +688,7 @@ function jsonLd(page, lang, html) {
       if (page.path.startsWith('vag-scope/guides/')) crumbs.push([GUIDE_UI[lang].guides, 'vag-scope/guides/index.html']);
       if (page.path.startsWith('vag-scope/models/')) crumbs.push([MODEL_UI[lang].hub, 'vag-scope/models/index.html']);
       if (page.generated === 'guide') crumbs.push([page.lang[lang].meta.title, page.path]);
-      else if (page.generated === 'model') crumbs.push([`${page.brand} ${page.model} (${page.years})`, page.path]);
+      else if (page.generated === 'model') crumbs.push([`${modelName(page)} (${page.years})`, page.path]);
       else if (page.generated !== 'guides' && page.generated !== 'models') {
         crumbs.push([text((/<title[^>]*>([\s\S]*?)<\/title>/.exec(html) || [])[1] || '').split(' | ')[0], page.path]);
       }
@@ -697,13 +697,13 @@ function jsonLd(page, lang, html) {
     }
     if (type === 'TechArticle') {
       const isModel = page.generated === 'model';
-      const headline = isModel ? `${page.brand} ${page.model} (${page.years})` : page.lang[lang].meta.title;
+      const headline = isModel ? `${modelName(page)} (${page.years})` : page.lang[lang].meta.title;
       const desc = isModel ? ((/<meta name="description" content="([^"]*)"/.exec(html) || [])[1] || '') : page.lang[lang].meta.description;
       const published = isModel ? MODEL_UI[lang].updated : page.lang[lang].meta.published;
       const updated = isModel ? MODEL_UI[lang].updated : page.lang[lang].meta.updated;
       const appAbout = { '@type': 'SoftwareApplication', name: cfg.app.name, url: absUrl('vag-scope/index.html', lang) };
       const about = isModel
-        ? [appAbout, { '@type': 'Car', name: `${page.brand} ${page.model}`, brand: { '@type': 'Brand', name: page.brand }, vehicleModelDate: page.years }]
+        ? [appAbout, { '@type': 'Car', name: modelName(page), brand: { '@type': 'Brand', name: page.brand }, vehicleModelDate: page.years }]
         : appAbout;
       out.push({ '@type': 'TechArticle', headline, description: desc, inLanguage: lang,
         datePublished: published, dateModified: updated, url: absUrl(page.path, lang),
@@ -714,7 +714,7 @@ function jsonLd(page, lang, html) {
     }
     if (type === 'ItemList') {
       out.push({ '@type': 'ItemList', name: MODEL_UI[lang].h1, itemListElement: MODEL_PAGES.map((m, i) => ({
-        '@type': 'ListItem', position: i + 1, name: `${m.brand} ${m.model} (${m.years})`, url: absUrl(m.path, lang),
+        '@type': 'ListItem', position: i + 1, name: `${modelName(m)} (${m.years})`, url: absUrl(m.path, lang),
       })) });
     }
     if (type === 'FAQPage') {
@@ -812,7 +812,7 @@ for (const page of ALL) {
         <input id="model-q" type="search" placeholder="${esc(mui.finderPh)}" autocomplete="off">
         <ul class="finder-list" data-model-limit="5">${MODELS.map((m) => {
           const name = modelName(m);
-          const href = `${lang === 'fr' ? '/fr' : ''}/vag-scope/models/${m.page ? `${m.slug}/` : ''}`;
+          const href = `${lang === 'fr' ? '/fr' : ''}/vag-scope/models/${m.slug}/`;
           return `
           <li data-model-row data-brand="${esc(m.brand)}" data-search="${esc(`${m.brand} ${m.model} ${(m.codes || []).join(', ')} ${m.years} ${m.platform} ${mui.proto[m.protocol]}`)}"><a href="${href}"><b>${esc(name)}</b> <span>${esc(m.years)}</span></a><span>${esc(mui.proto[m.protocol])}. ${esc(m.sfd ? mui.sfdShortYes : mui.sfdShortNo)}</span></li>`;
         }).join('')}
