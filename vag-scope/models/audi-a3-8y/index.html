@@ -62,16 +62,16 @@
   <main id="main">
     <article class="wrap doc model-page">
       <p class="doc-back"><a href="/vag-scope/models/">← All compatible models</a></p>
-      <h1>Audi A3 (8Y / 8Y1, 2020-)</h1>
+      <h1>Audi A3 8Y OBD diagnostics (8Y1 / 8YA, 2020 on)</h1>
       <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
       <p class="answer">Yes, VAG Scope covers the Audi A3 8Y (2020 on) by protocol. Scan, faults, live data, mileage and VIN checks work offline on 11 and 29-bit UDS. Coding a protected module needs an online SFD unlock, which the app does not do.</p>
-      <h2>Technical overview</h2>
+      <h2>Audi A3 8Y: protocol and specifications</h2>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Item</th><th scope="col">Detail</th></tr></thead>
         <tbody>
           <tr><td data-label="Item">Brand &amp; model</td><td data-label="Detail">Audi A3 (8Y)</td></tr>
           <tr><td data-label="Item">Chassis / type codes</td><td data-label="Detail">8Y, 8Y1, 8YA, S3 8Y</td></tr>
-          <tr><td data-label="Item">Model years</td><td data-label="Detail">2020-</td></tr>
+          <tr><td data-label="Item">Model years</td><td data-label="Detail">2020 on</td></tr>
           <tr><td data-label="Item">Platform</td><td data-label="Detail">MQB-evo</td></tr>
           <tr><td data-label="Item">Protocol</td><td data-label="Detail">11-bit &amp; 29-bit CAN UDS</td></tr>
           <tr><td data-label="Item">Verification status</td><td data-label="Detail">Protocol supported (testers welcome)</td></tr>
@@ -79,18 +79,18 @@
           <tr><td data-label="Item">Recommended adapter</td><td data-label="Detail">Open Bluetooth ELM327 (vLinker MC+ or vGate iCar Pro 2S; Classic or BLE on Android, BLE on iPhone)</td></tr>
         </tbody>
       </table></div>
-      <h2>Where is the OBD-II port?</h2>
+      <h2>Where is the OBD port on the Audi A3 8Y?</h2>
       <p>Under the dashboard on the driver's side, left of the steering column.</p>
-      <h2>Mileage &amp; VIN check on this generation</h2>
+      <h2>How do you check the mileage of the Audi A3 8Y?</h2>
       <p>Several units keep a distance or date their faults by mileage, so even a young car gives something to compare. On a three-year-old lease return, look at the mileage of the first stored faults. <a href="/vag-scope/guides/used-car-mileage-check/">Read the mileage check guide</a> · <a href="/vag-scope/guides/vin-check/">VIN check guide</a></p>
-      <h2>What to check before buying or maintaining</h2>
+      <h2>What should you check before buying a used Audi A3 8Y?</h2>
       <ul>
         <li>Read every unit for low-voltage faults first: they explain many driver-assistance alerts on this generation.</li>
         <li>On mild-hybrid versions, read the 48 V starter-generator and converter units.</li>
         <li>On an S3 or RS 3, log boost, intake temperature and DSG temperature on one full-load pull.</li>
         <li>Look for calibration faults in the camera and radar units after a windscreen or bumper repair.</li>
       </ul>
-      <h2>What VAG Scope supports on this chassis</h2>
+      <h2>What does VAG Scope do on the Audi A3 8Y?</h2>
       <p>MQB-evo 11-bit and 29-bit UDS architecture; offline scanning, faults, live data and mileage/VIN checks work, online SFD unlock not supported.</p>
       <ul>
         <li>Pre-purchase health check: fault codes, cross-module mileage comparison and VIN check in one signed PDF report.</li>
@@ -99,7 +99,7 @@
         <li>Performance Hub: 0-500 km/h timing (100 Hz OBD + phone IMU fusion), virtual dyno, JPG cards and signed PDF run sheets, without GPS permission.</li>
         <li>Coding and adaptations: offline writes work on non-SFD modules; online SFD unlock for protected 2020+ modules is not supported because the app has no network permission.</li>
       </ul>
-      <h2>Frequently asked questions</h2>
+      <h2>Audi A3 8Y: frequently asked questions</h2>
       <div class="faq-list">
         <details data-faq><summary>Can I code an Audi A3 8Y with an ELM327?</summary><p>Only modules that are not protected. The adapter is not the limit, the SFD token is.</p></details>
         <details data-faq><summary>Does reading also need SFD?</summary><p>No. Faults, live data, identification and coding can be read without it.</p></details>
@@ -112,9 +112,13 @@
       <p class="peer-links"><a href="/vag-scope/models/audi-a1-8x/">Audi A1 (8X) (2010-2018)</a> · <a href="/vag-scope/models/audi-a3-8p/">Audi A3 (8P) (2004-2012)</a> · <a href="/vag-scope/models/audi-a3-8v/">Audi A3 / S3 (8V) (2012-2020)</a> · <a href="/vag-scope/models/audi-a4-b8/">Audi A4 (B8) (2008-2015)</a> · <a href="/vag-scope/models/audi-a4-b9/">Audi A4 (B9) (2016-2023)</a></p>
       <h2>Helpful guides for this car</h2>
       <ul>
+        <li><a href="/vag-scope/guides/used-audi-a3-a4-a6-buying-checklist-obd/">Used Audi A3, A4 and A6: the OBD checks worth doing first</a></li>
+        <li><a href="/vag-scope/guides/sfd-protection-vw-audi-2020-plus/">SFD on 2020+ VW, Audi, Seat and Škoda cars: what works offline</a></li>
+        <li><a href="/vag-scope/guides/used-car-mileage-check/">Clocked car? How to check the mileage of a used VW or Audi</a></li>
+        <li><a href="/vag-scope/guides/vin-check/">Where to find the VIN on a VW, Audi, Seat or Škoda, and how to check it</a></li>
+        <li><a href="/vag-scope/guides/read-vag-fault-codes-freeze-frames/">Reading VW and Audi fault codes with freeze frames</a></li>
+        <li><a href="/vag-scope/guides/reset-service-interval-vw-audi-phone/">Resetting the service interval on a VW or Audi from a phone</a></li>
         <li><a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">Best ELM327 Bluetooth adapter for VW, Audi, Seat and Škoda</a></li>
-        <li><a href="/vag-scope/guides/used-car-mileage-check/">How to check the mileage of a used VW, Audi, Seat or Škoda</a></li>
-        <li><a href="/vag-scope/guides/vin-check/">Where to find and check the VIN</a></li>
       </ul>
       <aside class="guide-cta" aria-labelledby="guide-cta-h">
         <h2 id="guide-cta-h" data-i18n="gcta_h">Run the check on your own car</h2>

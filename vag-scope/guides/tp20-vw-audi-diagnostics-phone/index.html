@@ -32,6 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Diagnosing a 2004-2010 VW or Audi (TP 2.0) from a phone","description":"Why generic OBD apps see only the engine on a Golf 5, A3 8P or A6 C6, what TP 2.0 is, and how to read every control unit from an Android phone.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/guides/tp20-vw-audi-diagnostics-phone/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Diagnosing a 2004-2010 VW or Audi (TP 2.0) from a phone","item":"https://mtmagicapps.github.io/vag-scope/guides/tp20-vw-audi-diagnostics-phone/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I code a Golf 5 with an ELM327?","acceptedAnswer":{"@type":"Answer","text":"Yes, with an adapter that handles raw CAN frames well. The app keeps the old coding and asks before it writes."}},{"@type":"Question","name":"Do I need a laptop?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs on the phone, without internet."}},{"@type":"Question","name":"The scan stops halfway, what is wrong?","acceptedAnswer":{"@type":"Answer","text":"Check the battery, then the adapter. If the engine answers and other units drop out, the adapter is the usual cause."}}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -64,23 +65,32 @@
       <h1>Diagnosing a 2004-2010 VW or Audi (TP 2.0) from a phone</h1>
       <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
       <p class="answer">VW, Audi, Seat and Škoda cars of about 2004 to 2010 use a VW-group transport called TP 2.0 on the CAN bus, which generic OBD apps do not speak. A phone can read and code every control unit on them if the app implements TP 2.0 and the Bluetooth ELM327 adapter handles raw CAN frames steadily.</p>
-      <h2 id="why-your-obd-app-only-sees-the-engine">Why your OBD app only sees the engine</h2>
+      <h2 id="why-does-my-obd-app-only-see-the-engine">Why does my OBD app only see the engine?</h2>
       <p>The OBD-II standard was written for emissions testing. It covers a few dozen values and fault codes, mostly from the engine. An app that only speaks that standard will happily show engine speed on a Golf 5 and then tell you that everything is fine, while the ABS, the gearbox and the comfort module each have a fault stored.</p>
       <p>To see the rest of the car, the tool has to use the manufacturer's own diagnostic language. On VW-group cars of this period that means KWP 2000 messages carried over TP 2.0.</p>
-      <h2 id="what-tp-2-0-does">What TP 2.0 does</h2>
+      <h2 id="what-is-tp-2-0">What is TP 2.0?</h2>
       <p>A CAN frame carries eight bytes, and a useful answer is often much longer. TP 2.0 opens a channel to one control unit, splits long messages into frames, has each block acknowledged, and keeps the channel alive with a small message more than once a second while you read. If the keep-alive comes late, the unit closes the channel, and the scan stops halfway.</p>
       <p>That is why a cheap clone adapter often manages the engine and nothing else. It is also why the app matters: the channel has to be opened, kept alive and closed properly for each unit.</p>
-      <h2 id="cars-this-covers">Cars this covers</h2>
+      <h2 id="which-vw-audi-seat-and-skoda-cars-use-tp-2-0">Which VW, Audi, Seat and Škoda cars use TP 2.0?</h2>
       <p>The Golf 5, Audi A3 8P, A4 B7 and A6 C6, Passat B6 and the related models of those years are TP 2.0 cars. The Golf 6, Polo 6R, Octavia 2, Leon 2, Tiguan 1 and others are mixed: some units on TP 2.0, some already on UDS. A good tool works out each unit for itself. Check your model in the <a href="/vag-scope/models/">compatible models</a> list.</p>
       <p>Older cars with K-line diagnostics, typically before 2004, are outside this: an ELM327 over Bluetooth is the wrong tool for them, and VAG Scope does not support K-line.</p>
-      <h2 id="what-you-need">What you need</h2>
+      <h2 id="what-do-you-need">What do you need?</h2>
       <p>An Android phone and a steady Bluetooth adapter. VAG Scope was built on a 2010 RS6 C6 with a vLinker MC+. The <a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">adapter guide</a> explains which ones cope and why the cheapest do not.</p>
       <p>Switch the ignition on, engine off, with a healthy battery. Leave no other tool connected to the car, including a workshop cable.</p>
-      <h2 id="what-you-can-do-from-the-driver-s-seat">What you can do from the driver's seat</h2>
+      <h2 id="what-can-you-read-and-change-over-tp-2-0">What can you read and change over TP 2.0?</h2>
       <p>Scan the whole car and read each unit's identification, then its faults with the freeze frames that say when they were stored. Read measuring blocks by name or number, watch up to nine groups at once and record them to CSV. Run basic settings with guided functions, output tests and adaptation, and write coding or long coding, each with a backup, a confirmation and a read-back. Airbag and immobiliser units are never written, and nothing in the app touches the odometer.</p>
       <p>Dashboards are the part many owners use most on these cars: boost, fuel pressure, coolant or gearbox temperature on the phone or on an Android Auto screen. The <a href="/vag-scope/guides/vag-live-data-logging-boost-fuel/">live data guide</a> covers it.</p>
-      <h2 id="before-you-change-anything">Before you change anything</h2>
+      <h2 id="what-should-you-do-before-changing-anything">What should you do before changing anything?</h2>
       <p>Save the protocol log if something looks odd, take the backup the app offers before every write, and change one thing at a time. A 15-year-old car with a tired battery is the most common cause of strange results, so charge it before a long session.</p>
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+      <h3 id="can-i-code-a-golf-5-with-an-elm327">Can I code a Golf 5 with an ELM327?</h3>
+      <p>Yes, with an adapter that handles raw CAN frames well. The app keeps the old coding and asks before it writes.</p>
+      <h3 id="do-i-need-a-laptop">Do I need a laptop?</h3>
+      <p>No. Everything runs on the phone, without internet.</p>
+      <h3 id="the-scan-stops-halfway-what-is-wrong">The scan stops halfway, what is wrong?</h3>
+      <p>Check the battery, then the adapter. If the engine answers and other units drop out, the adapter is the usual cause.</p>
+      <h2>Cars in this guide</h2>
+      <p class="peer-links"><a href="/vag-scope/models/vw-golf-5/">Volkswagen Golf 5 (2004-2008)</a> · <a href="/vag-scope/models/audi-a3-8p/">Audi A3 8P (2004-2012)</a> · <a href="/vag-scope/models/audi-a4-b7/">Audi A4 B7 (2005-2008)</a> · <a href="/vag-scope/models/audi-a6-c6/">Audi A6 / RS6 C6 (2004-2011)</a> · <a href="/vag-scope/models/vw-passat-b6/">Volkswagen Passat B6 (2005-2010)</a> · <a href="/vag-scope/models/vw-golf-6/">Volkswagen Golf 6 (2009-2012)</a> · <a href="/vag-scope/models/vw-polo-6r/">Volkswagen Polo 6R / 6C (2009-2017)</a> · <a href="/vag-scope/models/vw-tiguan-1/">Volkswagen Tiguan 1 (2007-2016)</a> · <a href="/vag-scope/models/skoda-octavia-2/">Škoda Octavia 2 (2004-2013)</a> · <a href="/vag-scope/models/seat-leon-2/">Seat Leon 2 (2005-2012)</a></p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Related guides</h2>
         <ul class="guide-list">

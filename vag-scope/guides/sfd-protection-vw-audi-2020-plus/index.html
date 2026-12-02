@@ -32,6 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"SFD on 2020+ VW, Audi, Seat and Škoda cars: what works offline","description":"What SFD and SFD2 protect on Golf 8, Octavia 4, A3 8Y, ID.3 and ID.4, what any offline tool can still read, and what needs an online unlock.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/guides/sfd-protection-vw-audi-2020-plus/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"SFD on 2020+ VW, Audi, Seat and Škoda cars: what works offline","item":"https://mtmagicapps.github.io/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can an ELM327 bypass SFD?","acceptedAnswer":{"@type":"Answer","text":"No. The token comes from a manufacturer server, whatever the adapter."}},{"@type":"Question","name":"Does reading fault codes need SFD?","acceptedAnswer":{"@type":"Answer","text":"No. Faults, live data, identification and the mileage and VIN checks can be read without it."}},{"@type":"Question","name":"Is SFD2 different?","acceptedAnswer":{"@type":"Answer","text":"It is the later and stricter version of the same lock."}}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -64,21 +65,40 @@
       <h1>SFD on 2020+ VW, Audi, Seat and Škoda cars: what works offline</h1>
       <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
       <p class="answer">SFD is a lock on diagnostic writes in many VW-group cars from about 2020. Reading faults, scanning units, live data and mileage checks still work offline, but writing to a protected module needs a signed unlock from the manufacturer's server, so an app without internet cannot do it.</p>
-      <h2 id="what-sfd-is">What SFD is</h2>
+      <h2 id="what-is-sfd">What is SFD?</h2>
       <p>SFD stands for Schutz Fahrzeugdiagnose, vehicle diagnostics protection. On many modules of MQB-evo and MEB cars, a protected action is refused until the control unit receives a token signed by the manufacturer. The token is made for that unit and lasts a limited time. SFD2 is the later, stricter version.</p>
       <p>It is not a fault and not a sign that anything is wrong with the car. The module is doing what it was designed to do.</p>
-      <h2 id="which-cars">Which cars</h2>
+      <h2 id="which-cars-have-sfd">Which cars have SFD?</h2>
       <p>Expect it on the Golf 8, Octavia 4, Leon 4, Audi A3 8Y, the ID.3, ID.4 and other cars of those platforms, from about 2020. Not every module of a car is protected, and not every action on a protected module is. The <a href="/vag-scope/models/">compatible models</a> list shows which generations have the lock.</p>
-      <h2 id="what-still-works-without-an-unlock">What still works without an unlock</h2>
+      <h2 id="what-works-offline-without-an-sfd-unlock">What works offline without an SFD unlock?</h2>
       <p>Reading is not protected. On these cars you can scan the units, including those on 29-bit CAN addresses, read fault codes with their freeze frames, follow live data identifiers, run the <a href="/vag-scope/guides/used-car-mileage-check/">mileage</a> and <a href="/vag-scope/guides/vin-check/">VIN</a> checks and the health check, and read identification and coding. For anyone buying or maintaining one of these cars, that covers most of the questions.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col"></th><th scope="col">Offline</th></tr></thead>
+        <tbody>
+          <tr><td data-label="">Control-unit scan, 29-bit units included</td><td data-label="Offline">yes</td></tr>
+          <tr><td data-label="">Fault codes with freeze frames</td><td data-label="Offline">yes</td></tr>
+          <tr><td data-label="">Live data</td><td data-label="Offline">yes</td></tr>
+          <tr><td data-label="">Health, mileage and VIN checks</td><td data-label="Offline">yes</td></tr>
+          <tr><td data-label="">Coding or adaptation of a protected module</td><td data-label="Offline">no</td></tr>
+        </tbody>
+      </table></div>
       <p>Writes to modules that are not protected still work the ordinary way, each with a confirmation and a backup in VAG Scope.</p>
-      <h2 id="what-does-not">What does not</h2>
+      <h2 id="what-does-sfd-block">What does SFD block?</h2>
       <p>Coding, adaptation and some output tests on a protected module come back refused. The app shows the refusal as the control unit gave it. VAG Scope has no internet permission, on purpose, so it cannot fetch a token. No adapter setting, no login and no second attempt changes that, and trying repeatedly only risks locking out security access for a while.</p>
       <p>If you need protected writes, use an online service meant for it, and check what it records about your car.</p>
-      <h2 id="how-to-tell-what-you-are-facing">How to tell what you are facing</h2>
+      <h2 id="how-do-you-know-that-sfd-is-the-cause">How do you know that SFD is the cause?</h2>
       <p>Look at the model first. Then try the read: if the fault scan and live data work, the connection is fine. If a write is refused with a security or authentication reason on a 2020+ car, the lock is the likely cause. The protocol log, which you can save from the app, shows the exact refusal and is the right thing to attach to a question.</p>
-      <h2 id="why-an-offline-app-still-makes-sense">Why an offline app still makes sense</h2>
+      <h2 id="is-an-offline-app-still-useful-on-a-2020-car">Is an offline app still useful on a 2020+ car?</h2>
       <p>Most of the time owners want to know what is wrong, whether the mileage fits and what a value is doing. None of that needs a server, an account or a signal. The <a href="/vag-scope/guides/vag-diagnostics-without-subscription/">no-subscription guide</a> explains the trade-off.</p>
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+      <h3 id="can-an-elm327-bypass-sfd">Can an ELM327 bypass SFD?</h3>
+      <p>No. The token comes from a manufacturer server, whatever the adapter.</p>
+      <h3 id="does-reading-fault-codes-need-sfd">Does reading fault codes need SFD?</h3>
+      <p>No. Faults, live data, identification and the mileage and VIN checks can be read without it.</p>
+      <h3 id="is-sfd2-different">Is SFD2 different?</h3>
+      <p>It is the later and stricter version of the same lock.</p>
+      <h2>Cars in this guide</h2>
+      <p class="peer-links"><a href="/vag-scope/models/vw-golf-8/">Volkswagen Golf 8 (2020 on)</a> · <a href="/vag-scope/models/audi-a3-8y/">Audi A3 8Y (2020 on)</a> · <a href="/vag-scope/models/skoda-octavia-4/">Škoda Octavia 4 (2020 on)</a> · <a href="/vag-scope/models/seat-leon-4/">Seat Leon 4 &amp; Cupra (2020 on)</a> · <a href="/vag-scope/models/vw-id3/">Volkswagen ID.3 (2020 on)</a> · <a href="/vag-scope/models/vw-id4/">Volkswagen ID.4 (2021 on)</a> · <a href="/vag-scope/models/audi-a6-c8/">Audi A6 C8 (2018 on)</a></p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Related guides</h2>
         <ul class="guide-list">

@@ -72,7 +72,7 @@ function frontMatter(file) {
 }
 const GUIDES = AUDIT ? [] : [...new Set(fs.readdirSync(CONTENT)
   .map((f) => (/^([a-z0-9-]+)\.(en|fr)\.md$/.exec(f) || [])[1]).filter(Boolean))].sort().map((slug) => {
-  const g = { slug, path: `vag-scope/guides/${slug}/index.html`, generated: 'guide', jsonld: ['TechArticle', 'BreadcrumbList'], lang: {} };
+  const g = { slug, path: `vag-scope/guides/${slug}/index.html`, generated: 'guide', jsonld: ['TechArticle', 'BreadcrumbList', 'FAQPage'], lang: {} };
   for (const l of LANGS) {
     const file = `${slug}.${l}.md`;
     if (!fs.existsSync(path.join(CONTENT, file))) { g.missing = true; continue; }
@@ -86,12 +86,30 @@ const GUIDES = AUDIT ? [] : [...new Set(fs.readdirSync(CONTENT)
   return g;
 });
 const modelName = (m) => (m.model.startsWith(m.brand + ' ') ? m.model : `${m.brand} ${m.model}`);
+// An Audi is named by its chassis code ("Audi A3 8Y"), the others by their generation number ("Golf 6", "Tiguan 1").
+const unParen = (n, m) => (m.brand === 'Audi' ? n.replace(/ \(([^)]*)\)$/, ' $1') : n.replace(/ \([^)]*\)$/, ''));
+const shortName = (m) => unParen(modelName(m), m);
+const yearsText = (m, lang) => (/-$/.test(m.years) ? (lang === 'fr' ? `depuis ${m.years.slice(0, -1)}` : `${m.years.slice(0, -1)} on`) : m.years);
+// "la Volkswagen Golf 6" -> "de la Volkswagen Golf 6", "le Tiguan" -> "du Tiguan"
+const frThe = (m) => unParen(m.frName || modelName(m), m);
+const frOf = (m) => (frThe(m).startsWith('le ') ? 'du ' + frThe(m).slice(3) : 'de ' + frThe(m));
+// the guides that help with one car: its buying guide, its protocol, then the checks that fit every car
+function modelGuides(m) {
+  const want = [/^vw-golf/.test(m.slug) && 'used-vw-golf-buying-checklist-obd',
+    /^audi-a[346]/.test(m.slug) && 'used-audi-a3-a4-a6-buying-checklist-obd',
+    /octavia|leon/.test(m.slug) && 'used-skoda-octavia-seat-leon-buying-checklist',
+    (m.protocol === 'tp20' || m.protocol === 'mixed') && 'tp20-vw-audi-diagnostics-phone',
+    m.sfd && 'sfd-protection-vw-audi-2020-plus',
+    'used-car-mileage-check', 'vin-check', 'read-vag-fault-codes-freeze-frames', 'reset-service-interval-vw-audi-phone',
+    'best-elm327-adapter-vw-audi'];
+  return want.filter(Boolean).map((slug) => GUIDES.find((g) => g.slug === slug)).filter(Boolean);
+}
 const MODELS = AUDIT || !fs.existsSync(path.join(ROOT, 'vag-scope/models.json')) ? [] : readJson('vag-scope/models.json').map((m) => ({
   ...m, path: `vag-scope/models/${m.slug}/index.html`, generated: 'model', jsonld: ['TechArticle', 'BreadcrumbList', 'FAQPage'],
 }));
 const MODEL_PAGES = MODELS.filter((m) => m.page);
 const ALL = [...cfg.pages,
-  ...(GUIDES.length ? [{ path: 'vag-scope/guides/index.html', generated: 'guides', jsonld: ['BreadcrumbList'] }] : []), ...GUIDES,
+  ...(GUIDES.length ? [{ path: 'vag-scope/guides/index.html', generated: 'guides', jsonld: ['ItemList', 'BreadcrumbList'] }] : []), ...GUIDES,
   ...(MODELS.length ? [{ path: 'vag-scope/models/index.html', generated: 'models', jsonld: ['ItemList', 'BreadcrumbList', 'FAQPage'] }] : []), ...MODEL_PAGES];
 const PAGES = ALL.map((p) => p.path);
 // "vag-scope/index.html" -> "/vag-scope/", "vag-scope/privacy.html" -> "/vag-scope/privacy.html"
@@ -224,40 +242,40 @@ function renderGuideMd(md) {
 }
 
 const GUIDE_UI = {
-  en: { guides: 'Guides', all: '← All guides', updated: 'Updated', h1: 'VAG Scope guides',
+  en: { guides: 'Guides', all: '← All guides', updated: 'Updated', h1: 'OBD guides for VW, Audi, Seat and Škoda',
     seo: 'VW, Audi, Seat and Škoda OBD guides',
     intro: 'Practical guides to checking a used VW, Audi, Seat or Škoda, choosing an open Bluetooth ELM327 adapter and diagnosing control units from your phone.',
-    related: 'Related guides',
+    related: 'Related guides', cars: 'Cars in this guide',
     compatBannerH: 'Checking a specific car model?',
     compatBannerP: 'Browse the compatibility directory by generation to see protocol support (TP 2.0, 11-bit and 29-bit UDS) and SFD notes.',
     compatBannerA: 'Check model compatibility →',
     clusters: {
       buying: { title: 'Used-car mileage & VIN checks', desc: 'How to verify odometer readings and control-unit VINs before you buy.' },
       adapters: { title: 'Open ELM327 adapters & setup', desc: 'Which Bluetooth adapters handle VW-group protocols cleanly and why open hardware beats locked dongles.' },
-      diy: { title: 'Offline DIY diagnostics & coding', desc: 'Scanning, live data, coding and service resets without subscriptions, credits or laptops.' },
-      performance: { title: 'Live data, procedures & Performance Hub', desc: 'Measuring blocks, guided procedures, 0-500 km/h timing and virtual dyno.' },
+      diy: { title: 'Diagnostics at home, offline', desc: 'Fault codes, live data, service resets and protocols, without a subscription, credits or a laptop.' },
+      performance: { title: '0-100 timing and virtual dyno', desc: 'Acceleration times and wheel power from the OBD socket and the phone sensors.' },
       general: { title: 'More guides', desc: '' },
     } },
-  fr: { guides: 'Guides', all: '← Tous les guides', updated: 'Mis à jour le', h1: 'Guides VAG Scope',
+  fr: { guides: 'Guides', all: '← Tous les guides', updated: 'Mis à jour le', h1: 'Guides OBD pour VW, Audi, Seat et Škoda',
     seo: 'Guides OBD pour VW, Audi, Seat et Škoda',
     intro: 'Guides pratiques pour vérifier une VW, Audi, Seat ou Škoda d’occasion, choisir un ELM327 Bluetooth ouvert et diagnostiquer vos calculateurs.',
-    related: 'Autres guides utiles',
+    related: 'Autres guides utiles', cars: 'Les voitures de ce guide',
     compatBannerH: 'Vous vérifiez un modèle précis ?',
     compatBannerP: 'Consultez la liste de compatibilité par génération pour voir le protocole (TP 2.0, UDS 11 bits ou 29 bits) et le statut SFD.',
     compatBannerA: 'Voir les modèles compatibles →',
     clusters: {
       buying: { title: 'Achat d’occasion : kilométrage et VIN', desc: 'Comparer le compteur aux calculateurs et vérifier le VIN avant de signer.' },
-      adapters: { title: 'Adaptateurs ELM327 ouverts', desc: 'Quels boîtiers Bluetooth tiennent la route en TP 2.0 et UDS, et pourquoi éviter les clones et boîtiers verrouillés.' },
-      diy: { title: 'Diagnostic et codage hors ligne', desc: 'Scan complet, mesures en direct, codage et entretien sans abonnement, sans crédits et sans PC portable.' },
-      performance: { title: 'Mesures en direct, procédures et Performance Hub', desc: 'Blocs de mesures, procédures guidées, chronos 0-500 km/h et banc virtuel.' },
+      adapters: { title: 'Adaptateurs ELM327 ouverts', desc: 'Les boîtiers Bluetooth qui tiennent en TP 2.0 et en UDS, et ceux à éviter.' },
+      diy: { title: 'Diagnostic à la maison, hors ligne', desc: 'Codes défaut, mesures en direct, remise à zéro de la vidange et protocoles, sans abonnement, sans crédits et sans PC.' },
+      performance: { title: 'Chrono 0-100 et banc virtuel', desc: 'Temps d’accélération et puissance aux roues, avec la prise OBD et les capteurs du téléphone.' },
       general: { title: 'Autres guides', desc: '' },
     } },
 };
 const MODEL_UI = {
   en: {
     hub: 'Compatible models', all: '← All compatible models',
-    h1: 'Compatible VW, Audi, Seat and Škoda models',
-    seo: 'Compatible VW, Audi, Seat & Škoda models',
+    h1: 'VW, Audi, Seat and Škoda OBD compatibility',
+    seo: 'VW, Audi, Seat & Škoda OBD compatibility',
     hubDesc: 'Check VAG Scope compatibility by VW, Audi, Seat, Škoda or Cupra generation: TP 2.0, 11-bit and 29-bit UDS protocols, SFD status and ELM327 setup.',
     intro: 'Check which diagnostic protocol your Volkswagen, Audi, Seat, Škoda or Cupra uses (TP 2.0, 11-bit UDS or 29-bit UDS), whether SFD write protection applies, and which open Bluetooth ELM327 adapter to use.',
     searchLabel: 'Filter by model, chassis code, year or platform',
@@ -283,7 +301,7 @@ const MODEL_UI = {
     sfdShortYes: 'Read/scan offline · SFD write lock',
     sfdShortNo: 'Full offline read & coding',
     siblingLink: 'See platform guide:',
-    eraH: 'VAG diagnostic protocols by era',
+    eraH: 'Which diagnostic protocol does my car use?',
     eraIntro: 'Volkswagen Group vehicles moved through four main CAN diagnostic eras. Knowing your car’s era tells you immediately what VAG Scope can read and write.',
     eraCols: ['Era', 'Protocol', 'Example platforms', 'What VAG Scope supports'],
     eraRows: [
@@ -316,15 +334,9 @@ const MODEL_UI = {
         a: 'Use the Contact form at the bottom of the site or share an exported protocol log from your car so we can confirm exact control-unit coverage and add your chassis to the verified list.',
       },
     ],
-    specH: 'Technical overview',
     specCols: ['Item', 'Detail'],
     specRows: ['Brand & model', 'Chassis / type codes', 'Model years', 'Platform', 'Protocol', 'Verification status', 'SFD write protection', 'Recommended adapter'],
     adapterVal: 'Open Bluetooth ELM327 (vLinker MC+ or vGate iCar Pro 2S; Classic or BLE on Android, BLE on iPhone)',
-    obdH: 'Where is the OBD-II port?',
-    mileageH: 'Mileage & VIN check on this generation',
-    checkH: 'What to check before buying or maintaining',
-    whatWorksH: 'What VAG Scope supports on this chassis',
-    faqH: 'Frequently asked questions',
     platformPeersH: 'Same-platform siblings',
     peersH: 'Other models from',
     guidesH: 'Helpful guides for this car',
@@ -332,8 +344,8 @@ const MODEL_UI = {
   },
   fr: {
     hub: 'Modèles compatibles', all: '← Tous les modèles compatibles',
-    h1: 'Modèles VW, Audi, Seat et Škoda compatibles',
-    seo: 'Modèles VW, Audi, Seat et Škoda compatibles',
+    h1: 'Compatibilité OBD VW, Audi, Seat et Škoda',
+    seo: 'Compatibilité OBD VW, Audi, Seat et Škoda',
     hubDesc: 'Vérifiez la compatibilité de VAG Scope par génération VW, Audi, Seat, Škoda ou Cupra : TP 2.0, UDS 11 et 29 bits, statut SFD et adaptateur ELM327.',
     intro: 'Vérifiez le protocole de diagnostic de votre Volkswagen, Audi, Seat, Škoda ou Cupra (TP 2.0, UDS 11 bits ou UDS 29 bits), la présence éventuelle de SFD et l’adaptateur ELM327 Bluetooth ouvert adapté.',
     searchLabel: 'Filtrer par modèle, code châssis, année ou plateforme',
@@ -359,15 +371,15 @@ const MODEL_UI = {
     sfdShortYes: 'Lecture/scan hors ligne · SFD en écriture',
     sfdShortNo: 'Lecture et codage hors ligne',
     siblingLink: 'Voir le guide plateforme :',
-    eraH: 'Les protocoles de diagnostic VAG par génération',
-    eraIntro: 'L’électronique du groupe Volkswagen a traversé quatre grandes générations CAN. Connaître celle de votre voiture indique tout de suite ce que VAG Scope lit et écrit.',
+    eraH: 'Quel protocole de diagnostic pour quelle voiture ?',
+    eraIntro: 'Le groupe VW a changé plusieurs fois de protocole. L’année et la plateforme suffisent en général à savoir ce que VAG Scope peut lire et écrire sur votre voiture.',
     eraCols: ['Période', 'Protocole', 'Plateformes types', 'Prise en charge VAG Scope'],
     eraRows: [
-      ['Avant 2004', 'Ligne K (KWP1281 / KWP2000)', 'Golf 4 (1J), A3 8L, A4 B5/B6', 'Non pris en charge sur les chemins ELM327 CAN uniquement.'],
-      ['2004-2010', 'CAN TP 2.0', 'PQ35 (Golf 5, A3 8P), C6 (4F)', 'Scan complet hors ligne, blocs de mesures, codage, adaptations, contrôles kilométrage/VIN et Performance Hub.'],
+      ['Avant 2004', 'Ligne K (KWP1281 / KWP2000)', 'Golf 4 (1J), A3 8L, A4 B5/B6', 'Non prise en charge : VAG Scope passe uniquement par le bus CAN.'],
+      ['2004-2010', 'CAN TP 2.0', 'PQ35 (Golf 5, A3 8P), C6 (4F)', 'Scan complet hors ligne, blocs de mesures, codage, adaptations, contrôles kilométrage/VIN et Hub performance.'],
       ['2009-2014', 'Mixte TP 2.0 + UDS 11 bits', 'Golf 6, Passat B7, A1 8X, Octavia 2 FL', 'Bascule automatique calculateur par calculateur entre les deux protocoles.'],
-      ['2012-2020', 'UDS CAN 11 bits', 'MQB (Golf 7, A3 8V, Leon 5F), MLB / B9', 'Scan complet hors ligne, nombreux relevés kilométrage/VIN, mesures en direct, codage et Performance Hub sans SFD.'],
-      ['2020+', 'UDS CAN 11 et 29 bits (4 hexa)', 'MQB-evo (Golf 8, Leon KL), MEB (ID.3, ID.4)', 'Scan hors ligne, modules électriques/hybrides 29 bits, mesures en direct, bilans santé/kilométrage/VIN et Performance Hub. Pas de déverrouillage SFD en ligne.'],
+      ['2012-2020', 'UDS CAN 11 bits', 'MQB (Golf 7, A3 8V, Leon 5F), MLB / B9', 'Scan complet hors ligne, nombreux relevés kilométrage/VIN, mesures en direct, codage et Hub performance, sans verrou SFD.'],
+      ['2020+', 'UDS CAN 11 et 29 bits (4 hexa)', 'MQB-evo (Golf 8, Leon KL), MEB (ID.3, ID.4)', 'Scan hors ligne, modules électriques/hybrides 29 bits, mesures en direct, bilans santé/kilométrage/VIN et Hub performance. Pas de déverrouillage SFD en ligne.'],
     ],
     hubFaqH: 'Questions fréquentes sur la compatibilité',
     hubFaqs: [
@@ -381,7 +393,7 @@ const MODEL_UI = {
       },
       {
         q: 'Que change la protection SFD sur les modèles 2020+ (MQB-evo et MEB) ?',
-        a: 'SFD/SFD2 impose un jeton signé par les serveurs du constructeur pour débloquer certaines écritures. Comme VAG Scope n’a aucune permission réseau par conception, la lecture, le scan, le bilan de santé, le kilométrage, le VIN et le Performance Hub fonctionnent 100 % hors ligne, mais le déverrouillage SFD en ligne n’est pas géré.',
+        a: 'SFD/SFD2 impose un jeton signé par les serveurs du constructeur pour débloquer certaines écritures. Comme VAG Scope n’a aucune permission réseau par conception, la lecture, le scan, le bilan de santé, le kilométrage, le VIN et le Hub performance fonctionnent 100 % hors ligne, mais le déverrouillage SFD en ligne n’est pas géré.',
       },
       {
         q: 'Quel adaptateur faut-il sur Android et sur iPhone ?',
@@ -392,15 +404,9 @@ const MODEL_UI = {
         a: 'Écrivez-nous via le formulaire Contact en bas du site avec un retour ou un journal de protocole exporté depuis l’appli pour confirmer la prise en charge exacte de votre génération.',
       },
     ],
-    specH: 'Fiche technique',
     specCols: ['Élément', 'Détail'],
     specRows: ['Marque et modèle', 'Codes châssis', 'Années', 'Plateforme', 'Protocole', 'Statut de vérification', 'Protection SFD', 'Adaptateur recommandé'],
     adapterVal: 'ELM327 Bluetooth ouvert (vLinker MC+ ou vGate iCar Pro 2S ; Classique ou BLE sur Android, BLE sur iPhone)',
-    obdH: 'Où se trouve la prise OBD ?',
-    mileageH: 'Contrôle du kilométrage et du VIN sur cette génération',
-    checkH: 'Points à vérifier avant achat ou à l’entretien',
-    whatWorksH: 'Ce que VAG Scope gère sur cette voiture',
-    faqH: 'Questions fréquentes',
     platformPeersH: 'Modèles sur la même plateforme',
     peersH: 'Autres modèles',
     guidesH: 'Guides utiles pour cette voiture',
@@ -431,12 +437,19 @@ function renderGenerated(page, lang) {
           <li><a href="/vag-scope/guides/${g.slug}/"><h3>${esc(g.lang[lang].meta.title)}</h3><p>${esc(g.lang[lang].meta.description)}</p></a></li>`).join('')}
         </ul>
       </section>` : '';
+    const cars = (page.lang.en.meta.models || '').split(',').map((x) => x.trim()).filter(Boolean).map((slug) => {
+      const m = MODELS.find((x) => x.slug === slug);
+      if (!m) errors.push(`content/guides/${page.slug}.en.md: unknown model "${slug}"`);
+      return m;
+    }).filter(Boolean);
+    const carsHtml = cars.length ? `\n      <h2>${ui.cars}</h2>
+      <p class="peer-links">${cars.map((m) => `<a href="/vag-scope/models/${m.slug}/">${esc(shortName(m))} (${esc(yearsText(m, lang))})</a>`).join(' · ')}</p>` : '';
     main = `    <article class="wrap doc guide">
       <p class="doc-back"><a href="/vag-scope/guides/">${ui.all}</a></p>
       <h1>${esc(meta.title)}</h1>
       <p class="guide-meta">${ui.updated} <time datetime="${meta.updated}">${fmtDate(meta.updated, lang)}</time></p>
       <p class="answer">${inlineMd(meta.answer)}</p>
-${renderGuideMd(body)}${relatedHtml}
+${renderGuideMd(body)}${carsHtml}${relatedHtml}
       <aside class="guide-cta" aria-labelledby="guide-cta-h">
         <h2 id="guide-cta-h" data-i18n="gcta_h">Run the check on your own car</h2>
         <p data-i18n="gcta_p">VAG Scope does it from your phone and a Bluetooth ELM327 adapter: no account, no network, and every result shows its evidence.</p>
@@ -538,7 +551,7 @@ ${badges}        </div>
     const m = page;
     const car = modelName(m);
     const codesStr = (m.codes || []).join(', ');
-    const shortCodes = (m.codes || []).slice(0, 2).join(' / ');
+    const shortCodes = (m.codes || []).filter((c) => !shortName(m).split(/[ /]+/).includes(c)).slice(0, 2).join(' / ');
     const proto = mui.proto[m.protocol];
     const badges = read('tools/templates/stores.html').replace(/\{\{utm\}\}/g, 'model_' + m.slug.replace(/-/g, '_'));
     title = `${m.seoTitle[lang]} | VAG Scope`;
@@ -547,7 +560,7 @@ ${badges}        </div>
       'Bilan de santé avant achat : codes défaut, comparaison du kilométrage entre calculateurs et contrôle du VIN dans un rapport PDF signé.',
       'Scan complet des calculateurs et identification avancée, effacement des défauts après sauvegarde et confirmation.',
       'Mesures en direct (blocs de mesures / DIDs), graphiques sur 60 s, export CSV, tableaux de bord sur téléphone et Android Auto.',
-      'Performance Hub : chronos 0-500 km/h (fusion OBD + capteurs téléphone 100 Hz), banc virtuel, cartes JPG et fiches PDF signées, sans GPS.',
+      'Hub performance : chronos jusqu’à 500 km/h (OBD et capteurs du téléphone à 100 Hz), banc virtuel, cartes JPG et fiches PDF signées, sans GPS.',
       m.sfd
         ? 'Écriture et codage : possibles hors ligne sur les calculateurs non verrouillés SFD ; le déverrouillage SFD en ligne n’est pas géré (aucune permission réseau).'
         : 'Codage, codage long, liste d’installation passerelle, adaptations, réglages de base, tests actionneurs et remise à zéro d’entretien (sauvegarde et relecture automatiques).',
@@ -562,36 +575,45 @@ ${badges}        </div>
     ];
     const platformPeers = MODEL_PAGES.filter((x) => x.platform === m.platform && x.slug !== m.slug);
     const brandPeers = MODEL_PAGES.filter((x) => x.brand === m.brand && x.slug !== m.slug && x.platform !== m.platform).slice(0, 5);
-    const specVals = [car, codesStr, m.years, m.platform, proto, mui.status[m.status], m.sfd ? mui.sfdYes : mui.sfdNo, mui.adapterVal];
+    const specVals = [car, codesStr, yearsText(m, lang), m.platform, proto, mui.status[m.status], m.sfd ? mui.sfdYes : mui.sfdNo, mui.adapterVal];
     const specRows = mui.specRows.map((k, i) => `          <tr><td data-label="${esc(mui.specCols[0])}">${esc(k)}</td><td data-label="${esc(mui.specCols[1])}">${esc(specVals[i])}</td></tr>`).join('\n');
     const faqHtml = (m.faqs[lang] || []).map((f) => `        <details data-faq><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('\n');
-    const whatH = lang === 'fr' ? `Ce que VAG Scope gère sur ${m.frName || car}` : mui.whatWorksH;
+    const name = shortName(m);
+    const H = lang === 'fr' ? {
+      h1: `Diagnostic OBD ${name}`, spec: `${name} : protocole et fiche technique`, obd: `Où se trouve la prise OBD ${frOf(m)} ?`,
+      mileage: `Comment vérifier le kilométrage ${frOf(m)} ?`, check: `Que vérifier avant d’acheter ${frThe(m).replace(/^(la|le) /, (x) => (x === 'la ' ? 'une ' : 'un ')).replace(/^l'/, 'une ')} d’occasion ?`,
+      what: `Que fait VAG Scope sur ${frThe(m)} ?`, faq: `${name} : questions fréquentes`,
+    } : {
+      h1: `${name} OBD diagnostics`, spec: `${name}: protocol and specifications`, obd: `Where is the OBD port on the ${name}?`,
+      mileage: `How do you check the mileage of the ${name}?`, check: `What should you check before buying a used ${name}?`,
+      what: `What does VAG Scope do on the ${name}?`, faq: `${name}: frequently asked questions`,
+    };
     main = `    <article class="wrap doc model-page">
       <p class="doc-back"><a href="/vag-scope/models/">${esc(mui.all)}</a></p>
-      <h1>${esc(car.replace(/ \([^)]*\)$/, ''))} (${esc(shortCodes)}, ${esc(m.years)})</h1>
+      <h1>${esc(H.h1)} (${shortCodes ? esc(shortCodes) + ', ' : ''}${esc(yearsText(m, lang))})</h1>
       <p class="guide-meta">${ui.updated} <time datetime="${mui.updated}">${fmtDate(mui.updated, lang)}</time></p>
       <p class="answer">${esc(m.answer[lang])}</p>
-      <h2>${esc(mui.specH)}</h2>
+      <h2>${esc(H.spec)}</h2>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">${esc(mui.specCols[0])}</th><th scope="col">${esc(mui.specCols[1])}</th></tr></thead>
         <tbody>
 ${specRows}
         </tbody>
       </table></div>
-      <h2>${esc(mui.obdH)}</h2>
+      <h2>${esc(H.obd)}</h2>
       <p>${esc(m.obdPort[lang])}</p>
-      <h2>${esc(mui.mileageH)}</h2>
+      <h2>${esc(H.mileage)}</h2>
       <p>${esc(m.mileageReality[lang])} <a href="/vag-scope/guides/used-car-mileage-check/">${lang === 'fr' ? 'Lire le guide du contrôle kilométrique' : 'Read the mileage check guide'}</a> · <a href="/vag-scope/guides/vin-check/">${lang === 'fr' ? 'Guide de vérification du VIN' : 'VIN check guide'}</a></p>
-      <h2>${esc(mui.checkH)}</h2>
+      <h2>${esc(H.check)}</h2>
       <ul>
 ${(m.checkpoints[lang] || []).map((c) => `        <li>${esc(c)}</li>`).join('\n')}
       </ul>
-      <h2>${esc(whatH)}</h2>
+      <h2>${esc(H.what)}</h2>
       <p>${esc(m.note[lang] || m.note.en)}</p>
       <ul>
 ${worksList.map((w) => `        <li>${esc(w)}</li>`).join('\n')}
       </ul>
-      <h2>${esc(mui.faqH)}</h2>
+      <h2>${esc(H.faq)}</h2>
       <div class="faq-list">
 ${faqHtml}
       </div>${platformPeers.length ? `\n      <h2>${esc(mui.platformPeersH)} (${esc(m.platform)})</h2>
@@ -599,9 +621,7 @@ ${faqHtml}
       <p class="peer-links">${brandPeers.map((p) => `<a href="/vag-scope/models/${p.slug}/">${esc(modelName(p))} (${esc(p.years)})</a>`).join(' · ')}</p>` : ''}
       <h2>${esc(mui.guidesH)}</h2>
       <ul>
-        <li><a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">${lang === 'fr' ? 'Quel adaptateur ELM327 Bluetooth choisir' : 'Best ELM327 Bluetooth adapter for VW, Audi, Seat and Škoda'}</a></li>
-        <li><a href="/vag-scope/guides/used-car-mileage-check/">${lang === 'fr' ? 'Comment vérifier le kilométrage d’une occasion' : 'How to check the mileage of a used VW, Audi, Seat or Škoda'}</a></li>
-        <li><a href="/vag-scope/guides/vin-check/">${lang === 'fr' ? 'Où trouver et vérifier le VIN' : 'Where to find and check the VIN'}</a></li>
+${modelGuides(m).map((g) => `        <li><a href="/vag-scope/guides/${g.slug}/">${esc(g.lang[lang].meta.title)}</a></li>`).join('\n')}
       </ul>
       <aside class="guide-cta" aria-labelledby="guide-cta-h">
         <h2 id="guide-cta-h" data-i18n="gcta_h">Run the check on your own car</h2>
@@ -659,6 +679,9 @@ function waitlistLinks(html, page, lang) {
 }
 
 function faqItems(html) {
+  // guides write their FAQ as Markdown: an h2 "Frequently asked questions", one h3 per question
+  const sec = /<h2[^>]*>(?:Frequently asked questions|Questions fréquentes)<\/h2>([\s\S]*?)(?=<h2|<section|<aside|<\/article)/.exec(html);
+  if (sec && /<h3/.test(sec[1])) return [...sec[1].matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3|$)/g)].map((m) => ({ q: text(m[1]), a: text(m[2]) }));
   return [...html.matchAll(/<details\b[^>]*\sdata-faq\b[^>]*>\s*<summary[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g)]
     .map((m) => ({ q: text(m[1]), a: text(m[2]) }));
 }
@@ -669,9 +692,10 @@ function jsonLd(page, lang, html) {
   const out = [];
   for (const type of page.jsonld || []) {
     if (type === 'Organization') out.push(org);
+    if (type === 'WebSite') out.push({ '@type': 'WebSite', name: cfg.org.name, alternateName: cfg.app.name, url: BASE + '/', inLanguage: ['en', 'fr'], publisher: org });
     if (type === 'SoftwareApplication') {
       const app = { '@type': 'SoftwareApplication', name: cfg.app.name, description: cfg.app.description[lang],
-        applicationCategory: 'UtilitiesApplication', operatingSystem: cfg.app.operatingSystem,
+        applicationCategory: 'UtilitiesApplication', featureList: cfg.app.features[lang], operatingSystem: cfg.app.operatingSystem,
         inLanguage: ['en', 'fr'], image: BASE + '/' + cfg.app.icon, url: absUrl('vag-scope/index.html', lang),
         publisher: { '@type': 'Organization', name: cfg.org.name, url: BASE + '/' } };
       const sameAs = [];
@@ -712,7 +736,10 @@ function jsonLd(page, lang, html) {
         publisher: { '@type': 'Organization', name: cfg.org.name, logo: { '@type': 'ImageObject', url: BASE + '/' + cfg.org.logo } },
         about });
     }
-    if (type === 'ItemList') {
+    if (type === 'ItemList' && page.generated === 'guides') {
+      out.push({ '@type': 'ItemList', name: GUIDE_UI[lang].h1, itemListElement: GUIDES.map((g, i) => ({
+        '@type': 'ListItem', position: i + 1, name: g.lang[lang].meta.title, url: absUrl(g.path, lang) })) });
+    } else if (type === 'ItemList') {
       out.push({ '@type': 'ItemList', name: MODEL_UI[lang].h1, itemListElement: MODEL_PAGES.map((m, i) => ({
         '@type': 'ListItem', position: i + 1, name: `${modelName(m)} (${m.years})`, url: absUrl(m.path, lang),
       })) });
@@ -819,6 +846,17 @@ for (const page of ALL) {
         </ul>
         <p id="model-empty" class="finder-empty" hidden>${esc(mui.empty)}</p>`, page.path);
     }
+    if (page.topics) {
+      // guides chosen in site.config.json, shown with the same title and description as the guide itself
+      html = region(html, 'topics', `
+        <ul class="guide-list">${page.topics.map((slug) => {
+          const g = GUIDES.find((x) => x.slug === slug);
+          if (!g) { errors.push(`${page.path}: unknown guide "${slug}"`); return ''; }
+          return `
+          <li><a href="${lang === 'fr' ? '/fr' : ''}/vag-scope/guides/${slug}/"><h3>${esc(g.lang[lang].meta.title)}</h3><p>${esc(g.lang[lang].meta.description)}</p></a></li>`;
+        }).join('')}
+        </ul>`, page.path);
+    }
     if (page.adapters) {
       const ui = lang === 'fr' ? { view: 'Voir sur ', aff: 'Lien affilié' } : { view: 'View on ', aff: 'Affiliate link' };
       html = region(html, 'adapters', readJson(page.adapters).map((a) => `
@@ -848,7 +886,9 @@ for (const page of ALL) {
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n' +
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
   ALL.flatMap((p) => LANGS.map((lang) => '  <url>\n    <loc>' + absUrl(p.path, lang) + '</loc>\n' +
-    (p.generated === 'guide' ? `    <lastmod>${p.lang[lang].meta.updated}</lastmod>\n` : p.generated === 'model' ? `    <lastmod>${MODEL_UI[lang].updated}</lastmod>\n` : '') +
+    ((d) => (d ? `    <lastmod>${d}</lastmod>\n` : ''))(p.generated === 'guide' ? p.lang[lang].meta.updated
+      : p.generated === 'guides' ? GUIDES.map((g) => g.lang[lang].meta.updated).sort().pop()
+      : p.generated ? MODEL_UI[lang].updated : p.updated) +
     LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${absUrl(p.path, l)}"/>\n`).join('') +
     '  </url>\n')).join('') + '</urlset>\n');
 
@@ -868,10 +908,10 @@ if (!CHECK || !changed.length) {
     [...cfg.pages, ...(MODELS.length ? [{ path: 'vag-scope/models/index.html' }] : [])].map((p) => { const i = pageInfo(p.path, 'en'); return `- [${i.title}](${absUrl(p.path, 'en')}): ${i.desc}`; }).join('\n') +
     (GUIDES.length ? '\n\n## Guides\n\n' + GUIDES.map((g) =>
       `- [${g.lang.en.meta.title}](${absUrl(g.path, 'en')}): ${text(inlineMd(g.lang.en.meta.answer))}`).join('\n') : '') +
-    (MODEL_PAGES.length ? '\n\n## Compatible models (flagship guides)\n\n' + MODEL_PAGES.map((m) =>
-      `- [${modelName(m)} (${(m.codes || []).slice(0, 2).join('/')}, ${m.years})](${absUrl(m.path, 'en')}): ${m.platform}, ${MODEL_UI.en.proto[m.protocol]}. ${m.sfd ? 'Offline reads/scans work; online SFD unlock not supported.' : 'Full offline read & coding, no SFD lock.'}`).join('\n') : '') +
+    (MODEL_PAGES.length ? '\n\n## Compatible models\n\n' + MODEL_PAGES.map((m) =>
+      `- [${shortName(m)} (${(m.codes || []).slice(0, 2).join('/')}, ${m.years})](${absUrl(m.path, 'en')}): ${m.platform}, ${MODEL_UI.en.proto[m.protocol]}. ${m.sfd ? 'Offline reads/scans work; online SFD unlock not supported.' : 'Full offline read & coding, no SFD lock.'}`).join('\n') : '') +
     '\n\n## En français\n\n' +
-    PAGES.filter((f) => !/^vag-scope\/models\/[^/]+\/index\.html$/.test(f)).map((f) => { const i = pageInfo(f, 'fr'); return `- [${i.title}](${absUrl(f, 'fr')}): ${i.desc}`; }).join('\n') + '\n');
+    PAGES.map((f) => { const i = pageInfo(f, 'fr'); return `- [${i.title}](${absUrl(f, 'fr')}): ${i.desc}`; }).join('\n') + '\n');
 }
 
 }

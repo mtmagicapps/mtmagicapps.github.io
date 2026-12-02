@@ -43,6 +43,8 @@ already printed in reports keep working.
   under), title, seo_title, description, answer, published, updated. The build renders published ones into
   `tools/templates/page.html` at `/vag-scope/guides/<slug>/`, with a list page grouped by topic, related guides at the
   end of each, article structured data and sitemap dates. Titles stop at 70 characters, descriptions at 160.
+- Search and AI assistants: a guide's "Frequently asked questions" section becomes `FAQPage` data, `models:` in its English front
+  matter links it to car pages, `topics` in `site.config.json` puts guides on a page, `updated` there is its sitemap date.
 - Models: `vag-scope/models.json` lists the compatible generations (brand, model, years, chassis codes, platform,
   protocol, SFD note, OBD port, mileage reality, checkpoints, FAQs, EN/FR texts). The build writes the hub
   `/vag-scope/models/` (protocol table, `ItemList` and `FAQPage` data) and a page per entry at

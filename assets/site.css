@@ -146,7 +146,7 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;text-wrap:balance;l
 
 /* principles */
 .principles{padding-block:0 clamp(3.5rem,8vw,6rem)}
-.software.compact+.principles{padding-top:clamp(3rem,6vw,4.5rem)}
+.software.compact+.principles,.software+.adapters{padding-top:clamp(3rem,6vw,4.5rem)}
 .principles h2{font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:800}
 .pr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,4vw,3rem);margin-top:1.75rem}
 .pr-grid>div{border-top:1px solid var(--teal);padding-top:1.25rem}

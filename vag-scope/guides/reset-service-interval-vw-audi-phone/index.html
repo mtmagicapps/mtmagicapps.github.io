@@ -32,6 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Resetting the service interval on a VW or Audi from a phone","description":"How to reset oil and inspection service on VW-group cars with a phone and an ELM327: choose the job, check the battery, confirm, and read it back.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/guides/reset-service-interval-vw-audi-phone/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Resetting the service interval on a VW or Audi from a phone","item":"https://mtmagicapps.github.io/vag-scope/guides/reset-service-interval-vw-audi-phone/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need a subscription to reset the service?","acceptedAnswer":{"@type":"Answer","text":"No. It is part of the app, which is paid for once."}},{"@type":"Question","name":"Does a service reset clear fault codes?","acceptedAnswer":{"@type":"Answer","text":"No, they are two separate operations."}}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -64,13 +65,21 @@
       <h1>Resetting the service interval on a VW or Audi from a phone</h1>
       <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
       <p class="answer">After an oil change, open the instrument cluster, choose Service reset and the matching job, check the battery and the values it will write, and confirm. VAG Scope saves the old values first, writes the new ones, then reads them back so you can see that they took.</p>
-      <h2 id="do-the-service-first">Do the service first</h2>
+      <h2 id="can-you-reset-the-service-without-a-tool">Can you reset the service without a tool?</h2>
       <p>A reset only changes counters. It tells the car that the work was done, so do the oil change or inspection before you press anything, with oil that meets the specification in the owner's manual.</p>
       <p>Some cars can be reset from the menu on the dashboard without any tool. Look at the manual first, because that is the simplest way.</p>
-      <h2 id="what-the-interval-is">What the interval is</h2>
+      <h2 id="fixed-or-flexible-service-interval-what-is-the-difference">Fixed or flexible service interval: what is the difference?</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col"></th><th scope="col">Fixed</th><th scope="col">Flexible (long life)</th></tr></thead>
+        <tbody>
+          <tr><td data-label="">When it is due</td><td data-label="Fixed">set distance and days</td><td data-label="Flexible (long life)">worked out from the driving</td></tr>
+          <tr><td data-label="">Oil</td><td data-label="Fixed">the specification in the manual</td><td data-label="Flexible (long life)">a long-life approved oil</td></tr>
+          <tr><td data-label="">Suits</td><td data-label="Fixed">short trips, town</td><td data-label="Flexible (long life)">long motorway use</td></tr>
+        </tbody>
+      </table></div>
       <p>VW-group cars mostly keep two counters: a distance and a number of days. On fixed service they run down from a set figure. On flexible service the car calculates the remaining distance from the driving. The service type must match the oil: a flexible interval with the wrong oil is how engines are hurt.</p>
       <p>On older TP 2.0 clusters, the counters are adaptation channels. On newer UDS cars they are data identifiers, and the app offers guided jobs instead of raw channels.</p>
-      <h2 id="the-steps">The steps</h2>
+      <h2 id="how-do-you-reset-the-service-interval-with-a-phone">How do you reset the service interval with a phone?</h2>
       <ol>
         <li>Switch the ignition on, engine off, with a healthy battery. Connect a charger if you are unsure.</li>
         <li>Plug in the <a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">adapter</a>, connect, and scan.</li>
@@ -80,11 +89,16 @@
         <li>Wait for the result. The app writes the values, reads them back and shows before and after.</li>
         <li>Switch the ignition off for a minute, then check the dashboard.</li>
       </ol>
-      <h2 id="the-safety-steps-and-why">The safety steps, and why</h2>
+      <h2 id="what-does-the-app-save-before-it-writes">What does the app save before it writes?</h2>
       <p>Before writing, the app saves the values the cluster held, and you can put them back from that saved copy. Each step it writes is read back, so a failed one shows up. If a job writes several channels and one fails, the others are still reported. Airbag and immobiliser units are never written, and no function in the app changes the odometer.</p>
       <p>Keep the phone nearby and do not unplug the adapter during the write. If the connection drops halfway, reconnect and read the values before trying again.</p>
-      <h2 id="if-it-does-not-work">If it does not work</h2>
+      <h2 id="why-is-the-service-reset-refused">Why is the service reset refused?</h2>
       <p>A refused reset has a reason, and the screen shows it. Common ones are a low battery, a cluster that needs a security login, or a car from 2020 on whose cluster is protected. Read <a href="/vag-scope/guides/sfd-protection-vw-audi-2020-plus/">what SFD means</a> for the last case. If the display still shows the old interval after a restart, the job may have been for another service, so check the values again.</p>
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+      <h3 id="do-i-need-a-subscription-to-reset-the-service">Do I need a subscription to reset the service?</h3>
+      <p>No. It is part of the app, which is paid for once.</p>
+      <h3 id="does-a-service-reset-clear-fault-codes">Does a service reset clear fault codes?</h3>
+      <p>No, they are two separate operations.</p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Related guides</h2>
         <ul class="guide-list">

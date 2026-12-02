@@ -32,6 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"VW, Audi, Seat and Škoda diagnostics without a subscription","description":"What full VW-group diagnostics costs without a yearly plan, credits, VIN limits, a Windows laptop or internet, and what you give up on 2020+ cars.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/guides/vag-diagnostics-without-subscription/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"VW, Audi, Seat and Škoda diagnostics without a subscription","item":"https://mtmagicapps.github.io/vag-scope/guides/vag-diagnostics-without-subscription/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a €10 ELM327 enough?","acceptedAnswer":{"@type":"Answer","text":"Sometimes for the engine. On the other units of a 2004-2010 car it usually drops frames and the scan stops."}},{"@type":"Question","name":"Is the number of cars limited?","acceptedAnswer":{"@type":"Answer","text":"No. VAG Scope has no VIN limit and no credits."}},{"@type":"Question","name":"Can an app without internet code a Golf 8?","acceptedAnswer":{"@type":"Answer","text":"Only modules that are not protected by SFD ."}}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -64,10 +65,10 @@
       <h1>VW, Audi, Seat and Škoda diagnostics without a subscription</h1>
       <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
       <p class="answer">You can scan, read faults, log live data, code and reset a VW, Audi, Seat or Škoda with a one-off app and an open Bluetooth ELM327 adapter, with no subscription, no credits and no internet. The limit is 2020+ cars protected by SFD, where writing to protected modules needs an online unlock that an offline tool cannot do.</p>
-      <h2 id="what-you-are-really-paying-for">What you are really paying for</h2>
+      <h2 id="what-are-you-really-paying-for">What are you really paying for?</h2>
       <p>Most owners do not object to paying for a diagnostic tool. They object to paying again every year for a car that has not changed, to buying credits before they can press a button, or to finding out that the cable they bought only works on three or ten vehicle identification numbers.</p>
       <p>Four things tend to be bundled into the price: the adapter, the software, the right to use it for a year, and access to a server. Only the first two are needed to talk to a car. Everything a VW-group control unit tells you travels over the diagnostic socket, and the car does not care whether your phone has a signal.</p>
-      <h2 id="work-out-your-own-three-year-cost">Work out your own three-year cost</h2>
+      <h2 id="how-much-does-vag-diagnostics-cost-without-a-subscription">How much does VAG diagnostics cost without a subscription?</h2>
       <p>Prices move, so use the ones you see today. Write down the hardware, add the yearly plan three times, then add the credits or one-click functions you would actually buy. Do the same for a one-off tool: the adapter, the app, and nothing else.</p>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col"></th><th scope="col">One-off app and open adapter</th><th scope="col">Plan or credits with a closed dongle</th></tr></thead>
@@ -79,14 +80,21 @@
         </tbody>
       </table></div>
       <p><a href="/vag-scope/">VAG Scope</a> sits in the first column: one payment on Google Play (€11.99 in France with VAT), unlimited VINs, no credits and no in-app purchase. If you already own a vLinker MC+ or a vGate iCar Pro 2S, the app is the only cost.</p>
-      <h2 id="offline-matters-more-than-it-sounds">Offline matters more than it sounds</h2>
+      <h2 id="does-it-work-without-internet">Does it work without internet?</h2>
       <p>A lot of diagnosis happens where there is no signal: an underground car park, a steel-roofed barn, a lay-by. A tool that has to log in first is useless there. VAG Scope has no internet permission at all, so it cannot ask for a login, and nothing your car says leaves the phone unless you share a report yourself.</p>
-      <h2 id="what-you-can-do-without-any-plan">What you can do without any plan</h2>
+      <h2 id="what-can-you-do-without-any-plan">What can you do without any plan?</h2>
       <p>On TP 2.0 cars (about 2004-2010) and UDS cars (about 2012 onwards), unit by unit on the ones that mix both, you can scan every control unit, read fault codes with freeze frames and <a href="/vag-scope/guides/read-vag-fault-codes-freeze-frames/">where to look</a>, follow live data with charts and CSV recording, build dashboards that also show on Android Auto, and run the <a href="/vag-scope/guides/used-car-mileage-check/">mileage</a> and <a href="/vag-scope/guides/vin-check/">VIN</a> checks. Basic settings, output tests, adaptation, coding, long coding and <a href="/vag-scope/guides/reset-service-interval-vw-audi-phone/">service reset</a> are there too. Every write asks first, saves what was there before, and is read back where the unit allows it.</p>
-      <h2 id="the-honest-limit-sfd">The honest limit: SFD</h2>
+      <h2 id="where-is-the-limit-on-2020-cars">Where is the limit on 2020+ cars?</h2>
       <p>From about 2020, many Golf 8, Octavia 4, ID.3 and similar modules refuse protected writes unless a manufacturer server signs the request. An app with no internet permission cannot do that, and no adapter changes it. Reading, scanning, faults and live data still work. If your reason for buying a tool is to change protected settings on a 2020+ car, buy an online one. The detail is in <a href="/vag-scope/guides/sfd-protection-vw-audi-2020-plus/">what SFD means</a>.</p>
-      <h2 id="before-you-decide">Before you decide</h2>
+      <h2 id="how-do-you-try-it-first">How do you try it first?</h2>
       <p>Check your own car in the <a href="/vag-scope/models/">compatible models</a> list, pick an adapter that handles VW-group protocols with the <a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">adapter guide</a>, and try the demo cars in the app first. They behave like real cars and need neither an adapter nor a car.</p>
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+      <h3 id="is-a-10-elm327-enough">Is a €10 ELM327 enough?</h3>
+      <p>Sometimes for the engine. On the other units of a 2004-2010 car it usually drops frames and the scan stops.</p>
+      <h3 id="is-the-number-of-cars-limited">Is the number of cars limited?</h3>
+      <p>No. VAG Scope has no VIN limit and no credits.</p>
+      <h3 id="can-an-app-without-internet-code-a-golf-8">Can an app without internet code a Golf 8?</h3>
+      <p>Only modules that are not protected by <a href="/vag-scope/guides/sfd-protection-vw-audi-2020-plus/">SFD</a>.</p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Related guides</h2>
         <ul class="guide-list">

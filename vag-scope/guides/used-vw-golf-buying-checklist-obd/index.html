@@ -32,6 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Used VW Golf checklist: what to read over OBD before you buy","description":"A pre-purchase check for the Golf Mk5, Mk6, Mk7 and Mk8: which protocol each uses, how to check mileage, VIN and faults, and what to look at by eye.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/guides/used-vw-golf-buying-checklist-obd/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Used VW Golf checklist: what to read over OBD before you buy","item":"https://mtmagicapps.github.io/vag-scope/guides/used-vw-golf-buying-checklist-obd/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long does the check take?","acceptedAnswer":{"@type":"Answer","text":"About ten minutes for the scan, faults and quick checks, and a few more for the in-depth mileage check."}},{"@type":"Question","name":"Do I need a special adapter for a Golf 5?","acceptedAnswer":{"@type":"Answer","text":"A good ELM327 is enough if the app speaks TP 2.0. See the adapters tested ."}},{"@type":"Question","name":"What if the seller refuses?","acceptedAnswer":{"@type":"Answer","text":"Offer an inspection at a garage of their choice, or walk away."}}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -64,7 +65,7 @@
       <h1>Used VW Golf checklist: what to read over OBD before you buy</h1>
       <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
       <p class="answer">Before buying a used Golf, read every control unit's faults with their stored mileage, compare the odometer with the distance other units keep, check that the VIN in each unit matches the car, and look at the points each generation is known for. Ten minutes with a Bluetooth adapter covers the electronic part.</p>
-      <h2 id="which-golf-speaks-which-protocol">Which Golf speaks which protocol</h2>
+      <h2 id="which-protocol-does-each-golf-use">Which protocol does each Golf use?</h2>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Generation</th><th scope="col">Years</th><th scope="col">Diagnostics</th><th scope="col">What to expect</th></tr></thead>
         <tbody>
@@ -75,26 +76,39 @@
         </tbody>
       </table></div>
       <p>The <a href="/vag-scope/models/">model pages</a> give the detail for each.</p>
-      <h2 id="ten-minutes-at-the-car">Ten minutes at the car</h2>
+      <h2 id="what-should-you-check-on-a-used-golf-over-obd">What should you check on a used Golf over OBD?</h2>
       <p>Ask the seller first, and switch the ignition on with the engine off. Scan the control units and note any that do not answer or that report a part number that does not belong to a Golf of that year.</p>
       <p>Read the faults with freeze frames and look at the mileage stored with each one. A fault logged above the odometer is the strongest warning you can find. Our <a href="/vag-scope/guides/read-vag-fault-codes-freeze-frames/">fault guide</a> explains how to read the rest. Ask whether the faults were cleared recently: an empty memory on an older car, with readiness monitors not yet complete, sometimes means somebody cleared it yesterday.</p>
       <p>Run the <a href="/vag-scope/guides/used-car-mileage-check/">mileage check</a> and then the <a href="/vag-scope/guides/vin-check/">VIN check</a>. The health check does all three in one go and gives you one PDF. The results are clues, never proof that a car is honest or dishonest.</p>
-      <h2 id="what-to-look-at-by-generation">What to look at by generation</h2>
-      <p><strong>Mk5 and Mk6, 1.4 TSI.</strong> The early chain-driven 1.4 engines have a reputation for timing chain wear. Listen for a rattle in the first seconds of a cold start, and ask for proof of any work.</p>
-      <p><strong>Mk5 to Mk7, seven-speed dry-clutch DSG.</strong> The DQ200 gearbox has had mechatronics and clutch complaints. Drive in slow traffic and look for juddering, hesitation and gearbox faults in the scan.</p>
-      <p><strong>Mk6 and some Mk7, 1.6 and 2.0 TDI.</strong> Many diesels of 2009 to 2015 were part of the emissions recall. Check the recall status with a dealer using the VIN, and read the engine faults for EGR and particulate filter entries.</p>
-      <p><strong>Mk8.</strong> Early cars had infotainment and software complaints. Faults in many units at once after a software update are common. Read them, note them and ask whether the update is complete.</p>
+      <h2 id="what-are-the-weak-points-of-each-golf">What are the weak points of each Golf?</h2>
+      <h3 id="golf-5-and-6-1-4-tsi-timing-chain">Golf 5 and 6, 1.4 TSI: timing chain</h3>
+      <p>The early chain-driven 1.4 engines have a reputation for timing chain wear. Listen for a rattle in the first seconds of a cold start, and ask for proof of any work.</p>
+      <h3 id="golf-5-to-7-seven-speed-dsg">Golf 5 to 7, seven-speed DSG</h3>
+      <p>The DQ200 gearbox has had mechatronics and clutch complaints. Drive in slow traffic and look for juddering, hesitation and gearbox faults in the scan.</p>
+      <h3 id="golf-6-and-7-1-6-and-2-0-tdi-emissions-recall">Golf 6 and 7, 1.6 and 2.0 TDI: emissions recall</h3>
+      <p>Many diesels of 2009 to 2015 were part of the emissions recall. Check the recall status with a dealer using the VIN, and read the engine faults for EGR and particulate filter entries.</p>
+      <h3 id="golf-8-software">Golf 8: software</h3>
+      <p>Early cars had infotainment and software complaints. Faults in many units at once after a software update are common. Read them, note them and ask whether the update is complete.</p>
       <p>These are general patterns, not a verdict on the car in front of you.</p>
-      <h2 id="by-eye-and-by-ear">By eye and by ear</h2>
+      <h2 id="what-should-you-check-by-eye-and-by-ear">What should you check by eye and by ear?</h2>
       <p>Panel gaps and paint match, tyres of one brand and even wear, all warning lights coming on and going off at ignition, no smell of damp in the footwells, working air conditioning, a smooth cold start. Take the time to look underneath for oil and fresh underseal.</p>
-      <h2 id="papers-beat-everything">Papers beat everything</h2>
+      <h2 id="which-papers-should-you-compare">Which papers should you compare?</h2>
       <p>Compare the mileage with the service history, invoices and inspection records. In the UK use the MOT history, in France HistoVec, in Belgium Car-Pass. Where the <a href="/vag-scope/guides/used-car-mileage-check/">numbers agree</a> with the papers and the feel of the car, you have done most of what a private buyer can.</p>
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+      <h3 id="how-long-does-the-check-take">How long does the check take?</h3>
+      <p>About ten minutes for the scan, faults and quick checks, and a few more for the in-depth mileage check.</p>
+      <h3 id="do-i-need-a-special-adapter-for-a-golf-5">Do I need a special adapter for a Golf 5?</h3>
+      <p>A good ELM327 is enough if the app speaks TP 2.0. See the <a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">adapters tested</a>.</p>
+      <h3 id="what-if-the-seller-refuses">What if the seller refuses?</h3>
+      <p>Offer an inspection at a garage of their choice, or walk away.</p>
+      <h2>Cars in this guide</h2>
+      <p class="peer-links"><a href="/vag-scope/models/vw-golf-5/">Volkswagen Golf 5 (2004-2008)</a> · <a href="/vag-scope/models/vw-golf-6/">Volkswagen Golf 6 (2009-2012)</a> · <a href="/vag-scope/models/vw-golf-7/">Volkswagen Golf 7 (2013-2020)</a> · <a href="/vag-scope/models/vw-golf-8/">Volkswagen Golf 8 (2020 on)</a></p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Related guides</h2>
         <ul class="guide-list">
           <li><a href="/vag-scope/guides/used-audi-a3-a4-a6-buying-checklist-obd/"><h3>Used Audi A3, A4 and A6: the OBD checks worth doing first</h3><p>What to read on an A3 8P, 8V, 8Y, A4 B7, B8, B9 or A6 C6, C7, C8 before you buy: mileage, VIN, faults, and the gearbox and engine points worth a look.</p></a></li>
+          <li><a href="/vag-scope/guides/used-car-mileage-check/"><h3>Clocked car? How to check the mileage of a used VW or Audi</h3><p>Compare the odometer with the distance the control units store, read the mileage logged with fault codes, and know what the result can and cannot prove.</p></a></li>
           <li><a href="/vag-scope/guides/used-skoda-octavia-seat-leon-buying-checklist/"><h3>Used Škoda Octavia or Seat Leon: the checks before you pay</h3><p>A pre-purchase check for the Octavia 2, 3, 4 and Leon 2, 3, 4: protocol by generation, faults, mileage, VIN, and the mechanical points worth a look.</p></a></li>
-          <li><a href="/vag-scope/guides/used-car-mileage-check/"><h3>How to check the mileage of a used VW, Audi, Seat or Škoda</h3><p>Compare the odometer with the distance the control units store, read the mileage logged with fault codes, and know what the result can and cannot prove.</p></a></li>
         </ul>
       </section>
       <aside class="guide-cta" aria-labelledby="guide-cta-h">

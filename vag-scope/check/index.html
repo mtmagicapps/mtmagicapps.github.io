@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="t_check">Check the car yourself | VAG Scope</title>
+  <title data-i18n="t_check">Check a used car’s mileage and VIN yourself | VAG Scope</title>
   <meta name="description" content="Someone shared a VAG Scope report with you? Run the same mileage and VIN check on the car yourself, with your phone and a Bluetooth ELM327 adapter." data-i18n-content="d_check">
   <meta name="theme-color" content="#0b3f4b">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
@@ -21,15 +21,16 @@
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://mtmagicapps.github.io/vag-scope/check/">
-  <meta property="og:title" content="Check the car yourself | VAG Scope">
+  <meta property="og:title" content="Check a used car’s mileage and VIN yourself | VAG Scope">
   <meta property="og:description" content="Someone shared a VAG Scope report with you? Run the same mileage and VIN check on the car yourself, with your phone and a Bluetooth ELM327 adapter.">
   <meta property="og:image" content="https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope: check a used VW, Audi, Seat or Škoda before you buy">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VAG Scope","description":"VAG Scope is an Android app by mtmagicapps that reads VW, Audi, Seat and Škoda cars through a Bluetooth ELM327 adapter and checks their mileage against the control units.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android 9 or later","inLanguage":["en","fr"],"image":"https://mtmagicapps.github.io/assets/img/vag-scope-icon.svg","url":"https://mtmagicapps.github.io/vag-scope/","publisher":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Check the car yourself","item":"https://mtmagicapps.github.io/vag-scope/check/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VAG Scope","description":"VAG Scope is an Android app by mtmagicapps that reads VW, Audi, Seat and Škoda cars through a Bluetooth ELM327 adapter and checks their mileage against the control units.","applicationCategory":"UtilitiesApplication","featureList":["Fault codes of every control unit with freeze frames","Mileage check against the control units","VIN check","Live data and CSV logging","Coding, adaptation and service reset","Dashboards on Android Auto","0-100 timing and virtual dyno"],"operatingSystem":"Android 9 or later","inLanguage":["en","fr"],"image":"https://mtmagicapps.github.io/assets/img/vag-scope-icon.svg","url":"https://mtmagicapps.github.io/vag-scope/","publisher":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Check a used car’s mileage and VIN yourself","item":"https://mtmagicapps.github.io/vag-scope/check/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can a VAG Scope report be faked?","acceptedAnswer":{"@type":"Answer","text":"A PDF report is signed, so a change made after the export can be detected. A signature does not show which car was read, so a report can still come from another one. Running the check yourself settles it."}},{"@type":"Question","name":"How long does a used-car check take?","acceptedAnswer":{"@type":"Answer","text":"The quick mileage check takes about 30 seconds. With the control-unit scan, faults and VIN, count on about ten minutes. The in-depth mileage check adds a few minutes."}},{"@type":"Question","name":"Does it prove that the mileage is real?","acceptedAnswer":{"@type":"Answer","text":"No. Agreement between control units is a good sign and a contradiction is a warning, but several units can be changed together. Compare with the service record and the official history."}},{"@type":"Question","name":"Does the check change anything in the car?","acceptedAnswer":{"@type":"Answer","text":"No. The mileage, VIN and fault checks only read."}}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -132,7 +133,7 @@
     </section>
 
     <section class="principles wrap" id="how">
-      <h2 data-i18n="ck_how_h">Three steps</h2>
+      <h2 data-i18n="ck_how_h">How to check a used car in three steps</h2>
       <div class="pr-grid">
         <div>
           <h3 data-i18n="ck_s1_t">1. Get an adapter.</h3>
@@ -150,7 +151,7 @@
     </section>
 
     <section class="principles wrap" id="what">
-      <h2 data-i18n="ck_what_h">What the checks tell you</h2>
+      <h2 data-i18n="ck_what_h">What a mileage and VIN check tells you</h2>
       <div class="pr-grid">
         <div>
           <h3 data-i18n="ck_m_t">Mileage.</h3>
@@ -166,6 +167,29 @@
         </div>
       </div>
       <p class="compat-note" data-i18n="ck_compat">Works on Volkswagen, Audi, Seat and Škoda cars using TP 2.0 (about 2004-2010) or UDS on 11-bit and 29-bit CAN ids (about 2012 and later, including MEB electric models and MQB-evo cars such as the Golf 8 generation), and cars that mix both.</p>
+    </section>
+
+    <section class="adapters wrap" id="guides">
+      <h2 data-i18n="ck_g_h">Before you buy</h2>
+      <p class="adapters-lead" data-i18n="ck_g_p">What to look at on each car, at the OBD socket and by eye.</p>
+      <div><!-- build:topics -->
+        <ul class="guide-list">
+          <li><a href="/vag-scope/guides/used-car-mileage-check/"><h3>Clocked car? How to check the mileage of a used VW or Audi</h3><p>Compare the odometer with the distance the control units store, read the mileage logged with fault codes, and know what the result can and cannot prove.</p></a></li>
+          <li><a href="/vag-scope/guides/vin-check/"><h3>Where to find the VIN on a VW, Audi, Seat or Škoda, and how to check it</h3><p>Where the VIN is marked on VW-group cars, how to read its 17 characters, and what it means when a control unit holds another car’s VIN.</p></a></li>
+          <li><a href="/vag-scope/guides/used-vw-golf-buying-checklist-obd/"><h3>Used VW Golf checklist: what to read over OBD before you buy</h3><p>A pre-purchase check for the Golf Mk5, Mk6, Mk7 and Mk8: which protocol each uses, how to check mileage, VIN and faults, and what to look at by eye.</p></a></li>
+          <li><a href="/vag-scope/guides/used-audi-a3-a4-a6-buying-checklist-obd/"><h3>Used Audi A3, A4 and A6: the OBD checks worth doing first</h3><p>What to read on an A3 8P, 8V, 8Y, A4 B7, B8, B9 or A6 C6, C7, C8 before you buy: mileage, VIN, faults, and the gearbox and engine points worth a look.</p></a></li>
+          <li><a href="/vag-scope/guides/used-skoda-octavia-seat-leon-buying-checklist/"><h3>Used Škoda Octavia or Seat Leon: the checks before you pay</h3><p>A pre-purchase check for the Octavia 2, 3, 4 and Leon 2, 3, 4: protocol by generation, faults, mileage, VIN, and the mechanical points worth a look.</p></a></li>
+        </ul><!-- /build:topics --></div>
+    </section>
+
+    <section class="faq wrap" id="questions">
+      <h2 data-i18n="ck_q_h">Questions about the check</h2>
+      <div class="faq-list">
+        <details data-faq><summary data-i18n="ckq1_q">Can a VAG Scope report be faked?</summary><p data-i18n="ckq1_a">A PDF report is signed, so a change made after the export can be detected. A signature does not show which car was read, so a report can still come from another one. Running the check yourself settles it.</p></details>
+        <details data-faq><summary data-i18n="ckq2_q">How long does a used-car check take?</summary><p data-i18n="ckq2_a">The quick mileage check takes about 30 seconds. With the control-unit scan, faults and VIN, count on about ten minutes. The in-depth mileage check adds a few minutes.</p></details>
+        <details data-faq><summary data-i18n="ckq3_q">Does it prove that the mileage is real?</summary><p data-i18n="ckq3_a">No. Agreement between control units is a good sign and a contradiction is a warning, but several units can be changed together. Compare with the service record and the official history.</p></details>
+        <details data-faq><summary data-i18n="ckq4_q">Does the check change anything in the car?</summary><p data-i18n="ckq4_a">No. The mileage, VIN and fault checks only read.</p></details>
+      </div>
     </section>
   </main>
 

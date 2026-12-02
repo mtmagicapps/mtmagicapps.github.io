@@ -62,10 +62,10 @@
   <main id="main">
     <article class="wrap doc model-page">
       <p class="doc-back"><a href="/vag-scope/models/">← All compatible models</a></p>
-      <h1>Volkswagen Golf 7 (Mk7 / Mk7.5, 2013-2020)</h1>
+      <h1>Volkswagen Golf 7 OBD diagnostics (Mk7 / Mk7.5, 2013-2020)</h1>
       <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
       <p class="answer">Yes: VAG Scope supports the Volkswagen Golf 7 and 7.5 (5G, 2013-2020) over 11-bit CAN UDS with any open Bluetooth ELM327 adapter, 100% offline. Full control-unit scans, multi-module mileage and VIN checks, live data, coding and adaptations work without subscriptions or SFD locks.</p>
-      <h2>Technical overview</h2>
+      <h2>Volkswagen Golf 7: protocol and specifications</h2>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Item</th><th scope="col">Detail</th></tr></thead>
         <tbody>
@@ -79,18 +79,18 @@
           <tr><td data-label="Item">Recommended adapter</td><td data-label="Detail">Open Bluetooth ELM327 (vLinker MC+ or vGate iCar Pro 2S; Classic or BLE on Android, BLE on iPhone)</td></tr>
         </tbody>
       </table></div>
-      <h2>Where is the OBD-II port?</h2>
+      <h2>Where is the OBD port on the Volkswagen Golf 7?</h2>
       <p>Under the dashboard on the driver's side, to the left of the steering column just above the bonnet release lever.</p>
-      <h2>Mileage &amp; VIN check on this generation</h2>
+      <h2>How do you check the mileage of the Volkswagen Golf 7?</h2>
       <p>The MQB Golf 7 is one of the best VAG generations for pre-purchase checks because the engine ECU, DSG gearbox, ABS unit, instrument cluster and CAN gateway frequently expose distance or fault freeze-frame mileage. A discrepancy above the dashboard reading is a strong red flag, though agreement remains indicative rather than proof. <a href="/vag-scope/guides/used-car-mileage-check/">Read the mileage check guide</a> · <a href="/vag-scope/guides/vin-check/">VIN check guide</a></p>
-      <h2>What to check before buying or maintaining</h2>
+      <h2>What should you check before buying a used Volkswagen Golf 7?</h2>
       <ul>
         <li>Run the one-tap Health Check before test-driving to capture pre-existing fault codes, cross-module mileage and VIN consistency in a signed PDF.</li>
         <li>On EA888 Gen 3 petrol engines (GTI, R, 1.8/2.0 TSI), monitor coolant temperature stability (thermostat housing leaks), boost actual vs specified and knock/timing pull.</li>
         <li>On 1.6 TDI and 2.0 TDI (including GTD), check DPF soot mass, oil ash volume and AdBlue/SCR dosing faults on later Euro 6 cars.</li>
         <li>On DSG-equipped cars (DQ200, DQ250 or 7-speed DQ381), read gearbox oil temperature, clutch adaptation/slip faults and mechatronic pressure warnings.</li>
       </ul>
-      <h2>What VAG Scope supports on this chassis</h2>
+      <h2>What does VAG Scope do on the Volkswagen Golf 7?</h2>
       <p>Full 11-bit MQB UDS architecture with rich mileage storage across engine, DSG, ABS and gateway modules, and no SFD write lock.</p>
       <ul>
         <li>Pre-purchase health check: fault codes, cross-module mileage comparison and VIN check in one signed PDF report.</li>
@@ -99,7 +99,7 @@
         <li>Performance Hub: 0-500 km/h timing (100 Hz OBD + phone IMU fusion), virtual dyno, JPG cards and signed PDF run sheets, without GPS permission.</li>
         <li>Coding, long coding, gateway installation list, adaptations, basic settings, output tests and service reset with automatic backup and read-back.</li>
       </ul>
-      <h2>Frequently asked questions</h2>
+      <h2>Volkswagen Golf 7: frequently asked questions</h2>
       <div class="faq-list">
         <details data-faq><summary>Does the Golf 7 have SFD protection?</summary><p>No. Both Golf 7 (2013-2016) and Golf 7.5 facelift (2017-2020) are pre-SFD MQB cars, so VAG Scope can read and write supported coding, long coding and adaptations offline.</p></details>
         <details data-faq><summary>Can I time 0-100 km/h or 100-200 km/h on a Golf GTI / R without a GPS box?</summary><p>Yes. VAG Scope's Performance Hub fuses OBD vehicle speed with your phone's 100 Hz IMU sensors to time pulls and estimate power on a virtual dyno, with zero GPS permission.</p></details>
@@ -112,9 +112,12 @@
       <p class="peer-links"><a href="/vag-scope/models/vw-golf-5/">Volkswagen Golf 5 (2004-2008)</a> · <a href="/vag-scope/models/vw-golf-6/">Volkswagen Golf 6 (2009-2012)</a> · <a href="/vag-scope/models/vw-golf-8/">Volkswagen Golf 8 (2020-)</a> · <a href="/vag-scope/models/vw-id4/">Volkswagen ID.4 (2021-)</a> · <a href="/vag-scope/models/vw-passat-b6/">Volkswagen Passat B6 (2005-2010)</a></p>
       <h2>Helpful guides for this car</h2>
       <ul>
+        <li><a href="/vag-scope/guides/used-vw-golf-buying-checklist-obd/">Used VW Golf checklist: what to read over OBD before you buy</a></li>
+        <li><a href="/vag-scope/guides/used-car-mileage-check/">Clocked car? How to check the mileage of a used VW or Audi</a></li>
+        <li><a href="/vag-scope/guides/vin-check/">Where to find the VIN on a VW, Audi, Seat or Škoda, and how to check it</a></li>
+        <li><a href="/vag-scope/guides/read-vag-fault-codes-freeze-frames/">Reading VW and Audi fault codes with freeze frames</a></li>
+        <li><a href="/vag-scope/guides/reset-service-interval-vw-audi-phone/">Resetting the service interval on a VW or Audi from a phone</a></li>
         <li><a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">Best ELM327 Bluetooth adapter for VW, Audi, Seat and Škoda</a></li>
-        <li><a href="/vag-scope/guides/used-car-mileage-check/">How to check the mileage of a used VW, Audi, Seat or Škoda</a></li>
-        <li><a href="/vag-scope/guides/vin-check/">Where to find and check the VIN</a></li>
       </ul>
       <aside class="guide-cta" aria-labelledby="guide-cta-h">
         <h2 id="guide-cta-h" data-i18n="gcta_h">Run the check on your own car</h2>

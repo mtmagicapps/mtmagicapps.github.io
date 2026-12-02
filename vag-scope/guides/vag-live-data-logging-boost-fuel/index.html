@@ -32,6 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Live data on a VW or Audi: boost, fuel pressure and guided tests","description":"How to read measuring blocks and data identifiers, find the right value by name, chart it for a minute, log it to CSV and turn it into a guided test.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/guides/vag-live-data-logging-boost-fuel/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Live data on a VW or Audi: boost, fuel pressure and guided tests","item":"https://mtmagicapps.github.io/vag-scope/guides/vag-live-data-logging-boost-fuel/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which adapter logs fastest?","acceptedAnswer":{"@type":"Answer","text":"A fast BLE model such as the vLinker MC+. The adapter guide has the details."}},{"@type":"Question","name":"Why does a value stay at zero?","acceptedAnswer":{"@type":"Answer","text":"The group may not be used on your engine, or the sensor may not answer. Check the faults of that unit first."}},{"@type":"Question","name":"Can I time 0-100 with measuring blocks?","acceptedAnswer":{"@type":"Answer","text":"They are too slow. Use the timer and virtual dyno ."}}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -64,21 +65,36 @@
       <h1>Live data on a VW or Audi: boost, fuel pressure and guided tests</h1>
       <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
       <p class="answer">On VW-group cars, live data comes as measuring blocks (TP 2.0, about 2004-2010) or data identifiers (UDS, about 2012 on). Find the value by name, watch it on a chart while you reproduce the problem, record it to CSV, and for a repeatable answer run a guided procedure that measures and judges it for you.</p>
-      <h2 id="two-kinds-of-live-data">Two kinds of live data</h2>
+      <h2 id="where-do-you-find-boost-pressure-on-a-vw-or-audi">Where do you find boost pressure on a VW or Audi?</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col"></th><th scope="col">TP 2.0 (about 2004-2010)</th><th scope="col">UDS (about 2012 on)</th></tr></thead>
+        <tbody>
+          <tr><td data-label="">Where values are</td><td data-label="TP 2.0 (about 2004-2010)">numbered measuring blocks</td><td data-label="UDS (about 2012 on)">four-character identifiers</td></tr>
+          <tr><td data-label="">Boost, for example</td><td data-label="TP 2.0 (about 2004-2010)">often group 115 of unit 01</td><td data-label="UDS (about 2012 on)">found by its name</td></tr>
+          <tr><td data-label="">Best way to find one</td><td data-label="TP 2.0 (about 2004-2010)">search by name or group</td><td data-label="UDS (about 2012 on)">search by name</td></tr>
+        </tbody>
+      </table></div>
       <p>TP 2.0 units group their values in numbered measuring blocks, up to four or eight values each. Group 115 of an older turbo engine, for instance, is where people look for boost. UDS units have no groups; each value has a four-character identifier such as <code>F40C</code> for engine speed. A car that mixes both protocols needs both, unit by unit.</p>
       <p>You do not have to know the numbers. The picker in VAG Scope searches block numbers, value names and part codes at once, ignoring capitals and accents, so typing &quot;boost&quot; or &quot;rail&quot; finds the field if the label data knows it.</p>
-      <h2 id="watching-a-value-properly">Watching a value properly</h2>
+      <h2 id="how-do-you-compare-the-specified-and-actual-value">How do you compare the specified and actual value?</h2>
       <p>A single number at idle proves little. Choose the actual value and the specified value of the same thing, such as boost actual and boost specified, put them on the same screen, and look at the gap while you reproduce the complaint. The minute-long chart keeps the last sixty seconds, so you can pull over and look rather than trying to read while driving. Minimum and maximum stay on the tile.</p>
       <p>The number of groups you open matters. Each one costs time on the bus, so four well-chosen values refresh much faster than nine. When you need speed, close the rest.</p>
-      <h2 id="recording-to-csv">Recording to CSV</h2>
+      <h2 id="how-do-you-log-live-data-to-csv">How do you log live data to CSV?</h2>
       <p>Recording writes every reading with its time, in a file that opens in any spreadsheet. That is the form to share on a forum or with a mechanic, with the car, the engine code and the adapter noted, because the same number means different things on different engines.</p>
-      <h2 id="dashboards-on-the-car-screen">Dashboards on the car screen</h2>
+      <h2 id="can-live-data-show-on-android-auto">Can live data show on Android Auto?</h2>
       <p>Build a dashboard with the few values you actually want, give each its warning and alarm limits, and it can appear on Android Auto with up to four values. Build it while parked. On the road it is for a glance, never for tapping.</p>
-      <h2 id="guided-tests-instead-of-guesswork">Guided tests instead of guesswork</h2>
+      <h2 id="what-is-a-guided-test">What is a guided test?</h2>
       <p>A procedure is a small read-only text file, with the extension <code>.vsp</code>, that tells you what to do, waits for the conditions, measures over a window and compares the result with a limit. Two ship with the app. One checks the low-pressure fuel pump of an RS6 C6 with a second-gear pull and wants at least 3.5 bar. The other checks the 12 V DC/DC converter on MEB cars such as the ID.4, where the supply in READY mode should stay at 13.0 V or more.</p>
       <p>You can write your own, or ask an AI chat to draft one with the skill the app shares, and then read it before you run it. Procedures can only read. They cannot write to the car, and the report keeps the evidence chart, the table of values and the verdict together.</p>
-      <h2 id="when-the-numbers-look-wrong">When the numbers look wrong</h2>
+      <h2 id="what-if-the-numbers-look-wrong">What if the numbers look wrong?</h2>
       <p>Check the battery voltage first, then the unit of measurement, then whether the block belongs to your control unit's part number. A value that does not move when it should is as interesting as one out of range, but it can also mean the group is not used on your engine. See the <a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">adapter guide</a> if reads drop out, and the <a href="/vag-scope/guides/read-vag-fault-codes-freeze-frames/">fault guide</a> for what the stored faults add.</p>
+      <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+      <h3 id="which-adapter-logs-fastest">Which adapter logs fastest?</h3>
+      <p>A fast BLE model such as the vLinker MC+. The <a href="/vag-scope/guides/best-elm327-adapter-vw-audi/">adapter guide</a> has the details.</p>
+      <h3 id="why-does-a-value-stay-at-zero">Why does a value stay at zero?</h3>
+      <p>The group may not be used on your engine, or the sensor may not answer. Check the faults of that unit first.</p>
+      <h3 id="can-i-time-0-100-with-measuring-blocks">Can I time 0-100 with measuring blocks?</h3>
+      <p>They are too slow. Use the <a href="/vag-scope/guides/vag-performance-timer-virtual-dyno-elm327/">timer and virtual dyno</a>.</p>
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Related guides</h2>
         <ul class="guide-list">

@@ -37,14 +37,42 @@
     "appStore": {
       "url": "",
       "live": false
+    },
+    "features": {
+      "en": [
+        "Fault codes of every control unit with freeze frames",
+        "Mileage check against the control units",
+        "VIN check",
+        "Live data and CSV logging",
+        "Coding, adaptation and service reset",
+        "Dashboards on Android Auto",
+        "0-100 timing and virtual dyno"
+      ],
+      "fr": [
+        "Codes défaut de tous les calculateurs avec leur contexte",
+        "Contrôle du kilométrage par les calculateurs",
+        "Contrôle du VIN",
+        "Mesures en direct et enregistrement CSV",
+        "Codage, adaptations et remise à zéro de l’entretien",
+        "Tableaux de bord sur Android Auto",
+        "Chrono 0-100 et banc virtuel"
+      ]
     }
   },
   "pages": [
     {
       "path": "index.html",
       "jsonld": [
+        "WebSite",
         "Organization"
-      ]
+      ],
+      "topics": [
+        "used-car-mileage-check",
+        "read-vag-fault-codes-freeze-frames",
+        "best-elm327-adapter-vw-audi",
+        "vag-diagnostics-without-subscription"
+      ],
+      "updated": "2026-12-02"
     },
     {
       "path": "vag-scope/index.html",
@@ -52,29 +80,49 @@
         "SoftwareApplication",
         "FAQPage"
       ],
-      "adapters": "vag-scope/adapters.json"
+      "adapters": "vag-scope/adapters.json",
+      "topics": [
+        "used-car-mileage-check",
+        "read-vag-fault-codes-freeze-frames",
+        "reset-service-interval-vw-audi-phone",
+        "vag-live-data-logging-boost-fuel",
+        "vag-performance-timer-virtual-dyno-elm327",
+        "vag-diagnostics-without-subscription"
+      ],
+      "updated": "2026-12-02"
     },
     {
       "path": "vag-scope/check/index.html",
       "finder": true,
       "jsonld": [
         "SoftwareApplication",
-        "BreadcrumbList"
-      ]
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "topics": [
+        "used-car-mileage-check",
+        "vin-check",
+        "used-vw-golf-buying-checklist-obd",
+        "used-audi-a3-a4-a6-buying-checklist-obd",
+        "used-skoda-octavia-seat-leon-buying-checklist"
+      ],
+      "updated": "2026-12-02"
     },
     {
       "path": "vag-scope/privacy.html",
       "md": "vag-scope/privacy_{lang}.md",
       "jsonld": [
         "BreadcrumbList"
-      ]
+      ],
+      "updated": "2026-12-02"
     },
     {
       "path": "vag-scope/changelog.html",
       "md": "vag-scope/CHANGELOG.md",
       "jsonld": [
         "BreadcrumbList"
-      ]
+      ],
+      "updated": "2026-12-02"
     }
   ],
   "llms": {
