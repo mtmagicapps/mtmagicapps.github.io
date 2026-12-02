@@ -81,7 +81,7 @@
         </tbody>
       </table></div>
       <p>Les liens vers ces deux modèles sont rassemblés sur la page <a href="/fr/vag-scope/#adapters">VAG Scope (section adaptateurs)</a>.</p>
-      <h2 id="ce-qui-cloche-avec-les-clones-elm327-a-5-10">Ce qui cloche avec les clones ELM327 à 5–10 €</h2>
+      <h2 id="ce-qui-cloche-avec-les-clones-elm327-a-5-10">Ce qui cloche avec les clones ELM327 à 5-10 €</h2>
       <p>On croise partout ces petits boîtiers bleus translucides ou noirs estampillés « ELM327 v2.1 » (ou parfois « v1.5 ») à moins de dix euros. Sur le papier ils promettent la même chose ; une fois branchés sur la prise diag, les soucis commencent vite.</p>
       <p>Beaucoup de clones v2.1 ont un firmware au rabais qui ignore ou gère mal les commandes CAN brutes (<code>AT SH</code>, <code>AT CRA</code>, contrôle de flux) dont TP 2.0 et UDS ont besoin. Leur mémoire tampon est souvent trop petite, si bien que les réponses longues (listes de défauts avec kilométrage enregistré, codages longs) arrivent coupées. En TP 2.0, la moindre latence fait tomber le canal en plein milieu d’une lecture. Et comme la plupart n’ont pas de vraie mise en veille, les laisser branchés sur la prise OBD finit par tirer sur une batterie 12 V un peu fatiguée.</p>
       <p>Mettre une trentaine d’euros de plus au départ évite de perdre un samedi après-midi à se demander si c’est la voiture, l’appli ou le boîtier qui pose problème.</p>
@@ -98,8 +98,9 @@
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Autres guides utiles</h2>
         <ul class="guide-list">
-          <li><a href="/fr/vag-scope/guides/used-car-mileage-check/"><h3>Comment vérifier le kilométrage d’une VW, Audi, Seat ou Škoda d’occasion</h3><p>Comparez le compteur à la distance gardée par les calculateurs, lisez le kilométrage noté avec les codes défaut, et sachez ce que le résultat prouve ou non.</p></a></li>
-          <li><a href="/fr/vag-scope/guides/vin-check/"><h3>Où trouver le VIN d’une VW, Audi, Seat ou Škoda, et comment le vérifier</h3><p>Où le VIN est marqué sur les voitures du groupe VW, comment lire ses 17 caractères, et ce que signifie un calculateur qui porte le VIN d’une autre voiture.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/"><h3>Lire les codes défaut VW et Audi et leur contexte</h3><p>Lire les défauts de tous les calculateurs VAG, comprendre leur contexte, savoir où chercher d'abord, et pourquoi effacer un défaut ne répare rien.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/reset-service-interval-vw-audi-phone/"><h3>Remettre à zéro l'entretien d'une VW ou d'une Audi avec un téléphone</h3><p>Remettre à zéro vidange et révision sur une voiture du groupe VW avec un téléphone et un ELM327 : choisir, vérifier la batterie, confirmer et relire.</p></a></li>
+          <li><a href="/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"><h3>SFD sur les VW, Audi, Seat et Škoda 2020+ : ce qui marche hors ligne</h3><p>Ce que protègent SFD et SFD2 sur Golf 8, Octavia 4, A3 8Y, ID.3 et ID.4, ce qu'un outil hors ligne peut encore lire, et ce qui exige internet.</p></a></li>
         </ul>
       </section>
       <aside class="guide-cta" aria-labelledby="guide-cta-h">

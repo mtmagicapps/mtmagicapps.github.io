@@ -85,6 +85,7 @@ const GUIDES = AUDIT ? [] : [...new Set(fs.readdirSync(CONTENT)
   }
   return g;
 });
+const modelName = (m) => (m.model.startsWith(m.brand + ' ') ? m.model : `${m.brand} ${m.model}`);
 const MODELS = AUDIT || !fs.existsSync(path.join(ROOT, 'vag-scope/models.json')) ? [] : readJson('vag-scope/models.json').map((m) => ({
   ...m, path: `vag-scope/models/${m.slug}/index.html`, generated: 'model', jsonld: ['TechArticle', 'BreadcrumbList', 'FAQPage'],
 }));
@@ -261,6 +262,8 @@ const MODEL_UI = {
     intro: 'Check which diagnostic protocol your Volkswagen, Audi, Seat, Škoda or Cupra uses (TP 2.0, 11-bit UDS or 29-bit UDS), whether SFD write protection applies, and which open Bluetooth ELM327 adapter to use.',
     searchLabel: 'Filter by model, chassis code, year or platform',
     searchPh: 'e.g. Golf 7, 5G, A4 B8, 8K, Octavia, MQB, 2016…',
+    finderLabel: 'Model, chassis code or year',
+    finderPh: 'e.g. Golf 7, 8P, Octavia',
     allBrands: 'All brands',
     empty: 'No matching generation in this list yet. Any 2004-2010 TP 2.0 or 2012+ UDS VW-group car is supported by protocol.',
     cols: ['Model', 'Years', 'Platform', 'Protocol', 'SFD / Status'],
@@ -335,6 +338,8 @@ const MODEL_UI = {
     intro: 'Vérifiez le protocole de diagnostic de votre Volkswagen, Audi, Seat, Škoda ou Cupra (TP 2.0, UDS 11 bits ou UDS 29 bits), la présence éventuelle de SFD et l’adaptateur ELM327 Bluetooth ouvert adapté.',
     searchLabel: 'Filtrer par modèle, code châssis, année ou plateforme',
     searchPh: 'ex. Golf 7, 5G, A4 B8, 8K, Octavia, MQB, 2016…',
+    finderLabel: 'Modèle, code châssis ou année',
+    finderPh: 'ex. Golf 7, 8P, Octavia',
     allBrands: 'Toutes les marques',
     empty: 'Aucune génération correspondante dans cette liste. Toute voiture du groupe VW en TP 2.0 (2004-2010) ou UDS (2012+) est prise en charge par protocole.',
     cols: ['Modèle', 'Années', 'Plateforme', 'Protocole', 'SFD / Statut'],
@@ -481,8 +486,8 @@ ${sections}
       const search = `${m.brand} ${m.model} ${codesStr} ${m.years} ${m.platform} ${mui.proto[m.protocol]}`;
       const siblingObj = m.sibling ? MODEL_PAGES.find((x) => x.slug === m.sibling) : null;
       const modelCell = m.page
-        ? `<a href="/vag-scope/models/${m.slug}/">${esc(m.brand)} ${esc(m.model)}</a><span class="model-codes">${esc(codesStr)}</span>`
-        : `<strong>${esc(m.brand)} ${esc(m.model)}</strong><span class="model-codes">${esc(codesStr)}</span><span class="model-note">${esc(m.note[lang] || m.note.en)}${siblingObj ? ` <a href="/vag-scope/models/${siblingObj.slug}/">${esc(mui.siblingLink)} ${esc(siblingObj.brand)} ${esc(siblingObj.model)}</a>` : ''}</span>`;
+        ? `<a href="/vag-scope/models/${m.slug}/">${esc(modelName(m))}</a><span class="model-codes">${esc(codesStr)}</span>`
+        : `<strong>${esc(modelName(m))}</strong><span class="model-codes">${esc(codesStr)}</span><span class="model-note">${esc(m.note[lang] || m.note.en)}${siblingObj ? ` <a href="/vag-scope/models/${siblingObj.slug}/">${esc(mui.siblingLink)} ${esc(modelName(siblingObj))}</a>` : ''}</span>`;
       return `          <tr data-model-row data-brand="${esc(m.brand)}" data-search="${esc(search)}">
             <td data-label="${esc(mui.cols[0])}">${modelCell}</td>
             <td data-label="${esc(mui.cols[1])}">${esc(m.years)}</td>
@@ -799,6 +804,21 @@ for (const page of ALL) {
       const md = read(page.md.replace('{lang}', lang)).replace(/^## Unreleased\b[\s\S]*?(?=^## |(?![\s\S]))/m, '');
       html = region(html, 'md', '\n' + renderMd(md), page.path);
     }
+    if (page.finder) {
+      // the compatible models as a search: the list is in the HTML (readable without scripts), assets/models.js filters it
+      const mui = MODEL_UI[lang];
+      html = region(html, 'finder', `
+        <label for="model-q">${esc(mui.finderLabel)}</label>
+        <input id="model-q" type="search" placeholder="${esc(mui.finderPh)}" autocomplete="off">
+        <ul class="finder-list" data-model-limit="5">${MODELS.map((m) => {
+          const name = modelName(m);
+          const href = `${lang === 'fr' ? '/fr' : ''}/vag-scope/models/${m.page ? `${m.slug}/` : ''}`;
+          return `
+          <li data-model-row data-brand="${esc(m.brand)}" data-search="${esc(`${m.brand} ${m.model} ${(m.codes || []).join(', ')} ${m.years} ${m.platform} ${mui.proto[m.protocol]}`)}"><a href="${href}"><b>${esc(name)}</b> <span>${esc(m.years)}</span></a><span>${esc(mui.proto[m.protocol])}. ${esc(m.sfd ? mui.sfdShortYes : mui.sfdShortNo)}</span></li>`;
+        }).join('')}
+        </ul>
+        <p id="model-empty" class="finder-empty" hidden>${esc(mui.empty)}</p>`, page.path);
+    }
     if (page.adapters) {
       const ui = lang === 'fr' ? { view: 'Voir sur ', aff: 'Lien affilié' } : { view: 'View on ', aff: 'Affiliate link' };
       html = region(html, 'adapters', readJson(page.adapters).map((a) => `
@@ -849,7 +869,7 @@ if (!CHECK || !changed.length) {
     (GUIDES.length ? '\n\n## Guides\n\n' + GUIDES.map((g) =>
       `- [${g.lang.en.meta.title}](${absUrl(g.path, 'en')}): ${text(inlineMd(g.lang.en.meta.answer))}`).join('\n') : '') +
     (MODEL_PAGES.length ? '\n\n## Compatible models (flagship guides)\n\n' + MODEL_PAGES.map((m) =>
-      `- [${m.brand} ${m.model} (${(m.codes || []).slice(0, 2).join('/')}, ${m.years})](${absUrl(m.path, 'en')}): ${m.platform}, ${MODEL_UI.en.proto[m.protocol]}. ${m.sfd ? 'Offline reads/scans work; online SFD unlock not supported.' : 'Full offline read & coding, no SFD lock.'}`).join('\n') : '') +
+      `- [${modelName(m)} (${(m.codes || []).slice(0, 2).join('/')}, ${m.years})](${absUrl(m.path, 'en')}): ${m.platform}, ${MODEL_UI.en.proto[m.protocol]}. ${m.sfd ? 'Offline reads/scans work; online SFD unlock not supported.' : 'Full offline read & coding, no SFD lock.'}`).join('\n') : '') +
     '\n\n## En français\n\n' +
     PAGES.filter((f) => !/^vag-scope\/models\/[^/]+\/index\.html$/.test(f)).map((f) => { const i = pageInfo(f, 'fr'); return `- [${i.title}](${absUrl(f, 'fr')}): ${i.desc}`; }).join('\n') + '\n');
 }

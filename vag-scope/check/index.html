@@ -85,6 +85,52 @@
       </div>
     </section>
 
+    <section class="finder wrap" id="models">
+      <h2 data-i18n="ck_fit_h">Does it work on your car?</h2>
+      <p class="finder-intro" data-i18n="ck_fit_p">Type your model to see its protocol and what works offline.</p>
+      <div class="model-controls">
+        <!-- build:finder -->
+        <label for="model-q">Model, chassis code or year</label>
+        <input id="model-q" type="search" placeholder="e.g. Golf 7, 8P, Octavia" autocomplete="off">
+        <ul class="finder-list" data-model-limit="5">
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Golf 5 Mk5, 1K, 1K1, 1K5 2004-2008 PQ35 CAN TP 2.0"><a href="/vag-scope/models/vw-golf-5/"><b>Volkswagen Golf 5</b> <span>2004-2008</span></a><span>CAN TP 2.0. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Golf 6 Mk6, 5K, 5K1, AJ5 2009-2012 PQ35 Mixed TP 2.0 + 11-bit UDS"><a href="/vag-scope/models/vw-golf-6/"><b>Volkswagen Golf 6</b> <span>2009-2012</span></a><span>Mixed TP 2.0 + 11-bit UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Golf 7 Mk7, Mk7.5, 5G, 5G1, BA5 2013-2020 MQB 11-bit CAN UDS"><a href="/vag-scope/models/vw-golf-7/"><b>Volkswagen Golf 7</b> <span>2013-2020</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Golf 8 Mk8, CD, CD1, CG5 2020- MQB-evo 11-bit &amp; 29-bit CAN UDS"><a href="/vag-scope/models/vw-golf-8/"><b>Volkswagen Golf 8</b> <span>2020-</span></a><span>11-bit &amp; 29-bit CAN UDS. Read/scan offline · SFD write lock</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Passat B8 B8, 3G, 3G2, 3G5 2015-2023 MQB 11-bit CAN UDS"><a href="/vag-scope/models/vw-passat-b8/"><b>Volkswagen Passat B8</b> <span>2015-2023</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen ID.4 E2, E21, GTX, MEB 2021- MEB 11-bit &amp; 29-bit CAN UDS"><a href="/vag-scope/models/vw-id4/"><b>Volkswagen ID.4</b> <span>2021-</span></a><span>11-bit &amp; 29-bit CAN UDS. Read/scan offline · SFD write lock</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A1 (8X) 8X, 8X1, 8XA, PQ25 2010-2018 PQ25 Mixed TP 2.0 + 11-bit UDS"><a href="/vag-scope/models/audi-a1-8x/"><b>Audi A1 (8X)</b> <span>2010-2018</span></a><span>Mixed TP 2.0 + 11-bit UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A3 (8P) 8P, 8P1, 8PA, Sportback 2004-2012 PQ35 CAN TP 2.0"><a href="/vag-scope/models/audi-a3-8p/"><b>Audi A3 (8P)</b> <span>2004-2012</span></a><span>CAN TP 2.0. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A3 / S3 (8V) 8V, 8V1, 8VA, S3 8V 2012-2020 MQB 11-bit CAN UDS"><a href="/vag-scope/models/audi-a3-8v/"><b>Audi A3 / S3 (8V)</b> <span>2012-2020</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A4 (B8) B8, B8.5, 8K, 8K2, 8K5 2008-2015 MLB 11-bit CAN UDS"><a href="/vag-scope/models/audi-a4-b8/"><b>Audi A4 (B8)</b> <span>2008-2015</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A4 (B9) B9, 8W, 8W2, 8W5 2016-2023 MLB-evo 11-bit CAN UDS"><a href="/vag-scope/models/audi-a4-b9/"><b>Audi A4 (B9)</b> <span>2016-2023</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A6 / RS6 (C6) C6, 4F, 4F2, 4F5, RS6 C6 2004-2011 C6 (4F) CAN TP 2.0"><a href="/vag-scope/models/audi-a6-c6/"><b>Audi A6 / RS6 (C6)</b> <span>2004-2011</span></a><span>CAN TP 2.0. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A6 (C7) C7, C7.5, 4G, 4G2, 4G5 2011-2018 C7 (4G) 11-bit CAN UDS"><a href="/vag-scope/models/audi-a6-c7/"><b>Audi A6 (C7)</b> <span>2011-2018</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Škoda" data-search="Škoda Octavia 3 5E, Mk3, vRS, MQB 2013-2020 MQB 11-bit CAN UDS"><a href="/vag-scope/models/skoda-octavia-3/"><b>Škoda Octavia 3</b> <span>2013-2020</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Seat" data-search="Seat Leon 3 5F, Mk3, Cupra 5F, MQB 2012-2020 MQB 11-bit CAN UDS"><a href="/vag-scope/models/seat-leon-3/"><b>Seat Leon 3</b> <span>2012-2020</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Seat" data-search="Seat Leon 4 &amp; Cupra KL, KL1, KL8, Formentor 2020- MQB-evo 11-bit &amp; 29-bit CAN UDS"><a href="/vag-scope/models/seat-leon-4/"><b>Seat Leon 4 &amp; Cupra</b> <span>2020-</span></a><span>11-bit &amp; 29-bit CAN UDS. Read/scan offline · SFD write lock</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Passat B6 B6, 3C, 3C2, 3C5 2005-2010 PQ46 CAN TP 2.0"><a href="/vag-scope/models/"><b>Volkswagen Passat B6</b> <span>2005-2010</span></a><span>CAN TP 2.0. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Passat B7 B7, 36, 362, 365 2010-2014 PQ46 Mixed TP 2.0 + 11-bit UDS"><a href="/vag-scope/models/"><b>Volkswagen Passat B7</b> <span>2010-2014</span></a><span>Mixed TP 2.0 + 11-bit UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Polo 6R / 6C 6R, 6C 2009-2017 PQ25 Mixed TP 2.0 + 11-bit UDS"><a href="/vag-scope/models/"><b>Volkswagen Polo 6R / 6C</b> <span>2009-2017</span></a><span>Mixed TP 2.0 + 11-bit UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Polo AW AW, AW1, MQB-A0 2017- MQB-A0 11-bit CAN UDS"><a href="/vag-scope/models/"><b>Volkswagen Polo AW</b> <span>2017-</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Tiguan 1 (5N) 5N, 5N1, 5N2 2007-2016 PQ35 Mixed TP 2.0 + 11-bit UDS"><a href="/vag-scope/models/"><b>Volkswagen Tiguan 1 (5N)</b> <span>2007-2016</span></a><span>Mixed TP 2.0 + 11-bit UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen Tiguan 2 (AD) AD, AD1, BW2, Allspace 2016-2023 MQB 11-bit CAN UDS"><a href="/vag-scope/models/"><b>Volkswagen Tiguan 2 (AD)</b> <span>2016-2023</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Volkswagen" data-search="Volkswagen ID.3 E1, E11, MEB 2020- MEB 11-bit &amp; 29-bit CAN UDS"><a href="/vag-scope/models/"><b>Volkswagen ID.3</b> <span>2020-</span></a><span>11-bit &amp; 29-bit CAN UDS. Read/scan offline · SFD write lock</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A3 (8Y) 8Y, 8Y1, 8YA, S3 8Y 2020- MQB-evo 11-bit &amp; 29-bit CAN UDS"><a href="/vag-scope/models/"><b>Audi A3 (8Y)</b> <span>2020-</span></a><span>11-bit &amp; 29-bit CAN UDS. Read/scan offline · SFD write lock</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A4 (B7) B7, 8E, 8EC, 8ED 2005-2008 B7 CAN TP 2.0"><a href="/vag-scope/models/"><b>Audi A4 (B7)</b> <span>2005-2008</span></a><span>CAN TP 2.0. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi A6 (C8) C8, 4K, 4K2, 4K5 2018- MLB-evo 11-bit CAN UDS"><a href="/vag-scope/models/"><b>Audi A6 (C8)</b> <span>2018-</span></a><span>11-bit CAN UDS. Read/scan offline · SFD write lock</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi Q5 (8R) 8R, 8RB 2008-2017 MLB 11-bit CAN UDS"><a href="/vag-scope/models/"><b>Audi Q5 (8R)</b> <span>2008-2017</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Audi" data-search="Audi Audi Q5 (FY) FY, FYB 2017-2024 MLB-evo 11-bit CAN UDS"><a href="/vag-scope/models/"><b>Audi Q5 (FY)</b> <span>2017-2024</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Škoda" data-search="Škoda Octavia 2 (1Z) 1Z, 1Z3, 1Z5 2004-2013 PQ35 Mixed TP 2.0 + 11-bit UDS"><a href="/vag-scope/models/"><b>Škoda Octavia 2 (1Z)</b> <span>2004-2013</span></a><span>Mixed TP 2.0 + 11-bit UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Škoda" data-search="Škoda Octavia 4 (NX) NX, NX3, NX5 2020- MQB-evo 11-bit &amp; 29-bit CAN UDS"><a href="/vag-scope/models/"><b>Škoda Octavia 4 (NX)</b> <span>2020-</span></a><span>11-bit &amp; 29-bit CAN UDS. Read/scan offline · SFD write lock</span></li>
+          <li data-model-row data-brand="Škoda" data-search="Škoda Superb 3 (3V) 3V, 3V3, 3V5 2015-2023 MQB 11-bit CAN UDS"><a href="/vag-scope/models/"><b>Škoda Superb 3 (3V)</b> <span>2015-2023</span></a><span>11-bit CAN UDS. Full offline read &amp; coding</span></li>
+          <li data-model-row data-brand="Seat" data-search="Seat Leon 2 (1P) 1P, 1P1 2005-2012 PQ35 Mixed TP 2.0 + 11-bit UDS"><a href="/vag-scope/models/"><b>Seat Leon 2 (1P)</b> <span>2005-2012</span></a><span>Mixed TP 2.0 + 11-bit UDS. Full offline read &amp; coding</span></li>
+        </ul>
+        <p id="model-empty" class="finder-empty" hidden>No matching generation in this list yet. Any 2004-2010 TP 2.0 or 2012+ UDS VW-group car is supported by protocol.</p><!-- /build:finder -->
+      </div>
+      <p class="finder-all"><a href="../models/" data-i18n="ck_fit_all">All compatible models</a></p>
+    </section>
+
     <section class="principles wrap" id="how">
       <h2 data-i18n="ck_how_h">Three steps</h2>
       <div class="pr-grid">
@@ -148,5 +194,6 @@
     </div>
   </footer>
 
-  </body>
+  <script src="../../assets/models.js" defer></script>
+</body>
 </html>

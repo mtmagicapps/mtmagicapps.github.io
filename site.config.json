@@ -56,6 +56,7 @@
     },
     {
       "path": "vag-scope/check/index.html",
+      "finder": true,
       "jsonld": [
         "SoftwareApplication",
         "BreadcrumbList"

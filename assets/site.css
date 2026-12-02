@@ -282,6 +282,17 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;text-wrap:balance;l
 .pill-btn{padding:.45rem .95rem;font:600 .9rem/1.2 inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;cursor:pointer}
 .pill-btn[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
 .peer-links{line-height:1.8}
+.finder{padding-block:0 clamp(3rem,6vw,4.5rem)}
+.finder h2{font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:800}
+.finder-intro{margin-top:.6rem;color:var(--ink-2)}
+.finder .model-controls{max-width:40rem}
+.finder-list{margin:0;padding:0;list-style:none}
+.js .finder-list:not(.is-open){display:none}
+.finder-list li{padding:.8rem 0;border-bottom:1px solid var(--line)}
+.finder-list a{display:flex;flex-wrap:wrap;gap:.2rem .6rem;min-height:1.75rem;align-items:baseline}
+.finder-list li>span{display:block;margin-top:.15rem;color:var(--ink-2);font-size:.95rem}
+.finder-empty{margin:0;color:var(--ink-2)}
+.finder-all{margin-top:1rem}
 .model-codes{display:block;font-size:.82rem;font-weight:500;color:var(--ink-2);margin-top:.15rem}
 .model-note{display:block;font-size:.88rem;font-weight:400;color:var(--ink-2);margin-top:.3rem;line-height:1.45}
 .doc .faq-list{margin-top:1.25rem;border-top:1px solid var(--line)}
