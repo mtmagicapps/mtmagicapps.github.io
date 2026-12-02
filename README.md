@@ -40,21 +40,21 @@ already printed in reports keep working.
 
 - Guides: sources (drafts included) live in the private `../vagscope_growth/content/guides/<slug>.{en,fr}.md`, never in
   this public repository. Front matter: status (draft or published), cluster (the topic the list page groups it
-  under), title, seo_title, description, answer, published, updated. The build renders published ones into
+  under), title, seo_title, description, answer, published, updated; in the English file also `models:` (car slugs). The build renders published ones into
   `tools/templates/page.html` at `/vag-scope/guides/<slug>/`, with a list page grouped by topic, related guides at the
   end of each, article structured data and sitemap dates. Titles stop at 70 characters, descriptions at 160.
 - Search and AI assistants: a guide's "Frequently asked questions" section becomes `FAQPage` data, `models:` in its English front
-  matter links it to car pages, `topics` in `site.config.json` puts guides on a page, `updated` there is its sitemap date.
+  matter links it to car pages (a guide without that section fails the build), `topics` in `site.config.json` puts guides on a page, `updated` there is its sitemap date.
 - Models: `vag-scope/models.json` lists the compatible generations (brand, model, years, chassis codes, platform,
   protocol, SFD note, OBD port, mileage reality, checkpoints, FAQs, EN/FR texts). The build writes the hub
   `/vag-scope/models/` (protocol table, `ItemList` and `FAQPage` data) and a page per entry at
   `/vag-scope/models/<slug>/` (`page: true`); every entry has one: the QR page's finder links
   each car to its own page, and the audit fails on a car without one.
-  `assets/models.js` is the hub's offline brand and search filter (the static list works without it).
+  `assets/models.js` is the offline brand and search filter of the hub and the QR page (the static list works without it).
 - `index.html`, `vag-scope/index.html`: the pages. `vag-scope/check/`: landing page for the QR code on shared reports.
   `llms.txt` also lists the model pages.
 - `assets/site.css`: styles. `assets/site.js`: car-screen carousel and mailto contact form; `assets/models.js`: the
-  models hub filter (the EN/FR choice is
+  car filter of the models hub and the QR page (the EN/FR choice is
   remembered by a small script the build writes inline in each page's `<head>`).
 - `vag-scope/adapters.json`: recommended adapters (name, EN/FR note, sellers with an affiliate flag), rendered by the
   build; affiliate links get `rel="sponsored"` and a visible label.
