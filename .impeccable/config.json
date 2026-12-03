@@ -11,18 +11,6 @@
         ],
         "createdAt": "2026-10-08T15:54:15.034Z",
         "reason": "false positive: full-bleed colored sections (software, contact); inner .wrap inset by margin-inline gutter and vertical clamp padding; checked at 375px and 1440px"
-      },
-      {
-        "rule": "cramped-padding",
-        "value": "*",
-        "files": [
-          "fr/vag-scope/changelog.html",
-          "fr/vag-scope/privacy.html",
-          "vag-scope/changelog.html",
-          "vag-scope/privacy.html"
-        ],
-        "createdAt": "2026-12-02T21:55:12.321Z",
-        "reason": "False positive: the promo bar's inner .wrap is inset by the page gutter; measured 20px each side at 320 and 375px, 24px at 600px, 62px at 1280px (2 Dec 2026)"
       }
     ]
   }

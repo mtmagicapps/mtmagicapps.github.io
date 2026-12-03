@@ -39,10 +39,6 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;text-wrap:balance;l
 
 /* header */
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--ground) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.promo{background:var(--mint);color:var(--teal-deep);text-align:center;font-size:.92rem;line-height:1.35;padding:.5rem 0}
-.promo .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .4rem}
-.promo a{color:var(--teal-deep);font-weight:700;text-decoration-thickness:2px;text-underline-offset:3px}
-.promo a:hover{text-decoration-color:var(--teal)}
 .top-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.25rem}
 .brand{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none;font:700 1.25rem/1 var(--display);letter-spacing:-.02em}
 .brand-mark{width:2rem;height:2rem}
@@ -218,7 +214,6 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;text-wrap:balance;l
   .shots li:nth-child(2){margin-top:0}
 }
 @media (max-width:34rem){
-  .promo{font-size:.84rem;padding:.4rem 0}
   .nav>a{display:none}
   .features{grid-template-columns:1fr}
   .app-icon{width:4.25rem;height:4.25rem;border-radius:1.2rem}

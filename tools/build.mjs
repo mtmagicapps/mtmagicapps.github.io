@@ -454,7 +454,6 @@ ${renderGuideMd(body)}${carsHtml}${relatedHtml}
         <h2 id="guide-cta-h" data-i18n="gcta_h">Run the check on your own car</h2>
         <p data-i18n="gcta_p">VAG Scope does it from your phone and a Bluetooth ELM327 adapter: no account, no network, and every result shows its evidence.</p>
         <div class="actions">
-          <a class="cta" href="${cfg.waitlist}" target="_blank" rel="noopener" data-until-live="play" data-i18n="cta_notify">Get notified at launch</a>
 ${badges}        </div>
       </aside>
     </article>`;
@@ -543,7 +542,6 @@ ${hubFaqHtml}
         <h2 id="guide-cta-h" data-i18n="gcta_h">Run the check on your own car</h2>
         <p data-i18n="gcta_p">VAG Scope does it from your phone and a Bluetooth ELM327 adapter: no account, no network, and every result shows its evidence.</p>
         <div class="actions">
-          <a class="cta" href="${cfg.waitlist}" target="_blank" rel="noopener" data-until-live="play" data-i18n="cta_notify">Get notified at launch</a>
 ${badges}        </div>
       </aside>
     </section>`;
@@ -627,7 +625,6 @@ ${modelGuides(m).map((g) => `        <li><a href="/vag-scope/guides/${g.slug}/">
         <h2 id="guide-cta-h" data-i18n="gcta_h">Run the check on your own car</h2>
         <p data-i18n="gcta_p">VAG Scope does it from your phone and a Bluetooth ELM327 adapter: no account, no network, and every result shows its evidence.</p>
         <div class="actions">
-          <a class="cta" href="${cfg.waitlist}" target="_blank" rel="noopener" data-until-live="play" data-i18n="cta_notify">Get notified at launch</a>
 ${badges}        </div>
       </aside>
     </article>`;
@@ -654,27 +651,6 @@ function stores(html, lang) {
     if (live) a += ` href="${esc(storeUrl(store, utm, lang))}"`;
     else a = a.replace(/class="([^"]*)"/, 'class="$1 is-disabled"') + ' aria-disabled="true"';
     return `<a${a}>`;
-  }).replace(/<([a-z]+)\b([^>]*\sdata-until-live="(play|appstore)"[^>]*)>/g, (all, tag, attrs, store) => {
-    // pre-launch elements (waitlist button, "coming soon" bar) are hidden once that store is live
-    const live = store === 'play' ? cfg.app.play.live : cfg.app.appStore.live && cfg.app.appStore.url;
-    return `<${tag}${attrs.replace(/\shidden\b/, '')}${live ? ' hidden' : ''}>`;
-  });
-}
-
-// Waitlist links carry the page language and where the click came from into the form's hidden fields (lang, source),
-// so sign-ups can be counted per page and written to in the right language: source is <page>_<cta|bar|link>.
-function pageId(page) {
-  if (page.generated === 'guide') return 'guide_' + page.slug.replace(/-/g, '_');
-  if (page.generated === 'model') return 'model_' + page.slug.replace(/-/g, '_');
-  return page.path.replace(/(^|\/)index\.html$/, '').replace(/\.html$/, '').replace(/[/-]+/g, '_').replace(/_$/, '') || 'home';
-}
-function waitlistLinks(html, page, lang) {
-  const base = cfg.waitlist.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return html.replace(new RegExp(`<a\\b([^>]*?)\\shref="${base}(?:\\?[^"]*)?"([^>]*)>`, 'g'), (all, a, b) => {
-    const cls = (/\sclass="([^"]*)"/.exec(a + b) || [])[1] || '';
-    const where = /\bcta\b/.test(cls) ? 'cta' : /data-i18n="notify_a"/.test(a + b) ? 'bar' : 'link';
-    const q = new URLSearchParams({ lang, source: `${pageId(page)}_${where}` });
-    return `<a${a} href="${cfg.waitlist}?${esc(q.toString())}"${b}>`;
   });
 }
 
@@ -869,7 +845,6 @@ for (const page of ALL) {
         </li>`).join(''), page.path);
     }
     html = stores(html, lang);
-    html = waitlistLinks(html, page, lang);
     html = region(html, 'lang', langSwitch(page, lang), page.path);
     html = region(html, 'head', head(page, lang, html), page.path);
     const from = page.generated === 'guide' ? `the guide ${page.slug} (vagscope_growth)`
