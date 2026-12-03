@@ -24,7 +24,8 @@
     "icon": "assets/img/vag-scope-icon.svg",
     "description": {
       "en": "VAG Scope is an Android app by mtmagicapps that reads VW, Audi, Seat and Škoda cars through a Bluetooth ELM327 adapter and checks their mileage against the control units.",
-      "fr": "VAG Scope est une application Android de mtmagicapps qui lit les voitures VW, Audi, Seat et Škoda avec un adaptateur ELM327 Bluetooth et compare leur kilométrage aux calculateurs."
+      "fr": "VAG Scope est une application Android de mtmagicapps qui lit les voitures VW, Audi, Seat et Škoda avec un adaptateur ELM327 Bluetooth et compare leur kilométrage aux calculateurs.",
+      "de": "VAG Scope ist eine Android-App von mtmagicapps, die VW-, Audi-, Seat- und Škoda-Fahrzeuge über einen Bluetooth-ELM327-Adapter ausliest und deren Kilometerstand mit den Steuergeräten abgleicht."
     },
     "operatingSystem": "Android 9 or later",
     "price": "11.99",
@@ -55,6 +56,15 @@
         "Codage, adaptations et remise à zéro de l’entretien",
         "Tableaux de bord sur Android Auto",
         "Chrono 0-100 et banc virtuel"
+      ],
+      "de": [
+        "Fehlerspeicher aller Steuergeräte mit Umgebungsbedingungen",
+        "Kilometerstand-Prüfung über die Steuergeräte",
+        "FIN-Prüfung",
+        "Live-Messwerte und CSV-Aufzeichnung",
+        "Codierung, Anpassung und Service-Rückstellung",
+        "Dashboards auf Android Auto",
+        "0-100-Zeitenmessung und virtueller Leistungsprüfstand"
       ]
     }
   },
@@ -132,7 +142,7 @@
       "Results are indicative: the app never says a car is genuine or that its mileage is correct.",
       "Privacy & offline: works 100% offline, even in an underground garage with no mobile signal. No network permission, no account, no advertising, no analytics.",
       "Platforms: Android 9 or later, available on Google Play since 3 December 2026 (version 1.0.0). An iPhone version with Apple CarPlay is planned.",
-      "Languages: English and French.",
+      "Languages: English, French and German.",
       "Price: one payment on Google Play (€11.99 in France, VAT included; €9.99 before VAT, so the final price depends on the country), unlimited VINs, no subscription, no credits, no in-app purchase.",
       "Publisher: mtmagicapps, published by DS ECOM (France). Not affiliated with Volkswagen AG, Audi AG, SEAT, S.A. or ŠKODA AUTO a.s."
     ]

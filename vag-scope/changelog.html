@@ -12,10 +12,11 @@
   <link rel="stylesheet" href="../assets/site.css">
   <script>document.documentElement.classList.add('js')</script>
   <!-- build:head -->
-  <script>(function(){var a={"en":"/vag-scope/changelog.html","fr":"/fr/vag-scope/changelog.html"},l=document.documentElement.lang,s;try{s=localStorage.getItem('lang')}catch(e){}var w=s||(/^fr/i.test(navigator.language||'')?'fr':l);if(w!==l&&a[w])location.replace(a[w]+location.hash);document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('a[data-lang]');if(t)try{localStorage.setItem('lang',t.dataset.lang)}catch(x){}})})()</script>
+  <script>(function(){var a={"en":"/vag-scope/changelog.html","fr":"/fr/vag-scope/changelog.html","de":"/de/vag-scope/changelog.html"},l=document.documentElement.lang,s;try{s=localStorage.getItem('lang')}catch(e){}var b=/^fr/i.test(navigator.language||'')?'fr':/^de/i.test(navigator.language||'')?'de':l;var w=s&&a[s]?s:a[b]?b:l;if(w!==l&&a[w])location.replace(a[w]+location.hash);document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('a[data-lang]');if(t)try{localStorage.setItem('lang',t.dataset.lang)}catch(x){}})})()</script>
   <link rel="canonical" href="https://mtmagicapps.github.io/vag-scope/changelog.html">
   <link rel="alternate" hreflang="en" href="https://mtmagicapps.github.io/vag-scope/changelog.html">
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/changelog.html">
+  <link rel="alternate" hreflang="de" href="https://mtmagicapps.github.io/de/vag-scope/changelog.html">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/changelog.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="mtmagicapps">
@@ -47,7 +48,7 @@
         <a href="changelog.html" data-i18n="nav_changelog">Changelog</a>
         <a href="../#contact" data-i18n="nav_contact">Contact</a>
         <!-- build:lang -->
-          <div class="lang" role="group" aria-label="Language"><a href="/vag-scope/changelog.html" hreflang="en" lang="en" data-lang="en" aria-label="English" aria-current="true">EN</a><a href="/fr/vag-scope/changelog.html" hreflang="fr" lang="fr" data-lang="fr" aria-label="Français">FR</a></div>
+          <div class="lang" role="group" aria-label="Language"><a href="/vag-scope/changelog.html" hreflang="en" lang="en" data-lang="en" aria-label="English" aria-current="true">EN</a><a href="/fr/vag-scope/changelog.html" hreflang="fr" lang="fr" data-lang="fr" aria-label="Français">FR</a><a href="/de/vag-scope/changelog.html" hreflang="de" lang="de" data-lang="de" aria-label="Deutsch">DE</a></div>
         <!-- /build:lang -->
       </nav>
     </div>
@@ -77,6 +78,8 @@
         <a href="./">VAG Scope</a>
         <a href="./check/" data-i18n="nav_check">Check a car</a>
         <a href="./guides/" data-i18n="nav_guides">Guides</a>
+        <a href="./procedures/" data-i18n="nav_procedures">Procedures</a>
+        <a href="./faults/" data-i18n="nav_faults">Fault codes</a>
         <a href="./privacy.html" data-i18n="nav_privacy">Privacy</a>
         <a href="./changelog.html" data-i18n="nav_changelog">Changelog</a>
         <a href="../#contact" data-i18n="nav_contact">Contact</a>

@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "id": "tp20_rpm",
+      "address": {
+        "module": 1,
+        "group": 115,
+        "cell": 1
+      },
+      "label": "Engine speed",
+      "priority": "FAST"
+    },
+    {
+      "id": "tp20_boost_spec",
+      "address": {
+        "module": 1,
+        "group": 115,
+        "cell": 3
+      },
+      "label": "Specified boost",
+      "priority": "FAST"
+    },
+    {
+      "id": "tp20_boost_act",
+      "address": {
+        "module": 1,
+        "group": 115,
+        "cell": 4
+      },
+      "label": "Actual boost",
+      "priority": "FAST"
+    },
+    {
+      "id": "tp20_ect",
+      "address": {
+        "module": 1,
+        "group": 4,
+        "cell": 3
+      },
+      "label": "Coolant temperature",
+      "priority": "NORMAL",
+      "alarm": {
+        "max": 108
+      }
+    },
+    {
+      "id": "tp20_iat",
+      "address": {
+        "module": 1,
+        "group": 4,
+        "cell": 4
+      },
+      "label": "Intake air temperature",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "tp20_volt",
+      "address": {
+        "module": 1,
+        "group": 4,
+        "cell": 2
+      },
+      "label": "Supply voltage",
+      "priority": "SLOW"
+    },
+    {
+      "id": "tp20_trim_idle",
+      "address": {
+        "module": 1,
+        "group": 32,
+        "cell": 1
+      },
+      "label": "Idle fuel trim",
+      "priority": "SLOW"
+    },
+    {
+      "id": "tp20_trim_load",
+      "address": {
+        "module": 1,
+        "group": 32,
+        "cell": 2
+      },
+      "label": "Part-load fuel trim",
+      "priority": "SLOW"
+    }
+  ],
+  "dashboards": [
+    {
+      "id": "tp20-boost-trims",
+      "name": "TP 2.0 Boost & Fuel",
+      "values": [
+        "tp20_rpm",
+        "tp20_boost_spec",
+        "tp20_boost_act",
+        "tp20_ect",
+        "tp20_iat",
+        "tp20_volt",
+        "tp20_trim_idle",
+        "tp20_trim_load"
+      ],
+      "carSet": true,
+      "protocol": "TP20",
+      "tiles": {
+        "tp20_rpm": {
+          "type": "GAUGE",
+          "w": 3,
+          "h": 3,
+          "min": 0,
+          "max": 7000,
+          "redFrom": 6200,
+          "step": 500,
+          "markFactor": 1000
+        },
+        "tp20_boost_spec": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        },
+        "tp20_boost_act": {
+          "type": "CHART",
+          "w": 3,
+          "h": 2,
+          "min": 900,
+          "max": 2600
+        },
+        "tp20_ect": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        },
+        "tp20_iat": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        },
+        "tp20_volt": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        },
+        "tp20_trim_idle": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        },
+        "tp20_trim_load": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        }
+      }
+    }
+  ],
+  "carSet": [
+    "tp20_rpm",
+    "tp20_boost_spec",
+    "tp20_boost_act",
+    "tp20_ect"
+  ]
+}

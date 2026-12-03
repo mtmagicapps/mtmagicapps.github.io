@@ -3,12 +3,13 @@
     "name": "vLinker MC+",
     "note": {
       "en": "The adapter this app was built with",
-      "fr": "L’adaptateur avec lequel l’appli a été conçue"
+      "fr": "L’adaptateur avec lequel l’appli a été conçue",
+      "de": "Der Referenzadapter, mit dem die App entwickelt wurde"
     },
     "sellers": [
       {
         "name": "AliExpress",
-        "url": "https://s.click.aliexpress.com/e/_Eu0ZYV4",
+        "url": "https://s.click.aliexpress.com/e/_c3OeiL8z",
         "affiliate": true
       },
       {
@@ -22,7 +23,8 @@
     "name": "vGate iCar Pro 2S",
     "note": {
       "en": "The affordable alternative",
-      "fr": "L’alternative abordable"
+      "fr": "L’alternative abordable",
+      "de": "Die preiswerte Alternative (inkl. BLE)"
     },
     "sellers": [
       {

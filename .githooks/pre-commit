@@ -40,6 +40,7 @@ sync_file() { # <source path relative to app repo> <destination file name>
 sync_file docs/CHANGELOG.md CHANGELOG.md
 sync_file app/src/main/assets/legal/privacy_en.md privacy_en.md
 sync_file app/src/main/assets/legal/privacy_fr.md privacy_fr.md
+sync_file app/src/main/assets/legal/privacy_de.md privacy_de.md
 # sync_file app/src/main/assets/legal/terms_en.md terms_en.md
 # sync_file app/src/main/assets/legal/terms_fr.md terms_fr.md
 

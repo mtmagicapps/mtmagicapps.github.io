@@ -5,12 +5,12 @@ the tasks behind this site live in the private sibling `../vagscope_growth` (`AG
 
 ## Public by default
 
-This repository is public, history included, and every push to `main` goes live. Commit only what is published: guide
-sources live in `../vagscope_growth/content/guides/` (the build renders those with `status: published`), other drafts
-in `../vagscope_growth/drafts/`. Never commit or push a draft here, on any branch: removing it later means rewriting
-public history. GitHub Pages serves only the built site: `_config.yml` (written by the build from
-`UNPUBLISHED`) keeps sources, tools and notes off the website, and the build fails on any Markdown or script file left
-outside it.
+This repository is public, history included, and every push to `main` goes live. Commit only what is published: guide,
+fault and procedure sources live in `../vagscope_growth/content/` (the build renders published ones), and all outbound
+tasks and drafts live in `../vagscope_growth/growth-plan.html`. Never commit or push a draft here, on any branch:
+removing it later means rewriting public history. GitHub Pages serves only the built site: `_config.yml` (written by the
+build from `UNPUBLISHED`) keeps sources, tools and notes off the website, and the build fails on any Markdown or script
+file left outside it.
 
 ## Quality bar (mandatory)
 

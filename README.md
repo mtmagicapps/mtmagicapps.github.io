@@ -14,9 +14,9 @@ node tools/build.mjs --audit   # audits the committed pages without the private 
 Node 18 or later, no dependencies. Needs `../vagscope_growth` checked out next to this repository (guide sources).
 The English pages listed in `site.config.json` are the sources. The build:
 
-- writes the French copy of each page under `fr/` from `i18n/fr.json` (keys in `data-i18n`, `data-i18n-alt`,
-  `data-i18n-content`; a missing key fails the build). Never edit `fr/` by hand.
-- fills the `<!-- build:head -->` (canonical, hreflang, Open Graph, JSON-LD), `<!-- build:lang -->` (EN/FR links)
+- writes the French and German copies of each page under `fr/` and `de/` from `i18n/{fr,de}.json` (keys in `data-i18n`,
+  `data-i18n-alt`, `data-i18n-content`; a missing key fails the build). Never edit `fr/` or `de/` by hand.
+- fills the `<!-- build:head -->` (canonical, hreflang, Open Graph, JSON-LD), `<!-- build:lang -->` (EN/FR/DE links)
   and `<!-- build:md -->` (privacy policy, changelog) regions of the English pages in place.
 - turns the store badges (`data-store`, `data-utm`) into links with a UTM campaign once `app.play.live` or
   `app.appStore.live` is set in `site.config.json`.
@@ -27,7 +27,7 @@ GitHub Pages builds with Jekyll, which skips dotfiles and everything in `_config
 in the build): only pages and assets are served, never sources or notes.
 
 The pre-commit hook runs the build and stages its output. Enable it once per clone:
-`git config core.hooksPath .githooks`. It also copies `docs/CHANGELOG.md` and `privacy_{en,fr}.md` from
+`git config core.hooksPath .githooks`. It also copies `docs/CHANGELOG.md` and `privacy_{en,fr,de}.md` from
 `../io.mtmagicapps.vagscope` into `vag-scope/`.
 
 ## Moving to a custom domain
@@ -45,12 +45,17 @@ already printed in reports keep working.
   end of each, article structured data and sitemap dates. Titles stop at 70 characters, descriptions at 160.
 - Search and AI assistants: a guide's "Frequently asked questions" section becomes `FAQPage` data, `models:` in its English front
   matter links it to car pages (a guide without that section fails the build), `topics` in `site.config.json` puts guides on a page, `updated` there is its sitemap date.
-- Models: `vag-scope/models.json` lists the compatible generations (brand, model, years, chassis codes, platform,
+- Models: `vag-scope/models.json` lists the 100 compatible generations (brand, model, years, chassis codes, platform,
   protocol, SFD note, OBD port, mileage reality, checkpoints, FAQs, EN/FR texts). The build writes the hub
-  `/vag-scope/models/` (protocol table, `ItemList` and `FAQPage` data) and a page per entry at
+  `/vag-scope/models/` (EN/FR/DE, protocol table, `ItemList` and `FAQPage` data) and a page per entry at
   `/vag-scope/models/<slug>/` (`page: true`); every entry has one: the QR page's finder links
   each car to its own page, and the audit fails on a car without one.
-  `assets/models.js` is the offline brand and search filter of the hub and the QR page (the static list works without it).
+  `assets/models.js` is the offline brand/system and search filter of the models hub, faults hub and QR page.
+- Procedures & presets: `../vagscope_growth/content/procedures/procedures.json` renders `/vag-scope/procedures/` (EN/FR/DE),
+  `/vag-scope/procedures/<slug>/`, downloadable `.vsp` files under `/vag-scope/procedures/files/` and importable
+  `ValueFile` JSON dashboard presets under `/vag-scope/procedures/presets/`.
+- Fault codes: `../vagscope_growth/content/faults/faults.json` (sourced strictly from open datasets `OBDex` CC0 1.0 and
+  `Wal33D/dtc-database` MIT with full attribution) renders `/vag-scope/faults/` (EN/FR/DE) and `/vag-scope/faults/<slug>/`.
 - `index.html`, `vag-scope/index.html`: the pages. `vag-scope/check/`: landing page for the QR code on shared reports.
   `llms.txt` also lists the model pages.
 - `assets/site.css`: styles. `assets/site.js`: car-screen carousel and mailto contact form; `assets/models.js`: the

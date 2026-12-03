@@ -1,0 +1,47 @@
+# Volkswagen MEB (ID.3 / ID.4 / ID.5 / Enyaq / Q4 e-tron): 29-bit UDS 12 V DC/DC converter check
+# Addresses two 29-bit UDS control units concurrently:
+#   01.F442.1    vehicle control unit (VCU, 0x17FC0076) 12 V supply voltage
+#   8105.EF9F.1  HV-to-12 V DC/DC converter (A19, 4-hex 0x17FC00B9) 12 V output voltage
+
+procedure 1
+title "12 V DC/DC converter under load - MEB electric drive"
+fr "Convertisseur DC/DC 12 V en charge - plateforme électrique MEB"
+de "12-V-DC/DC-Wandler unter Last - Elektroplattform MEB"
+author "VAG Scope"
+version 1
+description "Checks that the 29-bit HV-to-12 V DC/DC converter (8105) maintains at least 13.0 V across the 12 V rail with Ready active."
+fr "Vérifie que le convertisseur DC/DC HT/12 V 29 bits (8105) maintient au moins 13,0 V sur le réseau 12 V en mode Ready."
+de "Prüft, ob der 29-Bit-HV/12-V-DC/DC-Wandler (8105) bei aktiver Fahrbereitschaft (READY) mindestens 13,0 V im 12-V-Bordnetz hält."
+applies to 8105 "1EA907"
+
+needs "Vehicle parked safely with drive readiness active (READY on the cluster)"
+fr "Véhicule stationné en sécurité avec disponibilité de marche active (READY au combiné)"
+de "Fahrzeug sicher abgestellt mit aktiver Fahrbereitschaft (READY im Kombiinstrument)"
+
+value vcu  = 01.F442.1   "VCU 12 V supply"
+fr "Alimentation 12 V VCU"
+de "12-V-Versorgung VCU"
+value dcdc = 8105.EF9F.1 "DC/DC 12 V output"
+fr "Sortie 12 V convertisseur DC/DC"
+de "12-V-Ausgang DC/DC-Wandler"
+
+say "Keep the car parked in READY mode, switch on the dipped headlights and cabin ventilation, then tap Done."
+fr "Gardez le véhicule à l'arrêt en mode READY, allumez les feux de croisement et la ventilation d'habitacle, puis touchez Fait."
+de "Fahrzeug im Stand im Modus READY belassen, Abblendlicht und Innenraumgebläse einschalten und dann auf Fertig tippen."
+
+wait until available(vcu) and available(dcdc) within 15 s
+if timeout
+  stop "One of the 29-bit control units (01, 8105) did not report its 12 V supply."
+  fr "L'un des calculateurs 29 bits (01, 8105) n'a pas transmis sa tension 12 V."
+  de "Eines der 29-Bit-Steuergeräte (01, 8105) hat seine 12-V-Spannung nicht gemeldet."
+end
+
+let vcu_low  = minimum(vcu, 4 s)
+let dcdc_avg = average(dcdc, 4 s)
+
+show "12 V rail readings: DC/DC {dcdc_avg:2}, VCU min {vcu_low:2}."
+fr "Mesures réseau 12 V : DC/DC {dcdc_avg:2}, VCU min {vcu_low:2}."
+de "Messwerte 12-V-Bordnetz: DC/DC {dcdc_avg:2}, VCU min. {vcu_low:2}."
+limit vcu_low >= 13.0 else fail "12 V supply dropped to {vcu_low:2} in READY mode: check the HV-to-12 V DC/DC converter (8105)."
+fr "La tension 12 V est descendue à {vcu_low:2} en mode READY : contrôlez le convertisseur DC/DC HT/12 V (8105)."
+de "Die 12-V-Spannung ist im Modus READY auf {vcu_low:2} abgefallen: HV/12-V-DC/DC-Wandler (8105) prüfen."

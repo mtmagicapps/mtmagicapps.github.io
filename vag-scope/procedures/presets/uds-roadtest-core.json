@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "id": "uds_rpm",
+      "address": {
+        "module": 1,
+        "group": 128012,
+        "cell": 1
+      },
+      "label": "Engine speed",
+      "priority": "FAST"
+    },
+    {
+      "id": "uds_map",
+      "address": {
+        "module": 1,
+        "group": 128011,
+        "cell": 1
+      },
+      "label": "Intake manifold pressure",
+      "priority": "FAST"
+    },
+    {
+      "id": "uds_ect",
+      "address": {
+        "module": 1,
+        "group": 128005,
+        "cell": 1
+      },
+      "label": "Coolant temperature",
+      "priority": "NORMAL",
+      "alarm": {
+        "max": 108
+      }
+    },
+    {
+      "id": "uds_iat",
+      "address": {
+        "module": 1,
+        "group": 128015,
+        "cell": 1
+      },
+      "label": "Intake air temperature",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "uds_frp",
+      "address": {
+        "module": 1,
+        "group": 128035,
+        "cell": 1
+      },
+      "label": "Fuel rail pressure",
+      "priority": "FAST"
+    },
+    {
+      "id": "uds_stft1",
+      "address": {
+        "module": 1,
+        "group": 128006,
+        "cell": 1
+      },
+      "label": "Short-term fuel trim B1",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "uds_volt",
+      "address": {
+        "module": 1,
+        "group": 128066,
+        "cell": 1
+      },
+      "label": "Control module voltage",
+      "priority": "SLOW"
+    }
+  ],
+  "dashboards": [
+    {
+      "id": "uds-roadtest-core",
+      "name": "UDS Turbo, Fuel & Temps",
+      "values": [
+        "uds_rpm",
+        "uds_map",
+        "uds_ect",
+        "uds_iat",
+        "uds_frp",
+        "uds_stft1",
+        "uds_volt"
+      ],
+      "carSet": true,
+      "protocol": "UDS",
+      "tiles": {
+        "uds_rpm": {
+          "type": "GAUGE",
+          "w": 3,
+          "h": 3,
+          "min": 0,
+          "max": 7000,
+          "redFrom": 6200,
+          "step": 500,
+          "markFactor": 1000
+        },
+        "uds_map": {
+          "type": "CHART",
+          "w": 3,
+          "h": 2,
+          "min": 0,
+          "max": 2600
+        },
+        "uds_ect": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        },
+        "uds_iat": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        },
+        "uds_frp": {
+          "type": "BAR",
+          "w": 3,
+          "h": 2,
+          "min": 0,
+          "max": 200
+        },
+        "uds_stft1": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        },
+        "uds_volt": {
+          "type": "VALUE",
+          "w": 3,
+          "h": 2
+        }
+      }
+    }
+  ],
+  "carSet": [
+    "uds_rpm",
+    "uds_map",
+    "uds_ect",
+    "uds_iat"
+  ]
+}

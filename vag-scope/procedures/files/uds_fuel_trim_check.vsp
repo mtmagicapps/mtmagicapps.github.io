@@ -1,0 +1,104 @@
+# UDS petrol engines (TSI / TFSI / MPI, module 01):
+# Compares combined bank 1 fuel trim (STFT + LTFT) at warm idle vs held around 2500 rpm parked.
+# Unmetered air from a split PCV breather or intake hose dominates airflow at idle (high positive trim)
+# and shrinks near zero at 2500 rpm, whereas fuel-delivery or MAF faults stay skewed under revs.
+
+procedure 1
+title "Fuel trim & vacuum leak check (idle vs 2500 rpm) - UDS"
+fr "Contrôle richesse et prise d'air (ralenti vs 2500 tr/min) - UDS"
+de "Gemischkorrektur- & Falschluft-Prüfung (Leerlauf vs. 2500/min) - UDS"
+author "VAG Scope"
+version 1
+description "Compares combined bank 1 fuel trim at warm idle and at 2500 rpm on UDS petrol engines to separate a vacuum/PCV leak from a MAF or fuel fault."
+fr "Compare la richesse cumulée banc 1 au ralenti à chaud puis à 2500 tr/min sur essence UDS pour distinguer une prise d'air/PCV d'un défaut débitmètre ou carburant."
+de "Vergleicht die kombinierte Gemischkorrektur Bank 1 im warmen Leerlauf und bei 2500/min an UDS-Ottomotoren, um Falschluft/KGE von LMM- oder Kraftstofffehlern zu trennen."
+
+needs warm engine
+needs "Vehicle parked safely in neutral or Park, air conditioning switched off"
+fr "Véhicule à l'arrêt au point mort ou sur P, climatisation coupée"
+de "Fahrzeug sicher im Leerlauf oder auf P abgestellt, Klimaanlage ausgeschaltet"
+
+value stft       = 01.F406.1   "Short-term fuel trim B1"
+fr "Correction richesse court terme B1"
+de "Kurzzeit-Gemischkorrektur B1"
+value ltft       = 01.F407.1   "Long-term fuel trim B1"
+fr "Correction richesse long terme B1"
+de "Langzeit-Gemischkorrektur B1"
+value rpm        = 01.F40C.1   "Engine speed"
+fr "Régime moteur"
+de "Motordrehzahl"
+value coolant    = 01.F405.1   "Coolant temperature"
+fr "Température d'eau"
+de "Kühlmitteltemperatur"
+value total_trim = stft + ltft "Combined fuel trim"
+fr "Correction richesse cumulée"
+de "Kombinierte Gemischkorrektur"
+
+say "Start the warm engine and let it idle undisturbed without touching the throttle, then tap Done."
+fr "Démarrez le moteur chaud et laissez-le tourner au ralenti sans toucher à l'accélérateur, puis touchez Fait."
+de "Warmen Motor starten und unberührt im Leerlauf laufen lassen, ohne Gas zu geben, dann Fertig tippen."
+
+wait until available(stft) and available(ltft) and available(rpm) and available(coolant) within 15 s
+if timeout
+  stop "Fuel trim PIDs (F406/F407) were not reported by module 01: this check applies to petrol engines, not diesel TDIs."
+  fr "Les PID de richesse (F406/F407) ne répondent pas sur le module 01 : ce test concerne les moteurs essence, pas les TDI."
+  de "Gemischkorrektur-PIDs (F406/F407) wurden von Steuergerät 01 nicht gemeldet: dieser Test gilt für Ottomotoren, nicht für TDI."
+end
+
+require coolant >= 75 else "Coolant temperature is {coolant}: warm the engine above 75 °C before checking fuel trims."
+fr "La température d'eau est à {coolant} : faites chauffer le moteur au-dessus de 75 °C avant de mesurer les corrections."
+de "Kühlmitteltemperatur liegt bei {coolant}: Motor vor der Gemischprüfung auf über 75 °C warmfahren."
+
+wait until rpm > 550 and rpm < 1050 within 30 s
+if timeout
+  stop "Stable warm idle between 550 and 1050 rpm not detected ({rpm})."
+  fr "Ralenti chaud stable entre 550 et 1050 tr/min non détecté ({rpm})."
+  de "Stabiler Warmlauf-Leerlauf zwischen 550 und 1050/min nicht erkannt ({rpm})."
+end
+
+let idle_trim = average(total_trim, 8 s)
+let idle_abs  = abs(idle_trim)
+
+say "Staying in Park or neutral, hold engine speed steadily around 2500 rpm (2200-2850 rpm), then tap Done and hold for 10 s."
+fr "Toujours sur P ou au point mort, stabilisez le régime vers 2500 tr/min (2200-2850 tr/min), touchez Fait et maintenez 10 s."
+de "Weiterhin auf P oder im Leerlauf die Drehzahl konstant bei ca. 2500/min (2200-2850/min) halten, Fertig tippen und 10 s halten."
+
+wait until rpm >= 2200 and rpm <= 2850 within 45 s
+if timeout
+  stop "Engine speed between 2200 and 2850 rpm not reached ({rpm})."
+  fr "Régime compris entre 2200 et 2850 tr/min non atteint ({rpm})."
+  de "Motordrehzahl zwischen 2200 und 2850/min nicht erreicht ({rpm})."
+end
+
+wait 2 s
+let rev_trim = average(total_trim, 8 s)
+let rev_abs  = abs(rev_trim)
+let drop     = idle_trim - rev_trim
+
+show "Combined trim B1: {idle_trim:1}% at idle, {rev_trim:1}% at 2500 rpm (coolant {coolant})."
+fr "Correction cumulée B1 : {idle_trim:1} % au ralenti, {rev_trim:1} % à 2500 tr/min (eau {coolant})."
+de "Kombinierte Korrektur B1: {idle_trim:1} % im Leerlauf, {rev_trim:1} % bei 2500/min (Kühlmittel {coolant})."
+
+if idle_trim >= 10.0 and drop >= 6.0
+  result info "Pattern matches an intake or PCV vacuum leak: trim drops by {drop:1} points from idle to 2500 rpm."
+  fr "Profil typique d'une prise d'air admission ou reniflard PCV : la correction baisse de {drop:1} points à 2500 tr/min."
+  de "Typisches Muster für Falschluft an Ansaugung oder KGE: Korrektur sinkt bei 2500/min um {drop:1} Prozentpunkte."
+else if idle_trim >= 10.0 and rev_trim >= 8.0
+  result info "Positive trim persists at 2500 rpm ({rev_trim:1}%): inspect MAF reading, fuel pressure or upstream exhaust leak."
+  fr "Correction positive persistante à 2500 tr/min ({rev_trim:1} %) : contrôlez débitmètre MAF, pression d'essence ou fuite échappement amont."
+  de "Positive Korrektur bleibt bei 2500/min bestehen ({rev_trim:1} %): Luftmassenmesser, Kraftstoffdruck oder Undichtigkeit vor Lambdasonde prüfen."
+else if idle_trim <= -10.0 or rev_trim <= -10.0
+  result info "Negative trim indicates a rich mixture: inspect N80 purge valve, leaking injector or HPFP oil dilution."
+  fr "Correction négative (mélange trop riche) : contrôlez électrovanne N80, injecteur fuyard ou dilution d'huile par pompe HP."
+  de "Negative Korrektur (zu fettes Gemisch): Tankentlüftungsventil N80, nachtropfendes Einspritzventil oder Kraftstoffeintrag über Hochdruckpumpe prüfen."
+end
+
+limit idle_abs <= 18.0 else fail "Combined idle fuel trim reached {idle_trim:1}% (past 18%): mixture adaptation is near its fault threshold."
+fr "Correction cumulée au ralenti à {idle_trim:1} % (au-delà de 18 %) : l'adaptation approche du seuil de code défaut."
+de "Kombinierte Leerlauf-Korrektur liegt bei {idle_trim:1} % (über 18 %): Gemischadaption nahe der Fehlerschwelle."
+limit idle_abs <= 10.0 else warn "Combined idle fuel trim is {idle_trim:1}% (outside +/-10%): check PCV breather and intake hoses."
+fr "Correction cumulée au ralenti à {idle_trim:1} % (hors +/-10 %) : vérifiez le reniflard PCV et les durites d'admission."
+de "Kombinierte Leerlauf-Korrektur beträgt {idle_trim:1} % (außerhalb +/-10 %): Kurbelgehäuseentlüftung und Ansaugschläuche prüfen."
+limit rev_abs <= 10.0 else warn "Combined 2500 rpm fuel trim is {rev_trim:1}% (outside +/-10%): check MAF scaling and fuel supply."
+fr "Correction cumulée à 2500 tr/min à {rev_trim:1} % (hors +/-10 %) : vérifiez le débitmètre et l'alimentation carburant."
+de "Kombinierte Korrektur bei 2500/min beträgt {rev_trim:1} % (außerhalb +/-10 %): Luftmassenmesser und Kraftstoffversorgung prüfen."

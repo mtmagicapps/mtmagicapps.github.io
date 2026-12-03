@@ -1,0 +1,83 @@
+# Any 2012+ UDS Volkswagen / Audi / Seat / Škoda / Cupra engine (01):
+# Checks resting 12 V voltage with ignition on, then alternator output under electrical load.
+# Switching on dipped headlights, rear demister and cabin blower forces smart LIN alternators
+# out of start-stop recuperation standby so true charging output can be verified.
+
+procedure 1
+title "12 V battery & alternator charging check - UDS"
+fr "Contrôle batterie 12 V et charge alternateur - UDS"
+de "12-V-Batterie- und Generator-Ladeprüfung - UDS"
+author "VAG Scope"
+version 1
+description "Checks resting 12 V supply with ignition on, then measures alternator charging under electrical load on UDS engines (01)."
+fr "Contrôle la tension 12 V au repos contact mis, puis la charge de l'alternateur sous consommateurs sur moteur UDS (01)."
+de "Prüft die 12-V-Ruhespannung bei Zündung ein und misst anschließend die Generatorladung unter elektrischer Last an UDS-Motoren (01)."
+
+needs "Vehicle parked safely in neutral or Park with handbrake engaged"
+fr "Véhicule stationné en sécurité au point mort ou sur P, frein de stationnement serré"
+de "Fahrzeug sicher im Leerlauf oder auf P mit angezogener Feststellbremse abgestellt"
+needs "All heavy electrical loads switched off before starting (lights, blower, rear demister)"
+fr "Tous les gros consommateurs coupés au départ (feux, ventilation, dégivrage arrière)"
+de "Alle starken Verbraucher vorab ausgeschaltet (Licht, Gebläse, Heckscheibenheizung)"
+
+value volts   = 01.F442.1 "ECU 12 V supply"
+fr "Alimentation 12 V calculateur"
+de "12-V-Versorgung Steuergerät"
+value rpm     = 01.F40C.1 "Engine speed"
+fr "Régime moteur"
+de "Motordrehzahl"
+value coolant = 01.F405.1 "Coolant temperature"
+fr "Température d'eau"
+de "Kühlmitteltemperatur"
+
+say "Switch the ignition ON without starting the engine, keep electrical loads off, then tap Done."
+fr "Mettez le contact SANS démarrer le moteur, laissez les consommateurs coupés, puis touchez Fait."
+de "Zündung OHNE Motorstart einschalten, Verbraucher ausgeschaltet lassen und auf Fertig tippen."
+
+wait until available(volts) and available(rpm) within 15 s
+if timeout
+  stop "Engine control unit 01 did not report UDS supply voltage (F442) or engine speed (F40C)."
+  fr "Le calculateur moteur 01 n'a pas transmis la tension UDS (F442) ou le régime (F40C)."
+  de "Motorsteuergerät 01 hat keine UDS-Bordspannung (F442) oder Drehzahl (F40C) gemeldet."
+end
+
+require rpm < 200 else "The engine is already running ({rpm}): switch it off and leave only the ignition on first."
+fr "Le moteur tourne déjà ({rpm}) : coupez-le et mettez uniquement le contact pour mesurer le repos."
+de "Der Motor läuft bereits ({rpm}): zuerst abstellen und nur die Zündung einschalten."
+
+let rest_v = average(volts, 3 s)
+show "Resting 12 V supply (ignition on, engine off): {rest_v:2}."
+fr "Tension 12 V au repos (contact mis, moteur coupé) : {rest_v:2}."
+de "12-V-Ruhespannung (Zündung ein, Motor aus): {rest_v:2}."
+
+if rest_v < 11.8
+  result warn "Resting voltage with ignition on is low ({rest_v:2}): battery may be discharged or aged."
+  fr "Tension au repos contact mis faible ({rest_v:2}) : batterie déchargée ou en fin de vie."
+  de "Niedrige Ruhespannung bei Zündung ein ({rest_v:2}): Batterie möglicherweise entladen oder gealtert."
+end
+
+say "Start the engine, let it idle, switch ON dipped headlights, rear demister and cabin blower, then tap Done."
+fr "Démarrez le moteur au ralenti, allumez feux de croisement, dégivrage arrière et ventilation, puis touchez Fait."
+de "Motor starten, im Leerlauf laufen lassen, Abblendlicht, Heckscheibenheizung und Gebläse einschalten, dann Fertig tippen."
+
+wait until rpm > 550 within 60 s
+if timeout
+  stop "Engine start not detected (engine speed {rpm})."
+  fr "Démarrage moteur non détecté (régime {rpm})."
+  de "Motorstart nicht erkannt (Motordrehzahl {rpm})."
+end
+
+wait 3 s
+let alt_min = minimum(volts, 6 s)
+let alt_avg = average(volts, 6 s)
+
+show "Loaded idle charging: average {alt_avg:2}, minimum {alt_min:2} (coolant {coolant}, {rpm})."
+fr "Charge au ralenti sous consommateurs : moyenne {alt_avg:2}, minimum {alt_min:2} (eau {coolant}, {rpm})."
+de "Ladespannung unter Last im Leerlauf: Mittel {alt_avg:2}, Minimum {alt_min:2} (Kühlmittel {coolant}, {rpm})."
+
+limit alt_avg >= 13.4 else fail "Charging voltage under load is only {alt_avg:2} (min {alt_min:2}): check alternator, LIN regulator or earth strap."
+fr "Tension de charge sous consommateurs trop basse ({alt_avg:2}, min {alt_min:2}) : contrôlez alternateur, régulateur LIN ou masse."
+de "Ladespannung unter Last zu niedrig ({alt_avg:2}, Min. {alt_min:2}): Generator, LIN-Regler oder Masseband prüfen."
+limit alt_avg <= 15.2 else warn "Charging voltage reached {alt_avg:2}: above normal AGM/EFB range, check regulator and battery coding."
+fr "Tension de charge élevée ({alt_avg:2}) : au-dessus de la plage AGM/EFB normale, vérifiez régulateur et codage batterie."
+de "Ladespannung erreicht {alt_avg:2}: oberhalb des üblichen AGM/EFB-Bereichs, Regler und Batteriecodierung prüfen."
