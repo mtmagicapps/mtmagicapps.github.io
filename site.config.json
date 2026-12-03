@@ -71,7 +71,7 @@
         "best-elm327-adapter-vw-audi",
         "vag-diagnostics-without-subscription"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "path": "vag-scope/index.html",
@@ -88,7 +88,7 @@
         "vag-performance-timer-virtual-dyno-elm327",
         "vag-diagnostics-without-subscription"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "path": "vag-scope/check/index.html",
@@ -105,7 +105,7 @@
         "used-audi-a3-a4-a6-buying-checklist-obd",
         "used-skoda-octavia-seat-leon-buying-checklist"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     },
     {
       "path": "vag-scope/privacy.html",
@@ -121,7 +121,7 @@
       "jsonld": [
         "BreadcrumbList"
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-03"
     }
   ],
   "llms": {
