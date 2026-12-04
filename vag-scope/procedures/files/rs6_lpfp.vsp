@@ -5,20 +5,21 @@
 #   1.68.1 / 1.68.2 engine speed and engine load: one read serves both
 #   2.1.4 engaged gear of the gearbox
 # Three group reads in total. The fuel pressure feeds the `limit`, so it is read fast for the whole run and charted
-# in the report with the measuring window and its lowest reading; gear, engine speed and load (the waits) are read
-# fast while a wait watches them and about once a second otherwise, and drawn under the chart for context.
+# in the report with the measuring window and its lowest reading; gear, engine speed and load (the waits and the
+# pull window's stop condition) are read fast while watched and about once a second otherwise, and drawn under the
+# chart for context.
 # `driving`: the app frames it as a test on the road (phone in a holder, large layout, sounds). The last instruction
 # stays on screen during the pull, so it says the whole manoeuvre.
 
 procedure 1
-title "Low-pressure fuel pump, 2nd-gear pull - 5.0 V10 TFSI"
-fr "Pompe basse pression, accélération en 2e - 5.0 V10 TFSI"
-de "Niederdruck-Kraftstoffpumpe, Durchzug im 2. Gang - 5.0 V10 TFSI"
+title "Low-pressure fuel pump, 2nd or 3rd-gear pull - 5.0 V10 TFSI"
+fr "Pompe basse pression, accélération en 2e ou 3e - 5.0 V10 TFSI"
+de "Niederdruck-Kraftstoffpumpe, Durchzug 2./3. Gang - 5.0 V10 TFSI"
 author "VAG Scope"
-version 4
-description "Full-throttle pull in 2nd until the shift to 3rd. Under 3.5 bar: low-pressure pump too weak (high pressure not checked)."
-fr "Accélération à fond en 2e jusqu'au passage en 3e. Sous 3,5 bar : pompe basse pression trop faible (haute pression non contrôlée)."
-de "Volllast-Durchzug im 2. Gang bis zum Schalten in den 3. Gang. Unter 3,5 bar: Niederdruckpumpe zu schwach (Hochdruck nicht geprüft)."
+version 5
+description "Full-throttle pull in 2nd or 3rd past 6100 rpm until upshift or lift-off. Under 3.5 bar: low-pressure pump too weak (high pressure not checked)."
+fr "Accélération à fond en 2e ou 3e passé 6100 tr/min jusqu'au passage de rapport ou relâcher. Sous 3,5 bar : pompe basse pression trop faible (haute pression non contrôlée)."
+de "Volllast-Durchzug im 2. oder 3. Gang über 6100/min bis Hochschalten oder Gaswegnahme. Unter 3,5 bar: Niederdruckpumpe zu schwach (Hochdruck nicht geprüft)."
 applies to 01 "4F5910552"
 driving
 
@@ -26,9 +27,9 @@ needs warm engine
 needs "Fuel tank at least a quarter full"
 fr "Réservoir rempli au moins au quart"
 de "Tank mindestens zu einem Viertel gefüllt"
-needs "A closed road or a place where full acceleration to about 120 km/h is legal and safe"
-fr "Une route fermée ou un endroit où accélérer à fond jusqu'à environ 120 km/h est légal et sans danger"
-de "Abgesperrte Strecke oder Ort, an dem volles Beschleunigen bis ca. 120 km/h erlaubt und gefahrlos möglich ist"
+needs "A closed road or a place where full acceleration in 2nd (120 km/h) or 3rd (180 km/h) is legal and safe"
+fr "Une route fermée ou un endroit où accélérer à fond en 2e (120 km/h) ou 3e (180 km/h) est légal et sans danger"
+de "Abgesperrte Strecke oder Ort, an dem volles Beschleunigen im 2. (120 km/h) oder 3. Gang (180 km/h) erlaubt und sicher ist"
 
 value lpfp = 1.103.1 "Low-pressure fuel pressure"
 fr "Pression d'essence basse pression"
@@ -57,15 +58,15 @@ require idle >= 3 and idle <= 9 else "The fuel pressure reads {idle}, not a low-
 fr "La pression d'essence indique {idle}, pas une pression basse pression : cette procédure ne correspond pas à ce moteur."
 de "Der Kraftstoffdruck zeigt {idle}, keinen Niederdruckwert: diese Prozedur passt nicht zu diesem Motor."
 
-say "Manual mode (Tiptronic), 2nd gear below 2500 rpm. Road clear: floor it until the gearbox shifts to 3rd by itself, then lift off. Tap Done, then drive off."
-fr "Mode manuel (Tiptronic), 2e rapport sous 2500 tr/min. Voie libre : à fond jusqu'au passage seul en 3e, puis relâchez. Touchez Fait, puis partez."
-de "Manuell (Tiptronic), 2. Gang unter 2500/min. Freie Strecke: Vollgas bis zum automatischen Schalten in den 3. Gang, dann vom Gas gehen. Auf Fertig tippen und losfahren."
+say "Manual mode (Tiptronic), 2nd or 3rd gear below 2500 rpm. Road clear: floor it past 6100 rpm until upshift or lift-off. Tap Done, then drive off."
+fr "Mode manuel (Tiptronic), 2e ou 3e sous 2500 tr/min. Voie libre : à fond passé 6100 tr/min jusqu'au passage de rapport ou relâcher. Touchez Fait, puis partez."
+de "Manuell (Tiptronic), 2. oder 3. Gang unter 2500/min. Freie Strecke: Vollgas über 6100/min bis Hochschalten oder Gaswegnahme. Fertig tippen und losfahren."
 
-wait until gear = "2" and rpm < 2500 within 180 s
+wait until (gear = "2" or gear = "3") and rpm < 2500 within 180 s
 if timeout
-  stop "2nd gear below 2500 rpm not seen (gear {gear}, engine speed {rpm})."
-  fr "2e rapport sous 2500 tr/min non détecté (rapport {gear}, régime {rpm})."
-  de "2. Gang unter 2500/min nicht erkannt (Gang {gear}, Drehzahl {rpm})."
+  stop "2nd or 3rd gear below 2500 rpm not seen (gear {gear}, engine speed {rpm})."
+  fr "2e ou 3e rapport sous 2500 tr/min non détecté (rapport {gear}, régime {rpm})."
+  de "2. oder 3. Gang unter 2500/min nicht erkannt (Gang {gear}, Drehzahl {rpm})."
 end
 wait until load >= 70 within 120 s
 if timeout
@@ -73,23 +74,30 @@ if timeout
   fr "Pleine charge non détectée (charge moteur {load})."
   de "Volllast nicht erkannt (Motorlast {load})."
 end
-if gear != "2" or rpm >= 3000
-  stop "The pull must start in 2nd gear below 2500 rpm (gear {gear}, engine speed {rpm})."
-  fr "L'accélération doit partir en 2e sous 2500 tr/min (rapport {gear}, régime {rpm})."
-  de "Der Durchzug muss im 2. Gang unter 2500/min beginnen (Gang {gear}, Drehzahl {rpm})."
+let start_gear = gear
+if (start_gear != "2" and start_gear != "3") or rpm >= 3000
+  stop "The pull must start in 2nd or 3rd gear below 2500 rpm (gear {gear}, engine speed {rpm})."
+  fr "L'accélération doit partir en 2e ou 3e sous 2500 tr/min (rapport {gear}, régime {rpm})."
+  de "Der Durchzug muss im 2. oder 3. Gang unter 2500/min beginnen (Gang {gear}, Drehzahl {rpm})."
 end
 
-let low = minimum(lpfp, 8 s)
-wait until gear = "3" within 5 s
+let low = minimum(lpfp, until gear != start_gear or load < 50 within 20 s)
 if timeout
-  stop "No shift to 3rd during the measurement: keep the pedal floored until the gearbox shifts by itself, then run the test again."
-  fr "Pas de passage en 3e pendant la mesure : gardez la pédale à fond jusqu'au passage automatique, puis refaites le test."
-  de "Kein Hochschalten in den 3. Gang während der Messung: Vollgas halten, bis das Getriebe selbst schaltet, und Test wiederholen."
+  stop "Pull did not end within 20 s (gear {gear}, engine speed {rpm}, load {load})."
+  fr "L'accélération ne s'est pas terminée en 20 s (rapport {gear}, régime {rpm}, charge {load})."
+  de "Durchzug nach 20 s nicht beendet (Gang {gear}, Drehzahl {rpm}, Last {load})."
 end
+let peak_rpm = maximum(rpm, during low)
+require peak_rpm > 6100 else "Pull ended at {peak_rpm:0} (below 6100 rpm): keep the pedal floored past 6100 rpm, then run the test again."
+fr "Accélération terminée à {peak_rpm:0} (sous 6100 tr/min) : gardez la pédale à fond passé 6100 tr/min, puis refaites le test."
+de "Durchzug bei {peak_rpm:0} beendet (unter 6100/min): Vollgas über 6100/min halten und Test wiederholen."
 
 show "Fuel pressure at idle: {idle:2}."
 fr "Pression d'essence au ralenti : {idle:2}."
 de "Kraftstoffdruck im Leerlauf: {idle:2}."
+show "Pull in gear {start_gear:0}, peak engine speed: {peak_rpm:0}."
+fr "Accélération en rapport {start_gear:0}, régime maximal : {peak_rpm:0}."
+de "Durchzug im {start_gear:0}. Gang, Höchstdrehzahl: {peak_rpm:0}."
 limit low >= 3.5 else fail "The fuel pressure fell to {low:2} during the pull: the low-pressure fuel pump is too weak."
 fr "La pression d'essence est tombée à {low:2} pendant l'accélération : la pompe basse pression est trop faible."
 de "Der Kraftstoffdruck ist beim Durchzug auf {low:2} abgefallen: die Niederdruck-Kraftstoffpumpe ist zu schwach."

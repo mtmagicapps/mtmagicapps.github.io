@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Audi RS6 C6 V10 Low-Pressure Fuel Pump Test (.vsp) | VAG Scope</title>
-  <meta name="description" content="Free read-only VAG Scope .vsp procedure for Audi RS6 C6 5.0 V10 TFSI: logs TP 2.0 low-side fuel pressure on a 2nd-gear pull against a 3.5 bar floor.">
+  <meta name="description" content="Free read-only VAG Scope .vsp procedure for Audi RS6 C6 5.0 V10 TFSI: logs TP 2.0 low-side fuel pressure in 2nd or 3rd past 6,100 rpm (3.5 bar floor).">
   <meta name="theme-color" content="#0b3f4b">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
@@ -24,15 +24,15 @@
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://mtmagicapps.github.io/vag-scope/procedures/rs6-lpfp/">
   <meta property="og:title" content="Audi RS6 C6 V10 Low-Pressure Fuel Pump Test (.vsp) | VAG Scope">
-  <meta property="og:description" content="Free read-only VAG Scope .vsp procedure for Audi RS6 C6 5.0 V10 TFSI: logs TP 2.0 low-side fuel pressure on a 2nd-gear pull against a 3.5 bar floor.">
+  <meta property="og:description" content="Free read-only VAG Scope .vsp procedure for Audi RS6 C6 5.0 V10 TFSI: logs TP 2.0 low-side fuel pressure in 2nd or 3rd past 6,100 rpm (3.5 bar floor).">
   <meta property="og:image" content="https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope: check a used VW, Audi, Seat or Škoda before you buy">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Low-pressure fuel pump, 2nd-gear pull - 5.0 V10 TFSI","description":"Free read-only VAG Scope .vsp procedure for Audi RS6 C6 5.0 V10 TFSI: logs TP 2.0 low-side fuel pressure on a 2nd-gear pull against a 3.5 bar floor.","inLanguage":"en","datePublished":"2026-12-03","dateModified":"2026-12-03","url":"https://mtmagicapps.github.io/vag-scope/procedures/rs6-lpfp/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Procedures & presets","item":"https://mtmagicapps.github.io/vag-scope/procedures/"},{"@type":"ListItem","position":3,"name":"Low-pressure fuel pump, 2nd-gear pull - 5.0 V10 TFSI","item":"https://mtmagicapps.github.io/vag-scope/procedures/rs6-lpfp/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to touch the phone screen while accelerating?","acceptedAnswer":{"@type":"Answer","text":"No. Every confirmation tap happens while parked. Once you select manual 2nd gear below 2,500 rpm and floor the throttle, VAG Scope detects full load, records the 8-second pressure window and confirms the automatic upshift to 3rd by itself."}},{"@type":"Question","name":"Why check low-side pressure at 3.5 bar instead of idle?","acceptedAnswer":{"@type":"Answer","text":"Weak in-tank pumps on the twin-turbo V10 often hold a healthy 5 to 6 bar at idle when fuel flow is tiny, then collapse below 3.5 bar near redline when injector demand peaks."}},{"@type":"Question","name":"Does this procedure write anything to the ECU or gearbox?","acceptedAnswer":{"@type":"Answer","text":"Never. VAG Scope .vsp procedures are read-only by design: the script only reads three TP 2.0 measuring blocks across modules 01 and 02 and generates a timestamped chart report."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Low-pressure fuel pump, 2nd or 3rd-gear pull - 5.0 V10 TFSI","description":"Free read-only VAG Scope .vsp procedure for Audi RS6 C6 5.0 V10 TFSI: logs TP 2.0 low-side fuel pressure in 2nd or 3rd past 6,100 rpm (3.5 bar floor).","inLanguage":"en","datePublished":"2026-12-03","dateModified":"2026-12-03","url":"https://mtmagicapps.github.io/vag-scope/procedures/rs6-lpfp/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Procedures & presets","item":"https://mtmagicapps.github.io/vag-scope/procedures/"},{"@type":"ListItem","position":3,"name":"Low-pressure fuel pump, 2nd or 3rd-gear pull - 5.0 V10 TFSI","item":"https://mtmagicapps.github.io/vag-scope/procedures/rs6-lpfp/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to touch the phone screen while accelerating?","acceptedAnswer":{"@type":"Answer","text":"No. Every confirmation tap happens while parked. Once you select manual 2nd or 3rd gear below 2,500 rpm and floor the throttle, VAG Scope detects full load, records low-side fuel pressure until upshift or lift-off, and verifies that peak engine speed exceeded 6,100 rpm by itself."}},{"@type":"Question","name":"Why check low-side pressure at 3.5 bar instead of idle?","acceptedAnswer":{"@type":"Answer","text":"Weak in-tank pumps on the twin-turbo V10 often hold a healthy 5 to 6 bar at idle when fuel flow is tiny, then collapse below 3.5 bar near redline when injector demand peaks."}},{"@type":"Question","name":"Does this procedure write anything to the ECU or gearbox?","acceptedAnswer":{"@type":"Answer","text":"Never. VAG Scope .vsp procedures are read-only by design: the script only reads three TP 2.0 measuring blocks across modules 01 and 02 and generates a timestamped chart report."}}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -61,9 +61,9 @@
   <main id="main">
     <article class="wrap doc procedure-page">
       <p class="doc-back"><a href="/vag-scope/procedures/">← All procedures &amp; presets</a></p>
-      <h1>Low-pressure fuel pump, 2nd-gear pull - 5.0 V10 TFSI</h1>
-      <p class="guide-meta">Updated <time datetime="2026-12-03">3 December 2026</time> · Protocol: CAN TP 2.0 · Author: VAG Scope (v4)</p>
-      <p class="answer">Logs tank-side fuel pressure on the Audi RS6 C6 (4F, BUH 5.0 V10 TFSI) across engine 01 and gearbox 02 during a full-throttle 2nd-gear pull to catch starving in-tank pumps before lean misfires appear.</p>
+      <h1>Low-pressure fuel pump, 2nd or 3rd-gear pull - 5.0 V10 TFSI</h1>
+      <p class="guide-meta">Updated <time datetime="2026-12-03">3 December 2026</time> · Protocol: CAN TP 2.0 · Author: VAG Scope (v5)</p>
+      <p class="answer">Logs tank-side fuel pressure on the Audi RS6 C6 (4F, BUH 5.0 V10 TFSI) across engine 01 and gearbox 02 during a full-throttle 2nd or 3rd-gear pull past 6,100 rpm to catch starving in-tank pumps before lean misfires appear.</p>
       <div class="dl-row">
         <a class="cta" href="/vag-scope/procedures/files/rs6_lpfp.vsp" download="rs6_lpfp.vsp">Download .vsp file (rs6_lpfp.vsp)</a>
       </div>
@@ -73,7 +73,7 @@
       <ul>
         <li>01.103.1 Low-pressure fuel pressure (bar, fast polling)</li>
         <li>01.068.1 Engine speed (rpm) &amp; 01.068.2 Engine load (%)</li>
-        <li>02.001.4 Tiptronic engaged gear (verifies 2nd-to-3rd shift)</li>
+        <li>02.001.4 Tiptronic engaged gear (2nd or 3rd gear start, auto-ends on upshift or lift-off)</li>
       </ul>
       <h2>Inspectable .vsp source (read-only by construction)</h2>
       <p>Every .vsp file is plain UTF-8 text. The interpreter can only read measuring blocks and UDS DIDs: the language contains no write command, no loop, and every wait carries an explicit timeout.</p>
@@ -84,20 +84,21 @@
 #   1.68.1 / 1.68.2 engine speed and engine load: one read serves both
 #   2.1.4 engaged gear of the gearbox
 # Three group reads in total. The fuel pressure feeds the `limit`, so it is read fast for the whole run and charted
-# in the report with the measuring window and its lowest reading; gear, engine speed and load (the waits) are read
-# fast while a wait watches them and about once a second otherwise, and drawn under the chart for context.
+# in the report with the measuring window and its lowest reading; gear, engine speed and load (the waits and the
+# pull window's stop condition) are read fast while watched and about once a second otherwise, and drawn under the
+# chart for context.
 # `driving`: the app frames it as a test on the road (phone in a holder, large layout, sounds). The last instruction
 # stays on screen during the pull, so it says the whole manoeuvre.
 
 procedure 1
-title &quot;Low-pressure fuel pump, 2nd-gear pull - 5.0 V10 TFSI&quot;
-fr &quot;Pompe basse pression, accélération en 2e - 5.0 V10 TFSI&quot;
-de &quot;Niederdruck-Kraftstoffpumpe, Durchzug im 2. Gang - 5.0 V10 TFSI&quot;
+title &quot;Low-pressure fuel pump, 2nd or 3rd-gear pull - 5.0 V10 TFSI&quot;
+fr &quot;Pompe basse pression, accélération en 2e ou 3e - 5.0 V10 TFSI&quot;
+de &quot;Niederdruck-Kraftstoffpumpe, Durchzug 2./3. Gang - 5.0 V10 TFSI&quot;
 author &quot;VAG Scope&quot;
-version 4
-description &quot;Full-throttle pull in 2nd until the shift to 3rd. Under 3.5 bar: low-pressure pump too weak (high pressure not checked).&quot;
-fr &quot;Accélération à fond en 2e jusqu'au passage en 3e. Sous 3,5 bar : pompe basse pression trop faible (haute pression non contrôlée).&quot;
-de &quot;Volllast-Durchzug im 2. Gang bis zum Schalten in den 3. Gang. Unter 3,5 bar: Niederdruckpumpe zu schwach (Hochdruck nicht geprüft).&quot;
+version 5
+description &quot;Full-throttle pull in 2nd or 3rd past 6100 rpm until upshift or lift-off. Under 3.5 bar: low-pressure pump too weak (high pressure not checked).&quot;
+fr &quot;Accélération à fond en 2e ou 3e passé 6100 tr/min jusqu'au passage de rapport ou relâcher. Sous 3,5 bar : pompe basse pression trop faible (haute pression non contrôlée).&quot;
+de &quot;Volllast-Durchzug im 2. oder 3. Gang über 6100/min bis Hochschalten oder Gaswegnahme. Unter 3,5 bar: Niederdruckpumpe zu schwach (Hochdruck nicht geprüft).&quot;
 applies to 01 &quot;4F5910552&quot;
 driving
 
@@ -105,9 +106,9 @@ needs warm engine
 needs &quot;Fuel tank at least a quarter full&quot;
 fr &quot;Réservoir rempli au moins au quart&quot;
 de &quot;Tank mindestens zu einem Viertel gefüllt&quot;
-needs &quot;A closed road or a place where full acceleration to about 120 km/h is legal and safe&quot;
-fr &quot;Une route fermée ou un endroit où accélérer à fond jusqu'à environ 120 km/h est légal et sans danger&quot;
-de &quot;Abgesperrte Strecke oder Ort, an dem volles Beschleunigen bis ca. 120 km/h erlaubt und gefahrlos möglich ist&quot;
+needs &quot;A closed road or a place where full acceleration in 2nd (120 km/h) or 3rd (180 km/h) is legal and safe&quot;
+fr &quot;Une route fermée ou un endroit où accélérer à fond en 2e (120 km/h) ou 3e (180 km/h) est légal et sans danger&quot;
+de &quot;Abgesperrte Strecke oder Ort, an dem volles Beschleunigen im 2. (120 km/h) oder 3. Gang (180 km/h) erlaubt und sicher ist&quot;
 
 value lpfp = 1.103.1 &quot;Low-pressure fuel pressure&quot;
 fr &quot;Pression d'essence basse pression&quot;
@@ -136,15 +137,15 @@ require idle &gt;= 3 and idle &lt;= 9 else &quot;The fuel pressure reads {idle},
 fr &quot;La pression d'essence indique {idle}, pas une pression basse pression : cette procédure ne correspond pas à ce moteur.&quot;
 de &quot;Der Kraftstoffdruck zeigt {idle}, keinen Niederdruckwert: diese Prozedur passt nicht zu diesem Motor.&quot;
 
-say &quot;Manual mode (Tiptronic), 2nd gear below 2500 rpm. Road clear: floor it until the gearbox shifts to 3rd by itself, then lift off. Tap Done, then drive off.&quot;
-fr &quot;Mode manuel (Tiptronic), 2e rapport sous 2500 tr/min. Voie libre : à fond jusqu'au passage seul en 3e, puis relâchez. Touchez Fait, puis partez.&quot;
-de &quot;Manuell (Tiptronic), 2. Gang unter 2500/min. Freie Strecke: Vollgas bis zum automatischen Schalten in den 3. Gang, dann vom Gas gehen. Auf Fertig tippen und losfahren.&quot;
+say &quot;Manual mode (Tiptronic), 2nd or 3rd gear below 2500 rpm. Road clear: floor it past 6100 rpm until upshift or lift-off. Tap Done, then drive off.&quot;
+fr &quot;Mode manuel (Tiptronic), 2e ou 3e sous 2500 tr/min. Voie libre : à fond passé 6100 tr/min jusqu'au passage de rapport ou relâcher. Touchez Fait, puis partez.&quot;
+de &quot;Manuell (Tiptronic), 2. oder 3. Gang unter 2500/min. Freie Strecke: Vollgas über 6100/min bis Hochschalten oder Gaswegnahme. Fertig tippen und losfahren.&quot;
 
-wait until gear = &quot;2&quot; and rpm &lt; 2500 within 180 s
+wait until (gear = &quot;2&quot; or gear = &quot;3&quot;) and rpm &lt; 2500 within 180 s
 if timeout
-  stop &quot;2nd gear below 2500 rpm not seen (gear {gear}, engine speed {rpm}).&quot;
-  fr &quot;2e rapport sous 2500 tr/min non détecté (rapport {gear}, régime {rpm}).&quot;
-  de &quot;2. Gang unter 2500/min nicht erkannt (Gang {gear}, Drehzahl {rpm}).&quot;
+  stop &quot;2nd or 3rd gear below 2500 rpm not seen (gear {gear}, engine speed {rpm}).&quot;
+  fr &quot;2e ou 3e rapport sous 2500 tr/min non détecté (rapport {gear}, régime {rpm}).&quot;
+  de &quot;2. oder 3. Gang unter 2500/min nicht erkannt (Gang {gear}, Drehzahl {rpm}).&quot;
 end
 wait until load &gt;= 70 within 120 s
 if timeout
@@ -152,23 +153,30 @@ if timeout
   fr &quot;Pleine charge non détectée (charge moteur {load}).&quot;
   de &quot;Volllast nicht erkannt (Motorlast {load}).&quot;
 end
-if gear != &quot;2&quot; or rpm &gt;= 3000
-  stop &quot;The pull must start in 2nd gear below 2500 rpm (gear {gear}, engine speed {rpm}).&quot;
-  fr &quot;L'accélération doit partir en 2e sous 2500 tr/min (rapport {gear}, régime {rpm}).&quot;
-  de &quot;Der Durchzug muss im 2. Gang unter 2500/min beginnen (Gang {gear}, Drehzahl {rpm}).&quot;
+let start_gear = gear
+if (start_gear != &quot;2&quot; and start_gear != &quot;3&quot;) or rpm &gt;= 3000
+  stop &quot;The pull must start in 2nd or 3rd gear below 2500 rpm (gear {gear}, engine speed {rpm}).&quot;
+  fr &quot;L'accélération doit partir en 2e ou 3e sous 2500 tr/min (rapport {gear}, régime {rpm}).&quot;
+  de &quot;Der Durchzug muss im 2. oder 3. Gang unter 2500/min beginnen (Gang {gear}, Drehzahl {rpm}).&quot;
 end
 
-let low = minimum(lpfp, 8 s)
-wait until gear = &quot;3&quot; within 5 s
+let low = minimum(lpfp, until gear != start_gear or load &lt; 50 within 20 s)
 if timeout
-  stop &quot;No shift to 3rd during the measurement: keep the pedal floored until the gearbox shifts by itself, then run the test again.&quot;
-  fr &quot;Pas de passage en 3e pendant la mesure : gardez la pédale à fond jusqu'au passage automatique, puis refaites le test.&quot;
-  de &quot;Kein Hochschalten in den 3. Gang während der Messung: Vollgas halten, bis das Getriebe selbst schaltet, und Test wiederholen.&quot;
+  stop &quot;Pull did not end within 20 s (gear {gear}, engine speed {rpm}, load {load}).&quot;
+  fr &quot;L'accélération ne s'est pas terminée en 20 s (rapport {gear}, régime {rpm}, charge {load}).&quot;
+  de &quot;Durchzug nach 20 s nicht beendet (Gang {gear}, Drehzahl {rpm}, Last {load}).&quot;
 end
+let peak_rpm = maximum(rpm, during low)
+require peak_rpm &gt; 6100 else &quot;Pull ended at {peak_rpm:0} (below 6100 rpm): keep the pedal floored past 6100 rpm, then run the test again.&quot;
+fr &quot;Accélération terminée à {peak_rpm:0} (sous 6100 tr/min) : gardez la pédale à fond passé 6100 tr/min, puis refaites le test.&quot;
+de &quot;Durchzug bei {peak_rpm:0} beendet (unter 6100/min): Vollgas über 6100/min halten und Test wiederholen.&quot;
 
 show &quot;Fuel pressure at idle: {idle:2}.&quot;
 fr &quot;Pression d'essence au ralenti : {idle:2}.&quot;
 de &quot;Kraftstoffdruck im Leerlauf: {idle:2}.&quot;
+show &quot;Pull in gear {start_gear:0}, peak engine speed: {peak_rpm:0}.&quot;
+fr &quot;Accélération en rapport {start_gear:0}, régime maximal : {peak_rpm:0}.&quot;
+de &quot;Durchzug im {start_gear:0}. Gang, Höchstdrehzahl: {peak_rpm:0}.&quot;
 limit low &gt;= 3.5 else fail &quot;The fuel pressure fell to {low:2} during the pull: the low-pressure fuel pump is too weak.&quot;
 fr &quot;La pression d'essence est tombée à {low:2} pendant l'accélération : la pompe basse pression est trop faible.&quot;
 de &quot;Der Kraftstoffdruck ist beim Durchzug auf {low:2} abgefallen: die Niederdruck-Kraftstoffpumpe ist zu schwach.&quot;</code></pre>
@@ -176,7 +184,7 @@ de &quot;Der Kraftstoffdruck ist beim Durchzug auf {low:2} abgefallen: die Niede
       <p class="peer-links"><a href="/vag-scope/models/audi-a6-c6/">Audi A6 / RS6 (C6) (2004-2011)</a></p>
       <h2>Frequently asked questions</h2>
       <div class="faq-list">
-        <details data-faq><summary>Do I need to touch the phone screen while accelerating?</summary><p>No. Every confirmation tap happens while parked. Once you select manual 2nd gear below 2,500 rpm and floor the throttle, VAG Scope detects full load, records the 8-second pressure window and confirms the automatic upshift to 3rd by itself.</p></details>
+        <details data-faq><summary>Do I need to touch the phone screen while accelerating?</summary><p>No. Every confirmation tap happens while parked. Once you select manual 2nd or 3rd gear below 2,500 rpm and floor the throttle, VAG Scope detects full load, records low-side fuel pressure until upshift or lift-off, and verifies that peak engine speed exceeded 6,100 rpm by itself.</p></details>
         <details data-faq><summary>Why check low-side pressure at 3.5 bar instead of idle?</summary><p>Weak in-tank pumps on the twin-turbo V10 often hold a healthy 5 to 6 bar at idle when fuel flow is tiny, then collapse below 3.5 bar near redline when injector demand peaks.</p></details>
         <details data-faq><summary>Does this procedure write anything to the ECU or gearbox?</summary><p>Never. VAG Scope .vsp procedures are read-only by design: the script only reads three TP 2.0 measuring blocks across modules 01 and 02 and generates a timestamped chart report.</p></details>
       </div>
