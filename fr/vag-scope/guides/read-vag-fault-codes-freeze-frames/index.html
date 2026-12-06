@@ -19,7 +19,7 @@
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/guides/read-vag-fault-codes-freeze-frames/">
   <meta property="og:type" content="article">
-  <meta property="article:modified_time" content="2026-12-02">
+  <meta property="article:modified_time" content="2026-12-06">
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/">
@@ -30,7 +30,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope : vérifiez une VW, Audi, Seat ou Škoda d’occasion avant de l’acheter">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Codes défaut VW et Audi : les lire et savoir où chercher","description":"Lire les codes défaut VW, Audi, Seat, Škoda sur tous les calculateurs, comprendre le kilométrage et les valeurs enregistrés, et quand effacer.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Codes défaut VW et Audi : les lire et savoir où chercher","description":"Lire les codes défaut VW, Audi, Seat, Škoda sur tous les calculateurs, comprendre le kilométrage et les valeurs enregistrés, et quand effacer.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-06","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Codes défaut VW et Audi : les lire et savoir où chercher","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Pourquoi mon lecteur OBD dit « aucun défaut » avec le voyant ABS allumé ?","acceptedAnswer":{"@type":"Answer","text":"Parce qu'il ne lit que le moteur. Il faut une appli qui parle TP 2.0 ou UDS pour interroger l'ABS."}},{"@type":"Question","name":"Peut-on rouler avec un défaut ?","acceptedAnswer":{"@type":"Answer","text":"Voyant orange fixe, en général oui, jusqu'au garage et sans insister. Voyant rouge ou moteur orange clignotant : on lève le pied et on s'arrête."}},{"@type":"Question","name":"Un défaut peut-il venir du boîtier ?","acceptedAnswer":{"@type":"Answer","text":"Un mauvais adaptateur invente rarement un défaut, mais il fait tomber le scan ou rate des calculateurs. Refaites la lecture avec un boîtier correct ."}}]}</script>
   <!-- /build:head -->
@@ -62,15 +62,15 @@
     <article class="wrap doc guide">
       <p class="doc-back"><a href="/fr/vag-scope/guides/">← Tous les guides</a></p>
       <h1>Codes défaut VW et Audi : les lire et savoir où chercher</h1>
-      <p class="guide-meta">Mis à jour le <time datetime="2026-12-02">2 décembre 2026</time></p>
+      <p class="guide-meta">Mis à jour le <time datetime="2026-12-06">6 décembre 2026</time></p>
       <p class="answer">Lisez les défauts de toute la voiture, pas seulement du moteur, et regardez pour chacun le kilométrage, les conditions et le nombre d'apparitions enregistrés. C'est ce qui sépare une panne en cours d'un vieux souvenir. Sauvegardez le rapport avant d'effacer : après, ces informations sont perdues.</p>
       <h2 id="que-veut-dire-un-code-defaut">Que veut dire un code défaut ?</h2>
       <p>Qu'une valeur est sortie de ce que le calculateur attendait, rien de plus. « Pression de suralimentation trop faible » peut venir d'une durite fendue, d'un capteur, de la N75 ou du turbo. Celui qui change le turbo sur la seule foi du code se trompe souvent.</p>
       <p>Lisez donc toute la voiture. Une batterie à plat laisse des sous-tensions dans dix calculateurs, et un capteur de roue fichu côté ABS fait râler la boîte.</p>
       <h2 id="qu-est-ce-que-le-contexte-d-un-defaut">Qu'est-ce que le contexte d'un défaut ?</h2>
-      <p>Beaucoup de calculateurs notent, au moment du défaut, le kilométrage, le régime, la température d'eau, le nombre d'apparitions et parfois la date. On parle aussi de freeze frame.</p>
+      <p>Beaucoup de calculateurs notent, au moment du défaut, le kilométrage, le régime, la température d'eau, la priorité, le compteur de fréquence d'apparition, le compteur de réinitialisation et parfois la date. On parle aussi de freeze frame.</p>
       <p>Un défaut apparu une fois à 40 000 km sur une voiture de 180 000 : on l'oublie. Le même quarante fois depuis le mois dernier, toujours à froid : on tient une piste.</p>
-      <p>Deux cas particuliers. Un défaut noté à un kilométrage supérieur au compteur est une contradiction, voyez le <a href="/fr/vag-scope/guides/used-car-mileage-check/">guide du kilométrage</a>. Et une date en l'an 2000 veut en général dire que le module n'a jamais eu l'heure.</p>
+      <p>Deux cas particuliers. Un défaut noté à un kilométrage supérieur au compteur est une contradiction, voyez le <a href="/fr/vag-scope/guides/used-car-mileage-check/">guide du kilométrage</a>. Et une date en l'an 2000 ou antérieure à l'année-modèle de la voiture (signalée automatiquement par VAG Scope sur la fiche du défaut) veut en général dire que le module n'a jamais eu l'heure ou a subi une coupure batterie.</p>
       <h2 id="dans-quel-ordre-traiter-les-defauts">Dans quel ordre traiter les défauts ?</h2>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">Ce que vous voyez</th><th scope="col">Par quoi commencer</th></tr></thead>

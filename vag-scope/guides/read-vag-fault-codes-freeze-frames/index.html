@@ -19,7 +19,7 @@
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/guides/read-vag-fault-codes-freeze-frames/">
   <meta property="og:type" content="article">
-  <meta property="article:modified_time" content="2026-12-02">
+  <meta property="article:modified_time" content="2026-12-06">
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://mtmagicapps.github.io/vag-scope/guides/read-vag-fault-codes-freeze-frames/">
@@ -30,7 +30,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope: check a used VW, Audi, Seat or Škoda before you buy">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Reading VW and Audi fault codes with freeze frames","description":"How to read VAG fault codes across every control unit, what a freeze frame tells you, where to look first, and why clearing a fault fixes nothing.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/vag-scope/guides/read-vag-fault-codes-freeze-frames/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Reading VW and Audi fault codes with freeze frames","description":"How to read VAG fault codes across every control unit, what a freeze frame tells you, where to look first, and why clearing a fault fixes nothing.","inLanguage":"en","datePublished":"2026-12-02","dateModified":"2026-12-06","url":"https://mtmagicapps.github.io/vag-scope/guides/read-vag-fault-codes-freeze-frames/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Reading VW and Audi fault codes with freeze frames","item":"https://mtmagicapps.github.io/vag-scope/guides/read-vag-fault-codes-freeze-frames/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does my OBD reader show no fault with the ABS light on?","acceptedAnswer":{"@type":"Answer","text":"It only reads the engine. The ABS answers over TP 2.0 or UDS."}},{"@type":"Question","name":"Can I drive with a fault stored?","acceptedAnswer":{"@type":"Answer","text":"With a steady amber light, usually to a garage and gently. With a red light or a flashing engine light, stop."}},{"@type":"Question","name":"Can an adapter cause faults?","acceptedAnswer":{"@type":"Answer","text":"A poor one mostly drops the scan or misses units. Read again with a better adapter before you conclude."}}]}</script>
   <!-- /build:head -->
@@ -62,15 +62,15 @@
     <article class="wrap doc guide">
       <p class="doc-back"><a href="/vag-scope/guides/">← All guides</a></p>
       <h1>Reading VW and Audi fault codes with freeze frames</h1>
-      <p class="guide-meta">Updated <time datetime="2026-12-02">2 December 2026</time></p>
+      <p class="guide-meta">Updated <time datetime="2026-12-06">6 December 2026</time></p>
       <p class="answer">Read the fault memory of every control unit, not just the engine, and look at the freeze frame of each fault: the mileage, the values and the counters stored when it happened. Export the report before you clear anything, because clearing erases that evidence and does not repair the cause.</p>
       <h2 id="what-does-a-vw-or-audi-fault-code-mean">What does a VW or Audi fault code mean?</h2>
       <p>A control unit stores a fault when a value it watches leaves its limits. &quot;Boost pressure too low&quot; says what the unit measured. It does not say whether the hose split, the sensor drifted or the turbo is tired. The fault tells you where to start looking.</p>
       <p>That is why one fault read in one unit is rarely enough. A weak battery alone can leave a dozen undervoltage entries across the car, and a wheel speed fault in the ABS can explain the gearbox's complaint. Scan the whole car first.</p>
       <h2 id="what-is-a-freeze-frame">What is a freeze frame?</h2>
-      <p>When the fault is stored, many units save a small picture of the moment: mileage, engine speed, coolant temperature, a counter of how often it happened, sometimes a date. Not all do, and many do not know the correct date.</p>
+      <p>When the fault is stored, many units save a small picture of the moment: mileage, engine speed, coolant temperature, fault priority, a frequency counter of how often it happened, a reset counter, and sometimes a date. Not all do, and many do not know the correct date.</p>
       <p>Three questions make that picture useful. Was the mileage recent, or is it a fault from three years ago? Did it happen cold, hot, at idle or under load? Has it happened once or forty times? A single event at 40,000 km on a car now at 180,000 is history. Forty events this week is a job.</p>
-      <p>Two counters need care. A mileage above today's odometer is a hard contradiction, explained in the <a href="/vag-scope/guides/used-car-mileage-check/">mileage guide</a>. A date in the year 2000 is usually just a unit that never learned the time.</p>
+      <p>Two counters need care. A mileage above today's odometer is a hard contradiction, explained in the <a href="/vag-scope/guides/used-car-mileage-check/">mileage guide</a>. A date in the year 2000, or any date earlier than the car's own model year (which VAG Scope flags automatically on the fault sheet), is usually just a unit that never learned the time or lost battery power.</p>
       <h2 id="which-fault-should-you-look-at-first">Which fault should you look at first?</h2>
       <div class="table-wrap"><table>
         <thead><tr><th scope="col">What you see</th><th scope="col">Start with</th></tr></thead>

@@ -40,7 +40,7 @@
   "auto_h": "Aussi sur l’écran de la voiture",
   "auto_p": "Affichez jusqu’à quatre valeurs en direct via Android Auto, chacune avec son min et son max. Apple CarPlay arrive avec la version iPhone.",
   "tab_carplay": "Apple CarPlay (bientôt)",
-  "compat": "Fonctionne avec un adaptateur ELM327 Bluetooth sur les voitures en TP 2.0 (environ 2004-2010) ou en UDS sur CAN 11 bits et 29 bits (environ 2012 et après, dont MEB et MQB-evo), et celles qui mélangent les deux. Android 9 ou plus récent, en français et en anglais ; une version iPhone suivra. Testée sur de vraies voitures, d’une Audi RS6 de 2010 (TP 2.0) aux voitures UDS récentes.",
+  "compat": "Fonctionne avec un adaptateur ELM327 Bluetooth sur les voitures en TP 2.0 (environ 2004-2010) ou en UDS sur CAN 11 bits et 29 bits (environ 2012 et après, dont MEB et MQB-evo), et celles qui mélangent les deux. Android 9 ou plus récent, en français, anglais et allemand ; une version iPhone suivra. Testée sur de vraies voitures, d’une Audi RS6 de 2010 (TP 2.0) aux voitures UDS récentes.",
   "mi_h": "Compteur trafiqué ? Comparez-le à la mémoire de la voiture.",
   "mi_p1": "VAG Scope lit la distance enregistrée dans chaque calculateur qui en garde une, la compare au tableau de bord et montre son raisonnement : quels calculateurs concordent, lesquels non, et la marge retenue.",
   "mi_p3": "La vérification du VIN fait de même pour l’identité de la voiture : elle compare le VIN du pare-brise, de l’autocollant et de la carrosserie au VIN enregistré dans chaque calculateur, et signale tout calculateur venu d’une autre voiture. Le bilan de santé enchaîne les deux avec les codes défaut en une touche et un seul rapport PDF signé.",

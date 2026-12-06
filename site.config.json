@@ -98,7 +98,7 @@
         "vag-performance-timer-virtual-dyno-elm327",
         "vag-diagnostics-without-subscription"
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-06"
     },
     {
       "path": "vag-scope/check/index.html",
@@ -131,7 +131,7 @@
       "jsonld": [
         "BreadcrumbList"
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-06"
     }
   ],
   "llms": {
@@ -141,7 +141,7 @@
       "Features: health check (fault codes, mileage and VIN in one run and one signed PDF report), mileage check (odometer against the distance stored in each control unit), VIN check, control-unit scan and advanced identification, fault codes with freeze frames and where to look, searchable live data, dashboards (also on Android Auto), Performance Hub (0-500 km/h timing with 100 Hz OBD + phone IMU sensor fusion, virtual dyno, shareable JPG cards and signed PDFs, no GPS used), coding, long coding, gateway installation list, adaptation, basic settings with guided functions, output tests, community procedures, four demo cars.",
       "Results are indicative: the app never says a car is genuine or that its mileage is correct.",
       "Privacy & offline: works 100% offline, even in an underground garage with no mobile signal. No network permission, no account, no advertising, no analytics.",
-      "Platforms: Android 9 or later, available on Google Play since 3 December 2026 (version 1.0.0). An iPhone version with Apple CarPlay is planned.",
+      "Platforms: Android 9 or later, available on Google Play since 3 December 2026 (current version 1.0.1). An iPhone version with Apple CarPlay is planned.",
       "Languages: English, French and German.",
       "Price: one payment on Google Play (€11.99 in France, VAT included; €9.99 before VAT, so the final price depends on the country), unlimited VINs, no subscription, no credits, no in-app purchase.",
       "Publisher: mtmagicapps, published by DS ECOM (France). Not affiliated with Volkswagen AG, Audi AG, SEAT, S.A. or ŠKODA AUTO a.s."

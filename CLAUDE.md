@@ -16,20 +16,20 @@ file left outside it.
 
 Every change is held to it and checked in a browser before it is called done.
 
-- **Performance**: no script on a page that does not need one (`site.js` only for the contact form and the carousel, `models.js` only on the models hub
-  and the QR page, loaded with `defer`; language memory is inline in `<head>`); screenshots through `srcset` (`tools/images.sh` makes
+- **Performance**: no script on a page that does not need one (`site.js` only for the contact form and the carousel, `models.js` only on the models hub,
+  faults hub and the QR page, loaded with `defer`; language memory is inline in `<head>`); screenshots through `srcset` (`tools/images.sh` makes
   the 400/800 variants) with `width`/`height`; only the hero images load eagerly; no layout shift; no third-party request, script, font or tracker; nothing shipped
   that a page does not use. Measure LCP and CLS on the page you changed.
 - **SEO** (the build audits every page: one `h1`, no skipped heading level, unique titles and descriptions, canonical,
   hreflang, valid JSON-LD, alt text, internal links): a title under 60 characters, keyword first, ending
   `| VAG Scope` (the home page ends `| mtmagicapps`, the
-  changelog has no ending); a description under 155 characters; French copy through `i18n/fr.json` (never hand-edit `fr/`); internal links to and from new pages; every
-  new page listed in `site.config.json`, so it gets canonical, hreflang, Open Graph and the sitemap (guides and car pages are
+  changelog has no ending); a description under 155 characters; French and German copy through `i18n/{fr,de}.json` (never hand-edit `fr/` or `de/`); internal links to and from new pages; every
+  new page listed in `site.config.json`, so it gets canonical, hreflang, Open Graph and the sitemap (guides, car pages, procedures and fault-code pages are
   added by the build). Every page but the 404 is indexable.
 - **GEO**: all text in the HTML, the direct answer first, the fixed product sentence and facts from `site.config.json`,
   structured data only for what the page shows. FAQ items are `<details data-faq>` on pages, and in a guide an h2 "Frequently
-  asked questions" / "Questions fréquentes" with one h3 per question (the build fails on a guide without it).
-- **UI**: the tokens and components of `assets/site.css`; checked at 375 px and 1280 px, in English and French, with no
+  asked questions" / "Questions fréquentes" / "Häufige Fragen" with one h3 per question (the build fails on a guide without it).
+- **UI**: the tokens and components of `assets/site.css`; checked at 375 px and 1280 px, in English, French and German, with no
   horizontal scroll; visible focus; reduced motion respected.
   Boxes get a tint and a thin full border, never a thick bar down one side. Design-hook findings: fix the real ones; a false
   positive is recorded with its measurements in `.impeccable/config.json`. Known and left as is: `dark-glow` (#0a2a32) fires on

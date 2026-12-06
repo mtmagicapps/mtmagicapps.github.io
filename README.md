@@ -59,9 +59,9 @@ already printed in reports keep working.
 - `index.html`, `vag-scope/index.html`: the pages. `vag-scope/check/`: landing page for the QR code on shared reports.
   `llms.txt` also lists the model pages.
 - `assets/site.css`: styles. `assets/site.js`: car-screen carousel and mailto contact form; `assets/models.js`: the
-  car filter of the models hub and the QR page (the EN/FR choice is
+  offline filter of the models hub, faults hub and the QR page (the EN/FR/DE choice is
   remembered by a small script the build writes inline in each page's `<head>`).
-- `vag-scope/adapters.json`: recommended adapters (name, EN/FR note, sellers with an affiliate flag), rendered by the
+- `vag-scope/adapters.json`: recommended adapters (name, EN/FR/DE note, sellers with an affiliate flag), rendered by the
   build; affiliate links get `rel="sponsored"` and a visible label.
 - `tools/images.sh`: 400/800 px variants of the phone screenshots. `tools/og-card.py`: the EN/FR link-preview cards
   (`assets/img/og-vag-scope-{en,fr}.jpg`).
