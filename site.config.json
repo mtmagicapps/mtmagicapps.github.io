@@ -1,5 +1,6 @@
 {
   "url": "https://mtmagicapps.github.io",
+  "testerForm": "https://tally.so/r/6DjJ6k",
   "ogImage": {
     "en": {
       "src": "assets/img/og-vag-scope-en.jpg",
@@ -81,7 +82,7 @@
         "best-elm327-adapter-vw-audi",
         "vag-diagnostics-without-subscription"
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-06"
     },
     {
       "path": "vag-scope/index.html",
@@ -115,7 +116,7 @@
         "used-audi-a3-a4-a6-buying-checklist-obd",
         "used-skoda-octavia-seat-leon-buying-checklist"
       ],
-      "updated": "2026-12-03"
+      "updated": "2026-12-06"
     },
     {
       "path": "vag-scope/privacy.html",

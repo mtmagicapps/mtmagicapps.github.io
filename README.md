@@ -19,7 +19,8 @@ The English pages listed in `site.config.json` are the sources. The build:
 - fills the `<!-- build:head -->` (canonical, hreflang, Open Graph, JSON-LD), `<!-- build:lang -->` (EN/FR/DE links)
   and `<!-- build:md -->` (privacy policy, changelog) regions of the English pages in place.
 - turns the store badges (`data-store`, `data-utm`) into links with a UTM campaign once `app.play.live` or
-  `app.appStore.live` is set in `site.config.json`.
+  `app.appStore.live` is set in `site.config.json`, and tags the tester form links (`data-tester`, `testerForm` in
+  `site.config.json`) with `?lang=<en|fr|de>&source=<utm>`.
 - writes `sitemap.xml`, `robots.txt` and `llms.txt` (facts from `site.config.json`).
 - fails if any file contains a denied brand name (the list is hashed in the script).
 

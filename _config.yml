@@ -2,6 +2,8 @@
 exclude:
   - README.md
   - CLAUDE.md
+  - PRODUCT.md
+  - DESIGN.md
   - tools
   - i18n
   - site.config.json
