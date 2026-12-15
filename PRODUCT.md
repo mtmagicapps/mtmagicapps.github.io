@@ -10,7 +10,7 @@ web
 
 1. **Used-car buyers** inspecting a Volkswagen, Audi, Seat, Škoda, or Cupra before purchase, or verifying a shared VAG Scope PDF report via its QR code (`/vag-scope/check/`).
 2. **DIY owners and VAG enthusiasts** evaluating compatible generations, adapters, fault codes, `.vsp` guided procedures, live logging, offline coding boundaries (including 2020+ SFD), and the 100 Hz Performance Hub before buying the app.
-3. **Android real-car testers** who own a VW-group vehicle and a Bluetooth ELM327 adapter and apply to test VAG Scope on real cars and share protocol feedback (`https://tally.so/r/6DjJ6k`).
+3. **Android real-car testers** who own a VW-group vehicle, a vGate or high-quality ELM327/ELM329 Bluetooth adapter, and a licensed comparison diagnostic tool, applying via `https://tally.so/r/6DjJ6k` and filing structured reports (full `.zip` session log + screenshots) at `https://github.com/mtmagicapps/vagscope_issues/issues`.
 
 ## Product Purpose
 
@@ -18,7 +18,7 @@ The public website of **mtmagicapps** (`DS ECOM`) and **VAG Scope** (`https://mt
 
 ## Positioning
 
-1. **Be the answer to the question (SEO & GEO):** Direct, mechanic-grade answers first across 13 guides, 100 model pages, 24 open-source fault pages, and 4 `.vsp` procedure pages, stating honest protocol boundaries up front (no pre-2004 K-line; offline reads on 2020+ SFD modules, no online SFD write unlock; no GPS used in Performance Hub).
+1. **Be the answer to the question (SEO & GEO):** Direct, mechanic-grade answers first across 13 guides, 100 model pages, 24 open-source fault pages, and 4 `.vsp` procedure pages, stating honest protocol boundaries up front (pre-2004 K-line is experimental in `1.0.3` on vGate Bluetooth adapters only; offline reads on 2020+ SFD modules, no online SFD write unlock; no GPS used in Performance Hub).
 2. **No lock-in, one price:** One-time Google Play purchase (~€11.99 incl. VAT in France; €9.99 before VAT), unlimited VINs, zero subscriptions or credits, 100% offline with any good open Bluetooth ELM327 adapter (`vLinker MC+`, `vGate iCar Pro 2S`).
 3. **Zero-tracking static site:** Plain HTML, CSS, and minimal progressive JS served by GitHub Pages with no cookies, no analytics, and no third-party requests on page load.
 
