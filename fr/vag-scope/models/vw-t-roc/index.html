@@ -19,7 +19,7 @@
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/models/vw-t-roc/">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/models/vw-t-roc/">
   <meta property="og:type" content="article">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-15">
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://mtmagicapps.github.io/fr/vag-scope/models/vw-t-roc/">
@@ -30,7 +30,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope : vérifiez une VW, Audi, Seat ou Škoda d’occasion avant de l’acheter">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Volkswagen T-Roc (A11) (2017-)","description":"Passer la valise sur VW T-Roc, Cabriolet et T-Roc R (A11/D11, 2017+) : scan UDS 11 bits, 1.5 TSI, DSG DQ200/DQ381, Haldex, kilométrage et codage.","inLanguage":"fr","datePublished":"2026-12-03","dateModified":"2026-12-03","url":"https://mtmagicapps.github.io/fr/vag-scope/models/vw-t-roc/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"Car","name":"Volkswagen T-Roc (A11)","brand":{"@type":"Brand","name":"Volkswagen"},"vehicleModelDate":"2017-"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Volkswagen T-Roc (A11) (2017-)","description":"Passer la valise sur VW T-Roc, Cabriolet et T-Roc R (A11/D11, 2017+) : scan UDS 11 bits, 1.5 TSI, DSG DQ200/DQ381, Haldex, kilométrage et codage.","inLanguage":"fr","datePublished":"2026-12-15","dateModified":"2026-12-15","url":"https://mtmagicapps.github.io/fr/vag-scope/models/vw-t-roc/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"Car","name":"Volkswagen T-Roc (A11)","brand":{"@type":"Brand","name":"Volkswagen"},"vehicleModelDate":"2017-"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"ListItem","position":2,"name":"Modèles compatibles","item":"https://mtmagicapps.github.io/fr/vag-scope/models/"},{"@type":"ListItem","position":3,"name":"Volkswagen T-Roc (A11) (2017-)","item":"https://mtmagicapps.github.io/fr/vag-scope/models/vw-t-roc/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Le T-Roc est-il bloqué par le SFD ?","acceptedAnswer":{"@type":"Answer","text":"Aucun SFD sur les phase 1 (2017-2021) : codage long et adaptations passent hors ligne. Sur le restylé D11 (2022+), certains calculateurs verrouillent l'écriture mais restent intégralement lisibles."}},{"@type":"Question","name":"Peut-on mesurer un 0-100 ou 100-200 km/h sur un T-Roc R ?","acceptedAnswer":{"@type":"Answer","text":"Oui, via le Hub performance qui fusionne la vitesse OBD et les capteurs inertiels 100 Hz du téléphone, avec passage au banc virtuel et sans GPS."}},{"@type":"Question","name":"Le T-Roc Cabriolet (AC7) est-il pris en charge ?","acceptedAnswer":{"@type":"Answer","text":"Oui, il repose sur la même électronique UDS 11 bits et ajoute simplement le calculateur de capote électrique au scan."}},{"@type":"Question","name":"Peut-on remettre l'entretien à zéro au téléphone ?","acceptedAnswer":{"@type":"Answer","text":"Oui sur les combinés non verrouillés SFD, avec sauvegarde préalable et relecture."}}]}</script>
   <!-- /build:head -->
@@ -62,7 +62,7 @@
     <article class="wrap doc model-page">
       <p class="doc-back"><a href="/fr/vag-scope/models/">← Tous les modèles compatibles</a></p>
       <h1>Diagnostic OBD Volkswagen T-Roc (A11 / AC7, depuis 2017)</h1>
-      <p class="guide-meta">Mis à jour le <time datetime="2026-12-03">3 décembre 2026</time></p>
+      <p class="guide-meta">Mis à jour le <time datetime="2026-12-15">15 décembre 2026</time></p>
       <p class="answer">Oui : VAG Scope prend en charge les Volkswagen T-Roc, Cabriolet et T-Roc R (A11 / AC7 / D11, depuis 2017) en UDS CAN 11 bits avec un ELM327 Bluetooth ouvert, 100 % hors ligne. Les modèles 2017-2021 n'ont aucun SFD ; sur le restylé 2022+ (D11), quelques modules brident l'écriture mais toute la lecture reste libre.</p>
       <h2>Volkswagen T-Roc : protocole et fiche technique</h2>
       <div class="table-wrap"><table>

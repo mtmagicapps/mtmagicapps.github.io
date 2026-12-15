@@ -19,7 +19,7 @@
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/guides/tp20-vw-audi-diagnostics-phone/">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/guides/tp20-vw-audi-diagnostics-phone/">
   <meta property="og:type" content="article">
-  <meta property="article:modified_time" content="2026-12-02">
+  <meta property="article:modified_time" content="2026-12-15">
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://mtmagicapps.github.io/fr/vag-scope/guides/tp20-vw-audi-diagnostics-phone/">
@@ -30,7 +30,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope : vérifiez une VW, Audi, Seat ou Škoda d’occasion avant de l’acheter">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Golf 5, A3 8P, A6 C6 : passer la valise avec un téléphone (TP 2.0)","description":"Golf 5, A3 8P, A4 B7, A6 C6, Passat B6 : pourquoi les applis OBD ne voient que le moteur, ce qu'est le TP 2.0 et comment lire tous les calculateurs.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/tp20-vw-audi-diagnostics-phone/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Golf 5, A3 8P, A6 C6 : passer la valise avec un téléphone (TP 2.0)","description":"Golf 5, A3 8P, A4 B7, A6 C6, Passat B6 : pourquoi les applis OBD ne voient que le moteur, ce qu'est le TP 2.0 et comment lire tous les calculateurs.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-15","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/tp20-vw-audi-diagnostics-phone/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"Golf 5, A3 8P, A6 C6 : passer la valise avec un téléphone (TP 2.0)","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/tp20-vw-audi-diagnostics-phone/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Peut-on coder une Golf 5 avec un ELM327 ?","acceptedAnswer":{"@type":"Answer","text":"Oui, avec un adaptateur correct. Notez l'ancien codage (l'appli le garde de toute façon) et changez une chose à la fois."}},{"@type":"Question","name":"Faut-il un PC ?","acceptedAnswer":{"@type":"Answer","text":"Non, tout se fait sur le téléphone, sans connexion internet."}},{"@type":"Question","name":"Le scan s'arrête en route, que faire ?","acceptedAnswer":{"@type":"Answer","text":"Vérifiez d'abord la batterie, puis l'adaptateur. Si le moteur répond et que les autres calculateurs décrochent, c'est presque toujours le boîtier."}}]}</script>
   <!-- /build:head -->
@@ -62,7 +62,7 @@
     <article class="wrap doc guide">
       <p class="doc-back"><a href="/fr/vag-scope/guides/">← Tous les guides</a></p>
       <h1>Golf 5, A3 8P, A6 C6 : passer la valise avec un téléphone (TP 2.0)</h1>
-      <p class="guide-meta">Mis à jour le <time datetime="2026-12-02">2 décembre 2026</time></p>
+      <p class="guide-meta">Mis à jour le <time datetime="2026-12-15">15 décembre 2026</time></p>
       <p class="answer">Les VW, Audi, Seat et Škoda de 2004 à 2010 environ parlent TP 2.0, un protocole du groupe que les applis OBD classiques ignorent. Elles lisent le moteur et rien d'autre. Avec une appli qui gère le TP 2.0 et un ELM327 sérieux, on lit et on code l'ABS, la boîte, le confort et le reste depuis le téléphone.</p>
       <h2 id="pourquoi-mon-appli-obd-ne-lit-que-le-moteur">Pourquoi mon appli OBD ne lit que le moteur ?</h2>
       <p>Parce que la norme OBD-II ne s'occupe que de l'antipollution. Toutes les marques l'appliquent de la même façon, avec quelques dizaines de paramètres moteur. Pour interroger l'ABS d'une Golf 5 ou la centrale de confort d'une A3 8P, il faut parler le langage du constructeur : ici du KWP2000, transporté sur le bus CAN par le protocole TP 2.0.</p>
@@ -71,7 +71,7 @@
       <p>Une trame CAN fait huit octets. Une liste de défauts en demande beaucoup plus, alors le TP 2.0 ouvre un canal avec le calculateur, découpe la réponse et fait valider chaque morceau. Il faut aussi entretenir ce canal plusieurs fois par seconde, sinon le calculateur raccroche. Un boîtier trop lent rate l'entretien, et le scan tombe au milieu de la liste. C'est le problème classique des clones ELM327.</p>
       <h2 id="les-modeles-concernes">Les modèles concernés</h2>
       <p>Golf 5, A3 8P, A4 B7, A6 C6, Passat B6 sont en TP 2.0 sur quasiment toute la voiture. Golf 6, Polo 6R, Octavia 2, Leon 2, Tiguan 1 sont à cheval : moteur et combiné souvent en UDS, châssis et confort encore en TP 2.0. VAG Scope reconnaît le protocole calculateur par calculateur, il n'y a rien à régler. La <a href="/fr/vag-scope/models/">liste des modèles</a> donne le détail.</p>
-      <p>Avant 2004, beaucoup de voitures sont en K-line. Un ELM327 n'est pas fait pour ça et l'appli ne les prend pas en charge.</p>
+      <p>Les voitures plus anciennes en ligne K (environ 1996-2005 : Golf 4, Audi A3 8L, A4 B5/B6, Passat B5, Octavia 1...) utilisent une autre couche : VAG Scope gère KWP2000 sur ligne K avec un bon ELM327/vGate, et KWP1281 en mode expérimental avec un vGate vLinker FS BT ou vLinker MS BT.</p>
       <h2 id="ce-qu-il-faut-avoir">Ce qu'il faut avoir</h2>
       <ul>
         <li>Un téléphone Android et un bon boîtier. L'appli a été mise au point sur une RS6 C6 de 2010 avec un vLinker MC+ ; <a href="/fr/vag-scope/guides/best-elm327-adapter-vw-audi/">les adaptateurs qui conviennent sont ici</a>.</li>
@@ -93,9 +93,9 @@
       <section class="related-guides" aria-labelledby="related-h">
         <h2 id="related-h">Autres guides utiles</h2>
         <ul class="guide-list">
+          <li><a href="/fr/vag-scope/guides/vag-diagnostics-without-subscription/"><h3>Diagnostic VW, Audi, Seat, Škoda sans abonnement ni crédits</h3><p>Passer la valise sur une VW, Audi, Seat ou Škoda sans abonnement, sans crédits et sans PC : le matériel, le budget sur trois ans et la limite des 2020+.</p></a></li>
           <li><a href="/fr/vag-scope/guides/read-vag-fault-codes-freeze-frames/"><h3>Codes défaut VW et Audi : les lire et savoir où chercher</h3><p>Lire les codes défaut VW, Audi, Seat, Škoda sur tous les calculateurs, comprendre le kilométrage et les valeurs enregistrés, et quand effacer.</p></a></li>
           <li><a href="/fr/vag-scope/guides/reset-service-interval-vw-audi-phone/"><h3>Remise à zéro vidange VW et Audi avec un téléphone et un ELM327</h3><p>Remettre à zéro la vidange ou la révision d'une VW, Audi, Seat ou Škoda au téléphone : étapes, intervalle fixe ou long life, et que faire si ça refuse.</p></a></li>
-          <li><a href="/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"><h3>SFD sur Golf 8, A3 8Y, Octavia 4, ID.3 : que peut-on encore faire ?</h3><p>SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : ce que le verrou bloque, ce qui se lit encore hors ligne et comment s'en rendre compte.</p></a></li>
         </ul>
       </section>
       <aside class="guide-cta" aria-labelledby="guide-cta-h">

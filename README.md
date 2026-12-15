@@ -46,7 +46,7 @@ already printed in reports keep working.
   end of each, article structured data and sitemap dates. Titles stop at 70 characters, descriptions at 160.
 - Search and AI assistants: a guide's "Frequently asked questions" section becomes `FAQPage` data, `models:` in its English front
   matter links it to car pages (a guide without that section fails the build), `topics` in `site.config.json` puts guides on a page, `updated` there is its sitemap date.
-- Models: `vag-scope/models.json` lists the 100 compatible generations (brand, model, years, chassis codes, platform,
+- Models: `vag-scope/models.json` lists the 114 compatible generations (brand, model, years, chassis codes, platform,
   protocol, SFD note, OBD port, mileage reality, checkpoints, FAQs, EN/FR texts). The build writes the hub
   `/vag-scope/models/` (EN/FR/DE, protocol table, `ItemList` and `FAQPage` data) and a page per entry at
   `/vag-scope/models/<slug>/` (`page: true`); every entry has one: the QR page's finder links

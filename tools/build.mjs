@@ -340,16 +340,16 @@ const MODEL_UI = {
     hub: 'Compatible models', all: '← All compatible models',
     h1: 'VW, Audi, Seat, Škoda and Cupra OBD compatibility',
     seo: 'VW, Audi, Seat, Škoda & Cupra OBD compatibility',
-    hubDesc: 'Check VAG Scope compatibility across 100 VW, Audi, Seat, Škoda and Cupra generations: TP 2.0, 11-bit and 29-bit UDS, SFD status and ELM327 setup.',
-    intro: 'Check which diagnostic protocol your Volkswagen, Audi, Seat, Škoda or Cupra uses (TP 2.0, 11-bit UDS or 29-bit UDS), whether SFD write protection applies, and which open Bluetooth ELM327 adapter to use.',
-    searchLabel: 'Filter 100 generations by model, chassis code, year or platform',
-    searchPh: 'e.g. Golf 7, 5G, A4 B8, Octavia, T6, Formentor, MQB, 2018…',
+    hubDesc: 'Check VAG Scope compatibility across 114 VW, Audi, Seat, Škoda and Cupra generations: K-line (KWP1281/KWP2000), TP 2.0, 11-bit and 29-bit UDS, SFD and ELM327.',
+    intro: 'Check which diagnostic protocol your Volkswagen, Audi, Seat, Škoda or Cupra uses (K-line KWP1281/KWP2000, TP 2.0, 11-bit UDS or 29-bit UDS), whether SFD write protection applies, and which Bluetooth adapter to use.',
+    searchLabel: 'Filter 114 generations by model, chassis code, year or platform',
+    searchPh: 'e.g. Golf 4, Golf 7, 5G, A4 B6, A4 B8, Octavia, T6, Formentor, MQB, 2018…',
     finderLabel: 'Model, chassis code or year',
-    finderPh: 'e.g. Golf 7, 8P, Octavia, T6',
+    finderPh: 'e.g. Golf 4, Golf 7, 8P, Octavia, T6',
     allBrands: 'All brands',
-    empty: 'No matching generation in this list yet. Any 2004-2010 TP 2.0 or 2012+ UDS VW-group car is supported by protocol.',
+    empty: 'No matching generation in this list yet. Any 1996-2005 K-line (KWP2000/experimental KWP1281 on vGate), 2004-2010 TP 2.0 or 2012+ UDS VW-group car is supported by protocol.',
     cols: ['Model', 'Years', 'Platform', 'Protocol', 'SFD / Status'],
-    proto: { tp20: 'CAN TP 2.0', mixed: 'Mixed TP 2.0 + 11-bit UDS', uds11: '11-bit CAN UDS', uds29: '11-bit & 29-bit CAN UDS' },
+    proto: { kline: 'K-Line (KWP2000 / KWP1281)', tp20: 'CAN TP 2.0', mixed: 'Mixed TP 2.0 + 11-bit UDS', uds11: '11-bit CAN UDS', uds29: '11-bit & 29-bit CAN UDS' },
     status: { real_car: 'Tested on real car + demo', demo: 'Built-in demo car + protocol support', protocol: 'Protocol supported (testers welcome)' },
     sfdYes: 'SFD on selected 2020+ modules (offline read/scan works; online SFD write unlock not supported)',
     sfdNo: 'No SFD write lock (offline reading and coding supported)',
@@ -357,10 +357,10 @@ const MODEL_UI = {
     sfdShortNo: 'Full offline read & coding',
     siblingLink: 'See platform guide:',
     eraH: 'Which diagnostic protocol does my car use?',
-    eraIntro: 'Volkswagen Group vehicles moved through four main CAN diagnostic eras. Knowing your car’s era tells you immediately what VAG Scope can read and write.',
+    eraIntro: 'Volkswagen Group vehicles moved through five main diagnostic eras, from K-line to 29-bit CAN UDS. Knowing your car’s era tells you immediately what VAG Scope can read and write and which Bluetooth adapter you need.',
     eraCols: ['Era', 'Protocol', 'Example platforms', 'What VAG Scope supports'],
     eraRows: [
-      ['Before 2004', 'K-Line (KWP1281 / KWP2000)', 'Golf 4 (1J), A3 8L, A4 B5/B6', 'Not supported on CAN-only ELM327 paths.'],
+      ['1996-2005', 'K-Line (KWP2000 & experimental KWP1281)', 'Golf 4 (1J), A3 8L, A4 B5/B6, Passat B5, TT 8N', 'KWP2000 over K-line works with standard ELM327/vGate adapters; experimental KWP1281 requires a vGate MIC3X2X Bluetooth adapter (vLinker FS BT / MS BT). Automatic Airbag 15 protection on 1J/9C.'],
       ['2004-2010', 'CAN TP 2.0', 'PQ35 (Golf 5, A3 8P), C6 (4F)', 'Full offline scan, measuring blocks, coding, adaptations, mileage/VIN checks and Performance Hub.'],
       ['2009-2014', 'Mixed TP 2.0 + 11-bit UDS', 'Golf 6, Passat B7, A1 8X, T5.1', 'Automatic unit-by-unit protocol switching across both old and new modules.'],
       ['2012-2020', '11-bit CAN UDS', 'MQB (Golf 7, A3 8V, Leon 5F), MLB / B9', 'Full offline scan, rich multi-unit mileage/VIN checks, live data, coding and Performance Hub with no SFD lock.'],
@@ -368,34 +368,35 @@ const MODEL_UI = {
     ],
     hubFaqH: 'Common compatibility questions',
     hubFaqs: [
-      { q: 'My exact VW, Audi, Seat, Škoda or Cupra model is not in the table. Will it still work?', a: 'Yes, if it uses CAN TP 2.0 (roughly 2004-2010) or UDS on 11-bit or 29-bit CAN ids (roughly 2012 onwards). You can also preview the four built-in demo cars (Audi RS6 C6, Audi S3 8V, Audi A1 8X, VW ID.4 GTX) straight from the home screen before buying an adapter.' },
-      { q: 'Does VAG Scope work on pre-2004 K-line cars like a Golf 4 or Audi A4 B6?', a: 'No. VAG Scope targets CAN TP 2.0 (2004+) and UDS (2012+) vehicles. Pre-2004 K-line-only cars (and some K-line-only comfort modules on early A4 B7s) are not supported over CAN-only ELM327 paths.' },
+      { q: 'My exact VW, Audi, Seat, Škoda or Cupra model is not in the table. Will it still work?', a: 'Yes, if it uses K-line (KWP2000, or experimental KWP1281 with a vGate MIC3X2X adapter), CAN TP 2.0 (roughly 2004-2010) or UDS on 11-bit or 29-bit CAN ids (roughly 2012 onwards). You can also preview the five built-in demo cars (Audi RS6 C6, Audi S3 8V, Audi A1 8X, VW ID.4 GTX, VW Golf 4 1.8T) straight from the home screen before buying an adapter.' },
+      { q: 'Does VAG Scope work on pre-2004 K-line cars like a Golf 4 or Audi A4 B6?', a: 'Yes (experimental from 1.0.3). KWP2000 over K-line works with good ELM327/vGate Bluetooth adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT). On 1J (Golf 4/Bora) and 9C (New Beetle), Airbag 15 is automatically skipped during scans to protect sensitive 6Q0-909-605-A controllers.' },
       { q: 'What does SFD protection change on 2020+ MQB-evo and MEB cars?', a: 'SFD/SFD2 requires an online server-signed token to unlock protected write commands. Because VAG Scope has zero network permission by design, it works 100% offline for scanning, fault codes, live data, mileage/VIN checks and Performance Hub, and deliberately does not perform online SFD unlocks.' },
-      { q: 'Which adapter works on Android vs iPhone?', a: 'On Android, both Classic Bluetooth (SPP) and Bluetooth Low Energy (BLE) ELM327 adapters work; VAG Scope is built and tested with the vLinker MC+ and vGate iCar Pro 2S. The upcoming iPhone version requires a BLE adapter (both recommended models include BLE).' },
+      { q: 'Which adapter works on Android vs iPhone?', a: 'For CAN TP 2.0, UDS and KWP2000 K-line on Android, Classic Bluetooth and BLE ELM327 adapters both work (built and tested with vLinker MC+ and vGate iCar Pro 2S); experimental KWP1281 requires a vGate MIC3X2X Bluetooth adapter (vLinker FS BT / MS BT). The upcoming iPhone version requires a BLE adapter.' },
     ],
     specCols: ['Item', 'Detail'],
     specRows: ['Brand & model', 'Chassis / type codes', 'Model years', 'Platform', 'Protocol', 'Verification status', 'SFD write protection', 'Recommended adapter'],
     adapterVal: 'Open Bluetooth ELM327 (vLinker MC+ or vGate iCar Pro 2S; Classic or BLE on Android, BLE on iPhone)',
+    adapterValKline: 'KWP2000 K-line: Bluetooth ELM327/vGate (vLinker MC+ / vGate iCar Pro 2S). KWP1281 (experimental): vGate MIC3X2X Bluetooth adapter only (vLinker FS BT / MS BT)',
     platformPeersH: 'Same-platform siblings',
     peersH: 'Other models from',
     guidesH: 'Helpful guides for this car',
     faultsH: 'Common OBD fault codes on this car',
-    updated: '2026-12-03',
+    updated: '2026-12-15',
   },
   fr: {
     hub: 'Modèles compatibles', all: '← Tous les modèles compatibles',
     h1: 'Compatibilité OBD VW, Audi, Seat, Škoda et Cupra',
     seo: 'Compatibilité OBD VW, Audi, Seat, Škoda & Cupra',
-    hubDesc: 'Vérifiez la compatibilité de VAG Scope sur 100 générations VW, Audi, Seat, Škoda et Cupra : TP 2.0, UDS 11 et 29 bits, statut SFD et ELM327.',
-    intro: 'Vérifiez le protocole de diagnostic de votre Volkswagen, Audi, Seat, Škoda ou Cupra (TP 2.0, UDS 11 bits ou UDS 29 bits), la présence éventuelle de SFD et l’adaptateur ELM327 Bluetooth ouvert adapté.',
-    searchLabel: 'Filtrer les 100 générations par modèle, code châssis, année ou plateforme',
-    searchPh: 'ex. Golf 7, 5G, A4 B8, Octavia, T6, Formentor, MQB, 2018…',
+    hubDesc: 'Vérifiez la compatibilité de VAG Scope sur 114 générations VW, Audi, Seat, Škoda et Cupra : ligne K (KWP1281/KWP2000), TP 2.0, UDS 11/29 bits, SFD et ELM327.',
+    intro: 'Vérifiez le protocole de diagnostic de votre Volkswagen, Audi, Seat, Škoda ou Cupra (ligne K KWP1281/KWP2000, TP 2.0, UDS 11 bits ou UDS 29 bits), la présence éventuelle de SFD et l’adaptateur Bluetooth adapté.',
+    searchLabel: 'Filtrer les 114 générations par modèle, code châssis, année ou plateforme',
+    searchPh: 'ex. Golf 4, Golf 7, 5G, A4 B6, A4 B8, Octavia, T6, Formentor, MQB, 2018…',
     finderLabel: 'Modèle, code châssis ou année',
-    finderPh: 'ex. Golf 7, 8P, Octavia, T6',
+    finderPh: 'ex. Golf 4, Golf 7, 8P, Octavia, T6',
     allBrands: 'Toutes les marques',
-    empty: 'Aucune génération correspondante dans cette liste. Toute voiture du groupe VW en TP 2.0 (2004-2010) ou UDS (2012+) est prise en charge par protocole.',
+    empty: 'Aucune génération correspondante dans cette liste. Toute voiture du groupe VW en ligne K (KWP2000 / KWP1281 expérimental sur vGate), TP 2.0 (2004-2010) ou UDS (2012+) est prise en charge par protocole.',
     cols: ['Modèle', 'Années', 'Plateforme', 'Protocole', 'SFD / Statut'],
-    proto: { tp20: 'CAN TP 2.0', mixed: 'Mixte TP 2.0 + UDS 11 bits', uds11: 'UDS CAN 11 bits', uds29: 'UDS CAN 11 et 29 bits' },
+    proto: { kline: 'Ligne K (KWP2000 / KWP1281)', tp20: 'CAN TP 2.0', mixed: 'Mixte TP 2.0 + UDS 11 bits', uds11: 'UDS CAN 11 bits', uds29: 'UDS CAN 11 et 29 bits' },
     status: { real_car: 'Testée sur vraie voiture + démo', demo: 'Voiture de démo intégrée + protocole', protocol: 'Prise en charge par protocole' },
     sfdYes: 'Protection SFD sur certains modules 2020+ (lecture/scan hors ligne OK ; pas de déverrouillage SFD en ligne)',
     sfdNo: 'Pas de verrouillage SFD (lecture et codage hors ligne)',
@@ -403,10 +404,10 @@ const MODEL_UI = {
     sfdShortNo: 'Lecture et codage hors ligne',
     siblingLink: 'Voir le guide plateforme :',
     eraH: 'Quel protocole de diagnostic pour quelle voiture ?',
-    eraIntro: 'Le groupe VW a changé plusieurs fois de protocole. L’année et la plateforme suffisent en général à savoir ce que VAG Scope peut lire et écrire sur votre voiture.',
+    eraIntro: 'Le groupe VW a utilisé cinq grandes générations de protocoles, de la ligne K à l’UDS 29 bits. L’année et la plateforme suffisent à savoir ce que VAG Scope peut lire et écrire et quel adaptateur utiliser.',
     eraCols: ['Période', 'Protocole', 'Plateformes types', 'Prise en charge VAG Scope'],
     eraRows: [
-      ['Avant 2004', 'Ligne K (KWP1281 / KWP2000)', 'Golf 4 (1J), A3 8L, A4 B5/B6', 'Non prise en charge : VAG Scope passe uniquement par le bus CAN.'],
+      ['1996-2005', 'Ligne K (KWP2000 et KWP1281 expérimental)', 'Golf 4 (1J), A3 8L, A4 B5/B6, Passat B5, TT 8N', 'KWP2000 en ligne K fonctionne avec un bon ELM327/vGate ; le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT / MS BT). Protection Airbag 15 automatique sur 1J/9C.'],
       ['2004-2010', 'CAN TP 2.0', 'PQ35 (Golf 5, A3 8P), C6 (4F)', 'Scan complet hors ligne, blocs de mesures, codage, adaptations, contrôles kilométrage/VIN et Hub performance.'],
       ['2009-2014', 'Mixte TP 2.0 + UDS 11 bits', 'Golf 6, Passat B7, A1 8X, T5.1', 'Bascule automatique calculateur par calculateur entre les deux protocoles.'],
       ['2012-2020', 'UDS CAN 11 bits', 'MQB (Golf 7, A3 8V, Leon 5F), MLB / B9', 'Scan complet hors ligne, nombreux relevés kilométrage/VIN, mesures en direct, codage et Hub performance, sans verrou SFD.'],
@@ -414,34 +415,35 @@ const MODEL_UI = {
     ],
     hubFaqH: 'Questions fréquentes sur la compatibilité',
     hubFaqs: [
-      { q: 'Mon modèle VW, Audi, Seat, Škoda ou Cupra n’est pas dans le tableau, est-il compatible ?', a: 'Oui s’il utilise CAN TP 2.0 (environ 2004-2010) ou UDS sur CAN 11 ou 29 bits (environ 2012 et après). Vous pouvez aussi tester les quatre voitures de démonstration intégrées (Audi RS6 C6, Audi S3 8V, Audi A1 8X, VW ID.4 GTX) dès l’écran d’accueil.' },
-      { q: 'VAG Scope fonctionne-t-elle sur une voiture d’avant 2004 en ligne K (Golf 4, A4 B6) ?', a: 'Non. VAG Scope cible les voitures en CAN TP 2.0 (2004+) et UDS (2012+). Les anciens véhicules uniquement en ligne K ne passent pas.' },
+      { q: 'Mon modèle VW, Audi, Seat, Škoda ou Cupra n’est pas dans le tableau, est-il compatible ?', a: 'Oui s’il utilise la ligne K (KWP2000, ou KWP1281 expérimental avec adaptateur vGate MIC3X2X), CAN TP 2.0 (environ 2004-2010) ou UDS sur CAN 11 ou 29 bits (environ 2012 et après). Vous pouvez aussi tester les cinq voitures de démonstration intégrées (Audi RS6 C6, Audi S3 8V, Audi A1 8X, VW ID.4 GTX, VW Golf 4 1.8T) dès l’écran d’accueil.' },
+      { q: 'VAG Scope fonctionne-t-elle sur une voiture d’avant 2004 en ligne K (Golf 4, A4 B6) ?', a: 'Oui (support expérimental dès la 1.0.3). Le KWP2000 en ligne K fonctionne avec un bon ELM327/vGate Bluetooth ; les calculateurs KWP1281 nécessitent un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Sur 1J (Golf 4/Bora) et 9C (New Beetle), l’airbag 15 est ignoré automatiquement lors du scan pour protéger les boîtiers 6Q0-909-605-A sensibles.' },
       { q: 'Que change la protection SFD sur les modèles 2020+ (MQB-evo et MEB) ?', a: 'SFD/SFD2 impose un jeton signé par les serveurs du constructeur pour débloquer certaines écritures. Comme VAG Scope n’a aucune permission réseau par conception, la lecture, le scan, le bilan de santé, le kilométrage, le VIN et le Hub performance fonctionnent 100 % hors ligne, sans déverrouillage SFD en ligne.' },
-      { q: 'Quel adaptateur faut-il sur Android et sur iPhone ?', a: 'Sur Android, Bluetooth classique (SPP) et BLE fonctionnent tous les deux (testée avec vLinker MC+ et vGate iCar Pro 2S). La future version iPhone demandera impérativement un adaptateur BLE : les deux modèles recommandés gèrent déjà le BLE.' },
+      { q: 'Quel adaptateur faut-il sur Android et sur iPhone ?', a: 'Pour CAN TP 2.0, UDS et KWP2000 ligne K sur Android, Bluetooth classique et BLE fonctionnent (testée avec vLinker MC+ et vGate iCar Pro 2S) ; le KWP1281 expérimental demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT / MS BT). La future version iPhone demandera impérativement le BLE.' },
     ],
     specCols: ['Élément', 'Détail'],
     specRows: ['Marque et modèle', 'Codes châssis', 'Années', 'Plateforme', 'Protocole', 'Statut de vérification', 'Protection SFD', 'Adaptateur recommandé'],
     adapterVal: 'ELM327 Bluetooth ouvert (vLinker MC+ ou vGate iCar Pro 2S ; Classique ou BLE sur Android, BLE sur iPhone)',
+    adapterValKline: 'KWP2000 ligne K : bon ELM327/vGate Bluetooth (vLinker MC+ / vGate iCar Pro 2S). KWP1281 (expérimental) : adaptateur Bluetooth vGate MIC3X2X uniquement (vLinker FS BT / MS BT)',
     platformPeersH: 'Modèles sur la même plateforme',
     peersH: 'Autres modèles',
     guidesH: 'Guides utiles pour cette voiture',
     faultsH: 'Codes défaut fréquents sur ce modèle',
-    updated: '2026-12-03',
+    updated: '2026-12-15',
   },
   de: {
     hub: 'Kompatible Modelle', all: '← Alle kompatiblen Modelle',
     h1: 'OBD-Kompatibilität für VW, Audi, Seat, Škoda und Cupra',
     seo: 'OBD-Kompatibilität VW, Audi, Seat, Škoda & Cupra',
-    hubDesc: 'Prüfen Sie die VAG-Scope-Kompatibilität für 100 VW-, Audi-, Seat-, Škoda- und Cupra-Generationen: TP 2.0, 11/29-Bit-UDS, SFD-Status und ELM327.',
-    intro: 'Prüfen Sie, welches Diagnoseprotokoll Ihr Volkswagen, Audi, Seat, Škoda oder Cupra nutzt (TP 2.0, 11-Bit-UDS oder 29-Bit-UDS), ob SFD-Schreibschutz greift und welcher offene Bluetooth-ELM327-Adapter passt.',
-    searchLabel: '100 Baureihen nach Modell, Typcode, Baujahr oder Plattform filtern',
-    searchPh: 'z. B. Golf 7, 5G, A4 B8, Octavia, T6, Formentor, MQB, 2018…',
+    hubDesc: 'VAG-Scope-Kompatibilität für 114 VW-, Audi-, Seat-, Škoda- und Cupra-Generationen: K-Leitung (KWP1281/KWP2000), TP 2.0, 11/29-Bit-UDS und SFD.',
+    intro: 'Prüfen Sie, welches Diagnoseprotokoll Ihr Volkswagen, Audi, Seat, Škoda oder Cupra nutzt (K-Leitung KWP1281/KWP2000, TP 2.0, 11-Bit-UDS oder 29-Bit-UDS), ob SFD-Schreibschutz greift und welcher Bluetooth-Adapter passt.',
+    searchLabel: '114 Baureihen nach Modell, Typcode, Baujahr oder Plattform filtern',
+    searchPh: 'z. B. Golf 4, Golf 7, 5G, A4 B6, A4 B8, Octavia, T6, Formentor, MQB, 2018…',
     finderLabel: 'Modell, Typcode oder Baujahr',
-    finderPh: 'z. B. Golf 7, 8P, Octavia, T6',
+    finderPh: 'z. B. Golf 4, Golf 7, 8P, Octavia, T6',
     allBrands: 'Alle Marken',
-    empty: 'Keine passende Baureihe in der Tabelle gefunden. Jedes VW-Konzernfahrzeug mit CAN TP 2.0 (ca. 2004-2010) oder UDS (ab ca. 2012) wird über das Protokoll unterstützt.',
+    empty: 'Keine passende Baureihe in der Tabelle gefunden. Jedes VW-Konzernfahrzeug mit K-Leitung (KWP2000 / experimentelles KWP1281 mit vGate), CAN TP 2.0 (ca. 2004-2010) oder UDS (ab ca. 2012) wird über das Protokoll unterstützt.',
     cols: ['Modell', 'Baujahre', 'Plattform', 'Protokoll', 'SFD / Umfang'],
-    proto: { tp20: 'CAN TP 2.0', mixed: 'Mischverbau TP 2.0 + 11-Bit-UDS', uds11: '11-Bit-CAN-UDS', uds29: '11- & 29-Bit-CAN-UDS' },
+    proto: { kline: 'K-Leitung (KWP2000 / KWP1281)', tp20: 'CAN TP 2.0', mixed: 'Mischverbau TP 2.0 + 11-Bit-UDS', uds11: '11-Bit-CAN-UDS', uds29: '11- & 29-Bit-CAN-UDS' },
     status: { real_car: 'Am echten Fahrzeug getestet + Demo', demo: 'Integriertes Demofahrzeug + Protokoll', protocol: 'Protokoll unterstützt' },
     sfdYes: 'SFD auf ausgewählten Modulen ab ca. 2020 (Lesen/Scan offline möglich; keine Online-SFD-Schreibfreischaltung)',
     sfdNo: 'Kein SFD-Schreibschutz (Lesen und Codieren komplett offline)',
@@ -449,10 +451,10 @@ const MODEL_UI = {
     sfdShortNo: 'Lesen & Codieren komplett offline',
     siblingLink: 'Plattform-Details:',
     eraH: 'Welches Diagnoseprotokoll nutzt mein Fahrzeug?',
-    eraIntro: 'Fahrzeuge des Volkswagen-Konzerns nutzen je nach Baujahr vier CAN-Diagnosegenerationen. Daran erkennen Sie sofort, was VAG Scope ausliest und codiert.',
+    eraIntro: 'Fahrzeuge des Volkswagen-Konzerns nutzen je nach Baujahr fünf Diagnosegenerationen, von der K-Leitung bis zu 29-Bit-CAN-UDS. Daran erkennen Sie sofort, was VAG Scope ausliest und welcher Adapter passt.',
     eraCols: ['Zeitraum', 'Protokoll', 'Typische Plattformen', 'Unterstützung in VAG Scope'],
     eraRows: [
-      ['Vor 2004', 'K-Leitung (KWP1281 / KWP2000)', 'Golf 4 (1J), A3 8L, A4 B5/B6', 'Nicht unterstützt: VAG Scope arbeitet ausschließlich über den CAN-Bus.'],
+      ['1996-2005', 'K-Leitung (KWP2000 & experimentelles KWP1281)', 'Golf 4 (1J), A3 8L, A4 B5/B6, Passat B5, TT 8N', 'KWP2000 über K-Leitung funktioniert mit guten ELM327/vGate-Adaptern; experimentelles KWP1281 erfordert einen vGate-MIC3X2X-Bluetooth-Adapter (vLinker FS BT / MS BT). Automatischer Airbag-15-Schutz bei 1J/9C.'],
       ['2004-2010', 'CAN TP 2.0', 'PQ35 (Golf 5, A3 8P), C6 (4F)', 'Komplettscan offline, Messwertblöcke, Codierung, Anpassung, Kilometerstand-/FIN-Check und Performance-Hub.'],
       ['2009-2014', 'Mischverbau TP 2.0 + 11-Bit-UDS', 'Golf 6, Passat B7, A1 8X, T5.2', 'Automatische Protokollwahl Steuergerät für Steuergerät.'],
       ['2012-2020', '11-Bit-CAN-UDS', 'MQB (Golf 7, A3 8V, Leon 5F), MLB / B9', 'Komplettscan offline, breiter Kilometerstand-/FIN-Abgleich, Live-Daten, Codierung und Performance-Hub ohne SFD-Sperre.'],
@@ -460,12 +462,12 @@ const MODEL_UI = {
     ],
     hubFaqH: 'Häufige Fragen zur Fahrzeugkompatibilität',
     hubFaqs: [
-      { q: 'Mein genaues Modell steht nicht in der Liste - funktioniert es trotzdem?', a: 'Ja, sofern es CAN TP 2.0 (ca. 2004-2010) oder UDS über 11- bzw. 29-Bit-CAN (ab ca. 2012) nutzt. Auf dem Startbildschirm können Sie außerdem vier komplette Demofahrzeuge (Audi RS6 C6, Audi S3 8V, Audi A1 8X, VW ID.4 GTX) ohne Adapter ausprobieren.' },
-      { q: 'Funktioniert VAG Scope bei Fahrzeugen vor 2004 mit K-Leitung (Golf 4, Audi A4 B6)?', a: 'Nein. VAG Scope unterstützt CAN TP 2.0 (ab ca. 2004) und UDS (ab ca. 2012). Reine K-Leitungs-Fahrzeuge werden über CAN-ELM327-Adapter nicht angesprochen.' },
+      { q: 'Mein genaues Modell steht nicht in der Liste - funktioniert es trotzdem?', a: 'Ja, sofern es K-Leitung (KWP2000 oder experimentelles KWP1281 mit vGate-MIC3X2X-Adapter), CAN TP 2.0 (ca. 2004-2010) oder UDS über 11- bzw. 29-Bit-CAN (ab ca. 2012) nutzt. Auf dem Startbildschirm können Sie fünf komplette Demofahrzeuge (Audi RS6 C6, Audi S3 8V, Audi A1 8X, VW ID.4 GTX, VW Golf 4 1.8T) ohne Adapter ausprobieren.' },
+      { q: 'Funktioniert VAG Scope bei Fahrzeugen vor 2004 mit K-Leitung (Golf 4, Audi A4 B6)?', a: 'Ja (experimentell ab 1.0.3). KWP2000 über K-Leitung läuft mit guten ELM327/vGate-Bluetooth-Adaptern; ältere KWP1281-Steuergeräte erfordern einen vGate-MIC3X2X-Bluetooth-Adapter (vLinker FS BT oder MS BT). Bei 1J (Golf 4/Bora) und 9C (New Beetle) wird Airbag 15 beim Scan automatisch übersprungen.' },
       { q: 'Was bedeutet SFD bei Fahrzeugen ab Baujahr 2020 (Golf 8, Octavia NX, ID.3/ID.4)?', a: 'SFD verlangt für geschützte Schreibzugriffe ein Online-Token vom Herstellerserver. Da VAG Scope bewusst keinerlei Internet-Berechtigung besitzt, laufen Komplettscan, Fehlerspeicher, Live-Daten, Kilometerstand-/FIN-Check und Performance-Hub zu 100 % offline, ohne Online-SFD-Schreibfreischaltung.' },
-      { q: 'Welcher Adapter passt für Android und iPhone?', a: 'Unter Android funktionieren Bluetooth Classic (SPP) und Bluetooth Low Energy (BLE); getestet mit vLinker MC+ und vGate iCar Pro 2S. Die kommende iPhone-Version benötigt zwingend BLE (beide empfohlenen Adapter beherrschen BLE).' },
+      { q: 'Welcher Adapter passt für Android und iPhone?', a: 'Für CAN TP 2.0, UDS und KWP2000 K-Leitung unter Android funktionieren Classic und BLE (getestet mit vLinker MC+ und vGate iCar Pro 2S); experimentelles KWP1281 erfordert einen vGate-MIC3X2X-Adapter (vLinker FS BT / MS BT). Die kommende iPhone-Version benötigt zwingend BLE.' },
     ],
-    updated: '2026-12-03',
+    updated: '2026-12-15',
   },
 };
 
@@ -784,27 +786,40 @@ ${ctaBlock(badges)}
     const badges = read('tools/templates/stores.html').replace(/\{\{utm\}\}/g, 'model_' + m.slug.replace(/-/g, '_'));
     title = `${m.seoTitle[lang]} | VAG Scope`;
     desc = m.metaDesc[lang];
+    const isKline = m.protocol === 'kline';
     const worksList = lang === 'fr' ? [
       'Bilan de santé avant achat : codes défaut, comparaison du kilométrage entre calculateurs et contrôle du VIN dans un rapport PDF signé.',
-      'Scan complet des calculateurs et identification avancée, effacement des défauts après sauvegarde et confirmation.',
-      'Mesures en direct (blocs de mesures / DIDs), graphiques sur 60 s, export CSV, tableaux de bord sur téléphone et Android Auto.',
+      isKline
+        ? 'Scan des calculateurs par adresse K-line, identification avancée et effacement des défauts après sauvegarde et confirmation (le calculateur Airbag 15 est ignoré en scan automatique sur les châssis 1J et 9C).'
+        : 'Scan complet des calculateurs et identification avancée, effacement des défauts après sauvegarde et confirmation.',
+      isKline
+        ? 'Mesures en direct (blocs de mesures KWP2000 et KWP1281), graphiques sur 60 s, export CSV, tableaux de bord sur téléphone et Android Auto.'
+        : 'Mesures en direct (blocs de mesures / DIDs), graphiques sur 60 s, export CSV, tableaux de bord sur téléphone et Android Auto.',
       'Hub performance : chronos jusqu’à 500 km/h (OBD et capteurs du téléphone à 100 Hz), banc virtuel, cartes JPG et fiches PDF signées, sans GPS.',
-      m.sfd
-        ? 'Écriture et codage : possibles hors ligne sur les calculateurs non verrouillés SFD ; le déverrouillage SFD en ligne n’est pas géré (aucune permission réseau).'
-        : 'Codage, codage long, liste d’installation passerelle, adaptations, réglages de base, tests actionneurs et remise à zéro d’entretien (sauvegarde et relecture automatiques).',
+      isKline
+        ? 'Codage court à 5 chiffres (Soft Coding), Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d’entretien (sauvegarde et relecture automatiques).'
+        : m.sfd
+          ? 'Écriture et codage : possibles hors ligne sur les calculateurs non verrouillés SFD ; le déverrouillage SFD en ligne n’est pas géré (aucune permission réseau).'
+          : 'Codage, codage long, liste d’installation passerelle, adaptations, réglages de base, tests actionneurs et remise à zéro d’entretien (sauvegarde et relecture automatiques).',
     ] : [
       'Pre-purchase health check: fault codes, cross-module mileage comparison and VIN check in one signed PDF report.',
-      'Full control-unit scan, advanced identification and fault clearing with automatic backup and confirmation.',
-      'Searchable live data (measuring blocks / UDS DIDs), 60-second charts, CSV logging and Android Auto dashboards.',
+      isKline
+        ? 'Control-unit scan across K-line addresses, advanced identification and fault clearing with automatic backup and confirmation (Airbag 15 is skipped in automatic scans on 1J and 9C chassis).'
+        : 'Full control-unit scan, advanced identification and fault clearing with automatic backup and confirmation.',
+      isKline
+        ? 'Searchable live data (KWP2000 and KWP1281 measuring blocks), 60-second charts, CSV logging and Android Auto dashboards.'
+        : 'Searchable live data (measuring blocks / UDS DIDs), 60-second charts, CSV logging and Android Auto dashboards.',
       'Performance Hub: 0-500 km/h timing (100 Hz OBD + phone IMU fusion), virtual dyno, JPG cards and signed PDF run sheets, without GPS.',
-      m.sfd
-        ? 'Coding and adaptations: offline writes work on non-SFD modules; online SFD unlock for protected 2020+ modules is not supported because the app has no network permission.'
-        : 'Coding, long coding, gateway installation list, adaptations, basic settings, output tests and service reset with automatic backup and read-back.',
+      isKline
+        ? '5-digit Soft Coding, Login-11, adaptations, basic settings, sequential output tests and service reset with automatic backup and read-back.'
+        : m.sfd
+          ? 'Coding and adaptations: offline writes work on non-SFD modules; online SFD unlock for protected 2020+ modules is not supported because the app has no network permission.'
+          : 'Coding, long coding, gateway installation list, adaptations, basic settings, output tests and service reset with automatic backup and read-back.',
     ];
     const platformPeers = MODEL_PAGES.filter((x) => x.platform === m.platform && x.slug !== m.slug).slice(0, 8);
     const brandPeers = MODEL_PAGES.filter((x) => x.brand === m.brand && x.slug !== m.slug && x.platform !== m.platform).slice(0, 6);
     const modelFaults = FAULTS.filter((f) => (f.models || []).includes(m.slug)).slice(0, 6);
-    const specVals = [car, codesStr, yearsText(m, lang), m.platform, proto, mui.status[m.status], m.sfd ? mui.sfdYes : mui.sfdNo, mui.adapterVal];
+    const specVals = [car, codesStr, yearsText(m, lang), m.platform, proto, mui.status[m.status], m.sfd ? mui.sfdYes : mui.sfdNo, m.protocol === 'kline' ? (mui.adapterValKline || mui.adapterVal) : mui.adapterVal];
     const specRows = mui.specRows.map((k, i) => `          <tr><td data-label="${esc(mui.specCols[0])}">${esc(k)}</td><td data-label="${esc(mui.specCols[1])}">${esc(specVals[i])}</td></tr>`).join('\n');
     const faqHtml = (m.faqs[lang] || []).map((f) => `        <details data-faq><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('\n');
     const name = shortName(m);

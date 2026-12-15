@@ -19,7 +19,7 @@
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/models/vw-id5/">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/models/vw-id5/">
   <meta property="og:type" content="article">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-15">
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://mtmagicapps.github.io/vag-scope/models/vw-id5/">
@@ -30,7 +30,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope: check a used VW, Audi, Seat or Škoda before you buy">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Volkswagen ID.5 (2022-)","description":"VW ID.5 and ID.5 GTX (E39, 2022 on) phone diagnostics: 29-bit UDS scan, 8105 12 V DC/DC test, HV battery and heat-pump faults, mileage and SFD limit.","inLanguage":"en","datePublished":"2026-12-03","dateModified":"2026-12-03","url":"https://mtmagicapps.github.io/vag-scope/models/vw-id5/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"Car","name":"Volkswagen ID.5","brand":{"@type":"Brand","name":"Volkswagen"},"vehicleModelDate":"2022-"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Volkswagen ID.5 (2022-)","description":"VW ID.5 and ID.5 GTX (E39, 2022 on) phone diagnostics: 29-bit UDS scan, 8105 12 V DC/DC test, HV battery and heat-pump faults, mileage and SFD limit.","inLanguage":"en","datePublished":"2026-12-15","dateModified":"2026-12-15","url":"https://mtmagicapps.github.io/vag-scope/models/vw-id5/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"Car","name":"Volkswagen ID.5","brand":{"@type":"Brand","name":"Volkswagen"},"vehicleModelDate":"2022-"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Compatible models","item":"https://mtmagicapps.github.io/vag-scope/models/"},{"@type":"ListItem","position":3,"name":"Volkswagen ID.5 (2022-)","item":"https://mtmagicapps.github.io/vag-scope/models/vw-id5/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the ID.4 GTX demo car match the ID.5?","acceptedAnswer":{"@type":"Answer","text":"Yes. The E39 ID.5 is the coupé-roof sibling of the ID.4 and uses the exact same 29-bit CAN UDS module layout and DC/DC procedure."}},{"@type":"Question","name":"Does VAG Scope read late 2024+ ID.5 models with the 286 PS APP550 motor?","acceptedAnswer":{"@type":"Answer","text":"Yes. Upgraded APP550 drive and MIB4 infotainment units still answer over 29-bit UDS for offline scans, live DIDs and health checks."}},{"@type":"Question","name":"Why can't VAG Scope code SFD2 modules on an ID.5?","acceptedAnswer":{"@type":"Answer","text":"SFD and SFD2 require an online token from Volkswagen's servers. VAG Scope has zero internet permission by design."}},{"@type":"Question","name":"Which adapter handles 29-bit MEB frames cleanly?","acceptedAnswer":{"@type":"Answer","text":"Use an open vLinker MC+ or vGate iCar Pro 2S; cheap v2.1 ELM327 clones truncate extended 29-bit CAN headers."}}]}</script>
   <!-- /build:head -->
@@ -62,7 +62,7 @@
     <article class="wrap doc model-page">
       <p class="doc-back"><a href="/vag-scope/models/">← All compatible models</a></p>
       <h1>Volkswagen ID.5 OBD diagnostics (E39 / GTX, 2022 on)</h1>
-      <p class="guide-meta">Updated <time datetime="2026-12-03">3 December 2026</time></p>
+      <p class="guide-meta">Updated <time datetime="2026-12-15">15 December 2026</time></p>
       <p class="answer">Yes: VAG Scope supports the Volkswagen ID.5 and dual-motor ID.5 GTX (E39, 2022 on) over 29-bit CAN UDS offline, using an open Bluetooth ELM327 adapter. Full 4-hex module scans, the bundled 12 V DC/DC converter procedure, live EV data and mileage/VIN checks work offline; online SFD unlock for protected coding is not supported.</p>
       <h2>Volkswagen ID.5: protocol and specifications</h2>
       <div class="table-wrap"><table>

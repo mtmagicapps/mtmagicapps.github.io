@@ -19,7 +19,7 @@
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/models/audi-tt-8j/">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/models/audi-tt-8j/">
   <meta property="og:type" content="article">
-  <meta property="article:modified_time" content="2026-12-03">
+  <meta property="article:modified_time" content="2026-12-15">
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://mtmagicapps.github.io/vag-scope/models/audi-tt-8j/">
@@ -30,7 +30,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope: check a used VW, Audi, Seat or Škoda before you buy">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Audi TT / TTS (8J) (2006-2014)","description":"Audi TT, TTS &amp; TT RS (8J/Mk2, 2006-2014) phone diagnostics: TP 2.0 &amp; UDS scan, Magnetic Ride 14, Haldex 22, TFSI/VR6/2.5 checks, mileage &amp; coding.","inLanguage":"en","datePublished":"2026-12-03","dateModified":"2026-12-03","url":"https://mtmagicapps.github.io/vag-scope/models/audi-tt-8j/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"Car","name":"Audi TT / TTS (8J)","brand":{"@type":"Brand","name":"Audi"},"vehicleModelDate":"2006-2014"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Audi TT / TTS (8J) (2006-2014)","description":"Audi TT, TTS &amp; TT RS (8J/Mk2, 2006-2014) phone diagnostics: TP 2.0 &amp; UDS scan, Magnetic Ride 14, Haldex 22, TFSI/VR6/2.5 checks, mileage &amp; coding.","inLanguage":"en","datePublished":"2026-12-15","dateModified":"2026-12-15","url":"https://mtmagicapps.github.io/vag-scope/models/audi-tt-8j/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"Car","name":"Audi TT / TTS (8J)","brand":{"@type":"Brand","name":"Audi"},"vehicleModelDate":"2006-2014"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Compatible models","item":"https://mtmagicapps.github.io/vag-scope/models/"},{"@type":"ListItem","position":3,"name":"Audi TT / TTS (8J) (2006-2014)","item":"https://mtmagicapps.github.io/vag-scope/models/audi-tt-8j/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I check VR6 timing chain stretch on a TT 8J 3.2 without opening the engine?","acceptedAnswer":{"@type":"Answer","text":"Yes. Warm the 3.2 VR6 to operating temperature at idle and read Engine 01 measuring blocks 208 and 209 for intake/exhaust camshaft phase adaptation angles."}},{"@type":"Question","name":"Which S-tronic sits in a TTS 8J vs a TT RS 8J?","acceptedAnswer":{"@type":"Answer","text":"The TTS 8J uses the 6-speed wet-clutch DQ250, whereas S-tronic TT RS models (from 2010) use the heavy-duty 7-speed wet-clutch DQ500."}},{"@type":"Question","name":"Can Performance Hub time 0-100 and 100-200 km/h on a TTS or TT RS 8J?","acceptedAnswer":{"@type":"Answer","text":"Yes, fusing OBD vehicle speed with 100 Hz phone IMU sensors offline, with virtual dyno curves."}},{"@type":"Question","name":"Why do cheap ELM327 clones fail on a 2007 Audi TT 8J?","acceptedAnswer":{"@type":"Answer","text":"Because TP 2.0 requires continuous keep-alive frames that v2.1 clones drop. Use a vLinker MC+ or vGate iCar Pro 2S."}}]}</script>
   <!-- /build:head -->
@@ -62,7 +62,7 @@
     <article class="wrap doc model-page">
       <p class="doc-back"><a href="/vag-scope/models/">← All compatible models</a></p>
       <h1>Audi TT / TTS 8J OBD diagnostics (Mk2, 2006-2014)</h1>
-      <p class="guide-meta">Updated <time datetime="2026-12-03">3 December 2026</time></p>
+      <p class="guide-meta">Updated <time datetime="2026-12-15">15 December 2026</time></p>
       <p class="answer">Yes: VAG Scope supports the Audi TT, TTS and 5-cylinder TT RS across Coupé and Roadster (8J / Mk2, 2006-2014) over CAN TP 2.0 and 11-bit UDS with an open Bluetooth ELM327 adapter, 100% offline. 2006-2009 builds use TP 2.0, while 2010-2014 facelifts mix UDS engines/clusters with TP 2.0 chassis units, all with zero SFD.</p>
       <h2>Audi TT / TTS 8J: protocol and specifications</h2>
       <div class="table-wrap"><table>

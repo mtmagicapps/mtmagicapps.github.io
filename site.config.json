@@ -82,7 +82,7 @@
         "best-elm327-adapter-vw-audi",
         "vag-diagnostics-without-subscription"
       ],
-      "updated": "2026-12-06"
+      "updated": "2026-12-15"
     },
     {
       "path": "vag-scope/index.html",
@@ -99,7 +99,7 @@
         "vag-performance-timer-virtual-dyno-elm327",
         "vag-diagnostics-without-subscription"
       ],
-      "updated": "2026-12-06"
+      "updated": "2026-12-15"
     },
     {
       "path": "vag-scope/check/index.html",
@@ -116,7 +116,7 @@
         "used-audi-a3-a4-a6-buying-checklist-obd",
         "used-skoda-octavia-seat-leon-buying-checklist"
       ],
-      "updated": "2026-12-06"
+      "updated": "2026-12-15"
     },
     {
       "path": "vag-scope/privacy.html",
@@ -137,12 +137,12 @@
   ],
   "llms": {
     "facts": [
-      "Cars: Volkswagen, Audi, Seat and Škoda using TP 2.0 (about 2004-2010) or UDS on 11-bit and 29-bit CAN ids (about 2012 and later, including MEB electric models and MQB-evo cars such as the Golf 8 generation); mixed cars work unit by unit. Reading, scanning and live data work offline on 2020+ models; online SFD unlock for protected writes is not supported because the app has no network access.",
-      "Adapter: any good open Bluetooth ELM327 adapter (Classic or BLE on Android, BLE only on iPhone), with no proprietary locked dongle required - the same adapter works across your other cars and apps. Tested with a vLinker MC+ and vGate iCar Pro 2S.",
-      "Features: health check (fault codes, mileage and VIN in one run and one signed PDF report), mileage check (odometer against the distance stored in each control unit), VIN check, control-unit scan and advanced identification, fault codes with freeze frames and where to look, searchable live data, dashboards (also on Android Auto), Performance Hub (0-500 km/h timing with 100 Hz OBD + phone IMU sensor fusion, virtual dyno, shareable JPG cards and signed PDFs, no GPS used), coding, long coding, gateway installation list, adaptation, basic settings with guided functions, output tests, community procedures, four demo cars.",
+      "Cars: Volkswagen, Audi, Seat and Škoda from roughly 1996 to 2026: K-line (KWP2000 on standard good ELM327/vGate adapters, plus experimental KWP1281 on vGate vLinker FS BT / MS BT), CAN TP 2.0 (about 2004-2010), and UDS on 11-bit and 29-bit CAN ids (about 2012 and later, including MEB electric models and MQB-evo cars such as the Golf 8 generation); mixed cars work unit by unit. On 1J (Golf 4 / Bora) and 9C (New Beetle), Airbag 15 is skipped during automatic K-line scans to protect sensitive 6Q0-909-605-A modules. Reading, scanning and live data work offline on 2020+ models; online SFD unlock for protected writes is not supported because the app has no network access.",
+      "Adapter: any good open Bluetooth ELM327 adapter (Classic or BLE on Android, BLE only on iPhone) works for CAN TP 2.0, UDS, and KWP2000 over K-line, with no proprietary locked dongle required - the same adapter works across your other cars and apps. Tested with a vLinker MC+ and vGate iCar Pro 2S. Experimental KWP1281 on pre-2004 K-line modules requires a vGate MIC3X2X-family Bluetooth adapter (vLinker FS BT or vLinker MS BT).",
+      "Features: health check (fault codes, mileage and VIN in one run and one signed PDF report), mileage check (odometer against the distance stored in each control unit), VIN check, control-unit scan and advanced identification, fault codes with freeze frames and where to look, searchable live data, dashboards (also on Android Auto), Performance Hub (0-500 km/h timing with 100 Hz OBD + phone IMU sensor fusion, virtual dyno, shareable JPG cards and signed PDFs, no GPS used), coding (including 5-digit Soft Coding and Login-11 on K-line), long coding, gateway installation list, adaptation, basic settings with guided functions, output tests (including sequential K-line tests), community procedures, five demo cars (including a 2002 VW Golf 4 1.8T on K-line).",
       "Results are indicative: the app never says a car is genuine or that its mileage is correct.",
       "Privacy & offline: works 100% offline, even in an underground garage with no mobile signal. No network permission, no account, no advertising, no analytics.",
-      "Platforms: Android 9 or later, available on Google Play since 3 December 2026 (live version 1.0.2; 1.0.3 in review with experimental K-line support on vGate Bluetooth adapters). An iPhone version with Apple CarPlay is planned.",
+      "Platforms: Android 9 or later, available on Google Play since 3 December 2026 (live version 1.0.2; 1.0.3 in review with KWP2000 K-line and experimental KWP1281 on vGate vLinker FS BT / MS BT). An iPhone version with Apple CarPlay is planned.",
       "Languages: English, French and German.",
       "Price: one payment on Google Play (€11.99 in France, VAT included; €9.99 before VAT, so the final price depends on the country), unlimited VINs, no subscription, no credits, no in-app purchase.",
       "Publisher: mtmagicapps, published by DS ECOM (France). Not affiliated with Volkswagen AG, Audi AG, SEAT, S.A. or ŠKODA AUTO a.s."
