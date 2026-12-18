@@ -94,12 +94,13 @@
       "topics": [
         "used-car-mileage-check",
         "read-vag-fault-codes-freeze-frames",
+        "kline-kwp1281-kwp2000-vw-audi-phone",
         "reset-service-interval-vw-audi-phone",
         "vag-live-data-logging-boost-fuel",
         "vag-performance-timer-virtual-dyno-elm327",
         "vag-diagnostics-without-subscription"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-18"
     },
     {
       "path": "vag-scope/check/index.html",
