@@ -685,7 +685,7 @@
     },
     "answer": {
       "en": "Yes: VAG Scope supports the Audi A3 (8P, 2004-2012) over CAN TP 2.0 (plus 11-bit UDS on late 2010-2012 modules) with an open Bluetooth ELM327 adapter. Note that a few very early 2003-2004 builds with K-line-only comfort modules are outside CAN TP 2.0.",
-      "fr": "Oui : VAG Scope prend en charge l'Audi A3 8P (2004-2012) en CAN TP 2.0 (ainsi que les calculateurs passés en UDS 11 bits sur les fins de série 2010-2012) avec un ELM327 Bluetooth ouvert. Attention simplement aux tout premiers millésimes 2003 si certains modules restent en ligne K pure."
+      "fr": "Oui : VAG Scope prend en charge l'Audi A3 8P (2004-2012) en CAN TP 2.0 (ainsi que les calculateurs passés en UDS 11 bits sur les fins de série 2010-2012) avec un ELM327 Bluetooth ouvert. Attention simplement aux tout premiers millésimes 2003 si certains modules restent en K-line pure."
     },
     "note": {
       "en": "TP 2.0 across 2004-2009 builds, mixing 11-bit UDS on late 2010-2012 engines and clusters.",
@@ -735,7 +735,7 @@
       "fr": [
         {
           "q": "VAG Scope marche-t-elle sur une Audi A3 8P de 2004 ?",
-          "a": "Oui sur la majorité des 8P à partir de 2004 en CAN TP 2.0. Sur de très précoces 2003 en ligne K pure, certains modules ne répondent pas via ELM327 CAN."
+          "a": "Oui sur la majorité des 8P à partir de 2004 en CAN TP 2.0. Sur de très précoces 2003 en K-line pure, certains modules ne répondent pas via ELM327 CAN."
         },
         {
           "q": "Puis-je remettre à zéro le témoin d'entretien sur A3 8P ?",
@@ -2282,7 +2282,7 @@
     "frName": "l'Audi A4 (B7)",
     "note": {
       "en": "CAN TP 2.0 on main drivetrain modules (note: some early B7 comfort or K-line-only units do not sit on CAN-only ELM327 paths).",
-      "fr": "CAN TP 2.0 sur les calculateurs principaux (certains anciens modules confort en ligne K pure ne passent pas via ELM327 CAN)."
+      "fr": "CAN TP 2.0 sur les calculateurs principaux (certains anciens modules confort en K-line pure ne passent pas via ELM327 CAN)."
     },
     "seoTitle": {
       "en": "Audi A4 B7 (8E) OBD diagnostics",
@@ -3966,11 +3966,11 @@
     },
     "answer": {
       "en": "Yes for the 2007-2010 GP facelift (type 7L6): VAG Scope supports its CAN TP 2.0 drivetrain, air suspension, transfer case and body modules offline with an open ELM327 adapter. Important boundary: pre-facelift 2002-2006 Touareg (7LA) models rely heavily on legacy K-line diagnostics, which CAN-only ELM327 tools do not cover.",
-      "fr": "Oui sur le Touareg 1 restylé « GP » (type 7L6, 2007-2010) : VAG Scope lit ses calculateurs moteur, boîte, suspension pneumatique et transfert en CAN TP 2.0 hors ligne avec un ELM327 ouvert. Attention : les phase 1 d'avant 2007 (7LA) passent largement par la ligne K, non prise en charge ici."
+      "fr": "Oui sur le Touareg 1 restylé « GP » (type 7L6, 2007-2010) : VAG Scope lit ses calculateurs moteur, boîte, suspension pneumatique et transfert en CAN TP 2.0 hors ligne avec un ELM327 ouvert. Attention : les phase 1 d'avant 2007 (7LA) passent largement par la K-line, non prise en charge ici."
     },
     "note": {
       "en": "Covers the 2007-2010 GP facelift (7L6) on CAN TP 2.0. Pre-2007 7LA K-line builds are outside CAN TP 2.0 scope.",
-      "fr": "Couvre le restylage GP 2007-2010 (7L6) en CAN TP 2.0. Les phase 1 (2002-2006, 7LA) en ligne K ne sont pas couvertes."
+      "fr": "Couvre le restylage GP 2007-2010 (7L6) en CAN TP 2.0. Les phase 1 (2002-2006, 7LA) en K-line ne sont pas couvertes."
     },
     "obdPort": {
       "en": "In the driver's footwell under the lower dash panel on the far outer left, next to the foot-operated parking brake pedal and bonnet release.",
@@ -4016,7 +4016,7 @@
       "fr": [
         {
           "q": "Pourquoi indiquer 2007-2010 (GP 7L6) et pas les Touareg de 2003-2006 ?",
-          "a": "Parce que les premiers Touareg 7LA interrogent la majorité de leurs calculateurs en ligne K. Le restylage GP de 2007 (7L6) a basculé le diagnostic sur le bus CAN TP 2.0 géré par VAG Scope."
+          "a": "Parce que les premiers Touareg 7LA interrogent la majorité de leurs calculateurs en K-line. Le restylage GP de 2007 (7L6) a basculé le diagnostic sur le bus CAN TP 2.0 géré par VAG Scope."
         },
         {
           "q": "La suspension pneumatique 34 et la boîte auto Aisin 6 rapports se lisent-elles ?",
@@ -4574,7 +4574,7 @@
       "fr": [
         {
           "q": "Quelle différence avec l'ancienne New Beetle (9C / 1Y, 1998-2010) ?",
-          "a": "La première New Beetle reposait sur la Golf 4 en ligne K. La Coccinelle 5C (2011-2019) passe sur CAN TP 2.0 et UDS 11 bits, intégralement pris en charge par VAG Scope."
+          "a": "La première New Beetle reposait sur la Golf 4 en K-line. La Coccinelle 5C (2011-2019) passe sur CAN TP 2.0 et UDS 11 bits, intégralement pris en charge par VAG Scope."
         },
         {
           "q": "Les séries Dune, GSR, Vintage ou Fender sont-elles compatibles ?",
@@ -5173,7 +5173,7 @@
     },
     "answer": {
       "en": "Yes: VAG Scope supports the aluminium-bodied Audi A8 and S8 V10 (D3 / 4E, 2004-2010) over CAN TP 2.0 with an open Bluetooth ELM327 adapter, 100% offline. Note that a few very early 2002-2003 launch builds had legacy K-line units, whereas 2004-2010 cars run CAN TP 2.0 across engine, gearbox, air suspension, EPB and comfort modules.",
-      "fr": "Oui : VAG Scope prend en charge l'Audi A8 et la S8 V10 (D3 / 4E, 2004-2010) en CAN TP 2.0 avec un ELM327 Bluetooth ouvert, 100 % hors ligne. Hormis quelques tout premiers exemplaires 2002-2003 encore partiellement en ligne K, les 2004-2010 dialoguent en TP 2.0 sur moteur, boîte, suspension pneumatique, frein 53 et confort."
+      "fr": "Oui : VAG Scope prend en charge l'Audi A8 et la S8 V10 (D3 / 4E, 2004-2010) en CAN TP 2.0 avec un ELM327 Bluetooth ouvert, 100 % hors ligne. Hormis quelques tout premiers exemplaires 2002-2003 encore partiellement en K-line, les 2004-2010 dialoguent en TP 2.0 sur moteur, boîte, suspension pneumatique, frein 53 et confort."
     },
     "note": {
       "en": "Aluminium Space Frame flagship on CAN TP 2.0 (including dual-ECU 4.0/4.2 V8 TDI, 6.0 W12 and S8 5.2 V10 FSI), with standard 34 Level Control air suspension.",
@@ -6889,7 +6889,7 @@
       "fr": [
         {
           "q": "Quelle différence diagnostic entre un T5 phase 1 (2003-2009) et ce T5.1 (2010-2015) ?",
-          "a": "Le T5 phase 1 (1.9 et 2.5 TDI) utilise beaucoup la ligne K non gérée par ELM327 CAN, alors que le T5.1 GP (2010-2015, 2.0 TDI Common Rail) passe ses organes vitaux en CAN UDS et TP 2.0."
+          "a": "Le T5 phase 1 (1.9 et 2.5 TDI) utilise beaucoup la K-line non gérée par ELM327 CAN, alors que le T5.1 GP (2010-2015, 2.0 TDI Common Rail) passe ses organes vitaux en CAN UDS et TP 2.0."
         },
         {
           "q": "Peut-on démasquer un BiTDI 180 CFCA qui consomme de l'huile ?",
@@ -7214,7 +7214,7 @@
     },
     "note": {
       "en": "PQ25 supermini: TP 2.0 on 2007-2010 builds (some basic early comfort units may use K-line), mixed TP 2.0 + 11-bit UDS on 2010-2014 facelifts.",
-      "fr": "Citadine PQ25 : TP 2.0 sur 2007-2010 (quelques modules confort basiques de 2007 restent en ligne K), puis mixte TP 2.0 et UDS 11 bits sur 2010-2014."
+      "fr": "Citadine PQ25 : TP 2.0 sur 2007-2010 (quelques modules confort basiques de 2007 restent en K-line), puis mixte TP 2.0 et UDS 11 bits sur 2010-2014."
     },
     "obdPort": {
       "en": "Tucked behind the clip-off fuse-box storage flap on the lower driver-side dashboard below the headlight switch: unhook the small cubby to plug in.",
@@ -7264,7 +7264,7 @@
         },
         {
           "q": "Pourquoi un module confort reste-t-il muet sur une Fabia de 2007 ?",
-          "a": "Les tout premiers millésimes 2007-2008 d'entrée de gamme gardaient parfois un module en ligne K à côté du moteur et de l'ABS en CAN TP 2.0."
+          "a": "Les tout premiers millésimes 2007-2008 d'entrée de gamme gardaient parfois un module en K-line à côté du moteur et de l'ABS en CAN TP 2.0."
         },
         {
           "q": "Peut-on remettre l'indicateur de maintenance à zéro au téléphone ?",
@@ -9327,15 +9327,15 @@
     "frName": "la Volkswagen Golf 4 / Bora (1J)",
     "seoTitle": {
       "en": "VW Golf 4 & Bora (1J) K-line OBD diagnostics",
-      "fr": "Diagnostic VW Golf 4 et Bora (1J) ligne K"
+      "fr": "Diagnostic VW Golf 4 et Bora (1J) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Volkswagen Golf 4 / Bora (1J) (1997-2006): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur la Volkswagen Golf 4 / Bora (1J) (1997-2006) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur la Volkswagen Golf 4 / Bora (1J) (1997-2006) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Volkswagen Golf 4 / Bora (1J) (1997-2006) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen Golf 4 / Bora (1J) (1997-2006) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen Golf 4 / Bora (1J) (1997-2006) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "On 1J cars (1997-2006), VAG Scope automatically skips 15 Airbag during K-line scans to protect sensitive 6Q0-909-605-A controllers from EEPROM corruption.",
@@ -9347,7 +9347,7 @@
     },
     "mileageReality": {
       "en": "On K-line PQ34 cars (1997-2006), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PQ34 en ligne K (1997-2006), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PQ34 en K-line (1997-2006), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -9385,7 +9385,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour la Volkswagen Golf 4 / Bora (1J) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de la Volkswagen Golf 4 / Bora (1J) ?",
@@ -9393,10 +9393,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur la Volkswagen Golf 4 / Bora (1J) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -9420,19 +9420,19 @@
     "frName": "la Volkswagen New Beetle (9C)",
     "seoTitle": {
       "en": "VW New Beetle (9C) K-line OBD diagnostics",
-      "fr": "Diagnostic VW New Beetle (9C) ligne K"
+      "fr": "Diagnostic VW New Beetle (9C) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Volkswagen New Beetle (9C) (1998-2010): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur la Volkswagen New Beetle (9C) (1998-2010) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur la Volkswagen New Beetle (9C) (1998-2010) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Volkswagen New Beetle (9C) (1998-2010) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen New Beetle (9C) (1998-2010) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen New Beetle (9C) (1998-2010) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "Like the Golf 4, the 9C New Beetle automatically skips 15 Airbag during K-line scans to protect 6Q0-909-605-A controllers.",
-      "fr": "Comme la Golf 4, la New Beetle 9C ignore automatiquement 15 Airbag lors du scan ligne K pour protéger les boîtiers 6Q0-909-605-A."
+      "fr": "Comme la Golf 4, la New Beetle 9C ignore automatiquement 15 Airbag lors du scan K-line pour protéger les boîtiers 6Q0-909-605-A."
     },
     "obdPort": {
       "en": "Under the lower left dashboard trim in the driver's footwell, close to the bonnet release.",
@@ -9440,7 +9440,7 @@
     },
     "mileageReality": {
       "en": "On K-line PQ34 cars (1998-2010), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PQ34 en ligne K (1998-2010), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PQ34 en K-line (1998-2010), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -9478,7 +9478,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour la Volkswagen New Beetle (9C) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de la Volkswagen New Beetle (9C) ?",
@@ -9486,10 +9486,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur la Volkswagen New Beetle (9C) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -9514,19 +9514,19 @@
     "frName": "la Volkswagen Passat B5 / B5.5 (3B)",
     "seoTitle": {
       "en": "VW Passat B5 & B5.5 (3B) K-line OBD diagnostics",
-      "fr": "Diagnostic VW Passat B5 / B5.5 (3B) ligne K"
+      "fr": "Diagnostic VW Passat B5 / B5.5 (3B) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Volkswagen Passat B5 / B5.5 (3B / 3BG) (1997-2005): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur la Volkswagen Passat B5 / B5.5 (3B) (1997-2005) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur la Volkswagen Passat B5 / B5.5 (3B) (1997-2005) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Volkswagen Passat B5 / B5.5 (3B / 3BG) (1997-2005) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen Passat B5 / B5.5 (3B) (1997-2005) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen Passat B5 / B5.5 (3B) (1997-2005) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "Classic PL45 K-line architecture with 1.9 TDI PD, 1.8T and V6 engines; water ingress in the 46 Comfort unit under the passenger carpet is a key check.",
-      "fr": "Architecture PL45 ligne K (1.9 TDI IP, 1.8T, V6) ; l'humidité dans le boîtier confort 46 sous la moquette est un point clé à vérifier."
+      "fr": "Architecture PL45 K-line (1.9 TDI IP, 1.8T, V6) ; l'humidité dans le boîtier confort 46 sous la moquette est un point clé à vérifier."
     },
     "obdPort": {
       "en": "Under the driver's side lower dash next to the steering column (B5.5), or inside the centre console storage cubby near the handbrake on early B5 models.",
@@ -9534,7 +9534,7 @@
     },
     "mileageReality": {
       "en": "On K-line PL45 cars (1997-2005), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PL45 en ligne K (1997-2005), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PL45 en K-line (1997-2005), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -9572,7 +9572,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour la Volkswagen Passat B5 / B5.5 (3B) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de la Volkswagen Passat B5 / B5.5 (3B) ?",
@@ -9580,10 +9580,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur la Volkswagen Passat B5 / B5.5 (3B) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -9608,19 +9608,19 @@
     "frName": "la Volkswagen Polo / Lupo (6N)",
     "seoTitle": {
       "en": "VW Polo 6N/6N2 & Lupo (6X) K-line OBD diagnostics",
-      "fr": "Diagnostic VW Polo 6N/6N2 et Lupo (6X) ligne K"
+      "fr": "Diagnostic VW Polo 6N/6N2 et Lupo (6X) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Volkswagen Polo / Lupo (6N / 6N2 / 6X) (1995-2005): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur la Volkswagen Polo / Lupo (6N) (1995-2005) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur la Volkswagen Polo / Lupo (6N) (1995-2005) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Volkswagen Polo / Lupo (6N / 6N2 / 6X) (1995-2005) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen Polo / Lupo (6N) (1995-2005) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen Polo / Lupo (6N) (1995-2005) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "Pure K-line KWP1281/KWP2000 city-car platform; simple module set (Engine, ABS, Immobiliser 25, Cluster 17, Airbag).",
-      "fr": "Plateforme citadine pure ligne K (KWP1281/KWP2000) avec peu de calculateurs (Moteur, ABS, Antidémarrage 25, Combiné 17)."
+      "fr": "Plateforme citadine pure K-line (KWP1281/KWP2000) avec peu de calculateurs (Moteur, ABS, Antidémarrage 25, Combiné 17)."
     },
     "obdPort": {
       "en": "Behind the lower dash storage tray on the driver's side (6N) or behind the ashtray cover in the centre console (6N2 / Lupo 6X).",
@@ -9628,7 +9628,7 @@
     },
     "mileageReality": {
       "en": "On K-line A03 cars (1995-2005), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une A03 en ligne K (1995-2005), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une A03 en K-line (1995-2005), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -9666,7 +9666,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour la Volkswagen Polo / Lupo (6N) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de la Volkswagen Polo / Lupo (6N) ?",
@@ -9674,10 +9674,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur la Volkswagen Polo / Lupo (6N) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -9701,19 +9701,19 @@
     "frName": "la Volkswagen Polo (9N / 9N3)",
     "seoTitle": {
       "en": "VW Polo 9N & 9N3 (2002-2009) K-line diagnostics",
-      "fr": "Diagnostic VW Polo 9N / 9N3 (2002-2009) ligne K"
+      "fr": "Diagnostic VW Polo 9N / 9N3 (2002-2009) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Volkswagen Polo (9N / 9N3) (2002-2009): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur la Volkswagen Polo (9N / 9N3) (2002-2009) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur la Volkswagen Polo (9N / 9N3) (2002-2009) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Volkswagen Polo (9N / 9N3) (2002-2009) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen Polo (9N / 9N3) (2002-2009) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Volkswagen Polo (9N / 9N3) (2002-2009) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "PQ24 K-line platform sharing modules with the Fabia 6Y and Ibiza 6L, including 44 Electro-Hydraulic Power Steering and 09 Central Electronics.",
-      "fr": "Plateforme PQ24 ligne K partagée avec Fabia 6Y et Ibiza 6L, incluant 44 Direction assistée électro-hydraulique et 09 Centrale électrique."
+      "fr": "Plateforme PQ24 K-line partagée avec Fabia 6Y et Ibiza 6L, incluant 44 Direction assistée électro-hydraulique et 09 Centrale électrique."
     },
     "obdPort": {
       "en": "Under the driver's side dashboard above the pedals, left of the steering column.",
@@ -9721,7 +9721,7 @@
     },
     "mileageReality": {
       "en": "On K-line PQ24 cars (2002-2009), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PQ24 en ligne K (2002-2009), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PQ24 en K-line (2002-2009), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -9759,7 +9759,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour la Volkswagen Polo (9N / 9N3) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de la Volkswagen Polo (9N / 9N3) ?",
@@ -9767,10 +9767,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur la Volkswagen Polo (9N / 9N3) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -9794,19 +9794,19 @@
     "frName": "l'Audi A3 / S3 (8L)",
     "seoTitle": {
       "en": "Audi A3 & S3 (8L, 1996-2003) K-line diagnostics",
-      "fr": "Diagnostic Audi A3 / S3 (8L, 1996-2003) ligne K"
+      "fr": "Diagnostic Audi A3 / S3 (8L, 1996-2003) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Audi Audi A3 / S3 (8L) (1996-2003): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur l'Audi A3 / S3 (8L) (1996-2003) : ligne K KWP2000 et KWP1281 expérimental (vGate MIC3X2X), défauts, mesures, codage 5 chiffres et adaptateur."
+      "fr": "VAG Scope sur l'Audi A3 / S3 (8L) (1996-2003) : K-line KWP2000 et KWP1281 expérimental (vGate MIC3X2X), défauts, mesures, codage 5 chiffres et adaptateur."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Audi Audi A3 / S3 (8L) (1996-2003) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi A3 / S3 (8L) (1996-2003) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi A3 / S3 (8L) (1996-2003) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "PQ34 K-line platform including S3 8L 1.8T Quattro (22 Haldex AWD, 01 Engine ME7.5, 35 Central Locking).",
-      "fr": "Plateforme PQ34 ligne K dont S3 8L 1.8T Quattro (22 Haldex, 01 Moteur ME7.5, 35 Verrouillage centralisé)."
+      "fr": "Plateforme PQ34 K-line dont S3 8L 1.8T Quattro (22 Haldex, 01 Moteur ME7.5, 35 Verrouillage centralisé)."
     },
     "obdPort": {
       "en": "In the driver's footwell under the lower dashboard knee panel, or behind the centre ashtray on early pre-facelift 8L models.",
@@ -9814,7 +9814,7 @@
     },
     "mileageReality": {
       "en": "On K-line PQ34 cars (1996-2003), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PQ34 en ligne K (1996-2003), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PQ34 en K-line (1996-2003), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -9852,7 +9852,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour l'Audi A3 / S3 (8L) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de l'Audi A3 / S3 (8L) ?",
@@ -9860,10 +9860,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur l'Audi A3 / S3 (8L) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -9889,19 +9889,19 @@
     "frName": "l'Audi A4 / S4 B5 (8D)",
     "seoTitle": {
       "en": "Audi A4 & S4 B5 (8D) K-line OBD diagnostics",
-      "fr": "Diagnostic Audi A4 / S4 B5 (8D) ligne K"
+      "fr": "Diagnostic Audi A4 / S4 B5 (8D) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Audi Audi A4 / S4 (B5) (1995-2001): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur l'Audi A4 / S4 B5 (8D) (1995-2001) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur l'Audi A4 / S4 B5 (8D) (1995-2001) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Audi Audi A4 / S4 (B5) (1995-2001) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi A4 / S4 B5 (8D) (1995-2001) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi A4 / S4 B5 (8D) (1995-2001) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "Classic PL45 K-line chassis covering 1.8T, 1.9 TDI, 2.5 TDI V6 and 2.7 BiTurbo S4/RS4.",
-      "fr": "Châssis PL45 ligne K couvrant 1.8T, 1.9 TDI, 2.5 TDI V6 et 2.7 BiTurbo S4/RS4."
+      "fr": "Châssis PL45 K-line couvrant 1.8T, 1.9 TDI, 2.5 TDI V6 et 2.7 BiTurbo S4/RS4."
     },
     "obdPort": {
       "en": "In the rear centre console ashtray behind the handbrake (early B5) or under the driver's lower dash near the bonnet release (facelift B5).",
@@ -9909,7 +9909,7 @@
     },
     "mileageReality": {
       "en": "On K-line PL45 cars (1995-2001), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PL45 en ligne K (1995-2001), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PL45 en K-line (1995-2001), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -9947,7 +9947,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour l'Audi A4 / S4 B5 (8D) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de l'Audi A4 / S4 B5 (8D) ?",
@@ -9955,10 +9955,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur l'Audi A4 / S4 B5 (8D) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -9984,19 +9984,19 @@
     "frName": "l'Audi A4 / S4 B6 (8E)",
     "seoTitle": {
       "en": "Audi A4 & S4 B6 (8E) K-line OBD diagnostics",
-      "fr": "Diagnostic Audi A4 / S4 B6 (8E) ligne K"
+      "fr": "Diagnostic Audi A4 / S4 B6 (8E) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Audi Audi A4 / S4 (B6) (2001-2005): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur l'Audi A4 / S4 B6 (8E) (2001-2005) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur l'Audi A4 / S4 B6 (8E) (2001-2005) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Audi Audi A4 / S4 (B6) (2001-2005) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi A4 / S4 B6 (8E) (2001-2005) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi A4 / S4 B6 (8E) (2001-2005) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "PL46 K-line architecture with 09 Central Electronics, 46 Comfort, 16 Steering Wheel and 02 Multitronic/Tiptronic units.",
-      "fr": "Architecture PL46 ligne K avec 09 Centrale électrique, 46 Confort, 16 Colonne de direction et 02 Multitronic/Tiptronic."
+      "fr": "Architecture PL46 K-line avec 09 Centrale électrique, 46 Confort, 16 Colonne de direction et 02 Multitronic/Tiptronic."
     },
     "obdPort": {
       "en": "Under the driver's side lower dashboard trim, directly above the bonnet release lever.",
@@ -10004,7 +10004,7 @@
     },
     "mileageReality": {
       "en": "On K-line PL46 cars (2001-2005), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PL46 en ligne K (2001-2005), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PL46 en K-line (2001-2005), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -10042,7 +10042,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour l'Audi A4 / S4 B6 (8E) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de l'Audi A4 / S4 B6 (8E) ?",
@@ -10050,10 +10050,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur l'Audi A4 / S4 B6 (8E) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -10079,19 +10079,19 @@
     "frName": "l'Audi A6 / Allroad C5 (4B)",
     "seoTitle": {
       "en": "Audi A6 & Allroad C5 (4B) K-line diagnostics",
-      "fr": "Diagnostic Audi A6 / Allroad C5 (4B) ligne K"
+      "fr": "Diagnostic Audi A6 / Allroad C5 (4B) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Audi Audi A6 / Allroad (C5) (1997-2004): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur l'Audi A6 / Allroad C5 (4B) (1997-2004) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur l'Audi A6 / Allroad C5 (4B) (1997-2004) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Audi Audi A6 / Allroad (C5) (1997-2004) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi A6 / Allroad C5 (4B) (1997-2004) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi A6 / Allroad C5 (4B) (1997-2004) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "C5 K-line architecture covering 1.9/2.5 TDI, 2.7T, 4.2 V8 and Allroad air suspension (34 Level Control).",
-      "fr": "Architecture C5 ligne K couvrant 1.9/2.5 TDI, 2.7T, 4.2 V8 et suspension pneumatique Allroad (34 Correcteur d'assiette)."
+      "fr": "Architecture C5 K-line couvrant 1.9/2.5 TDI, 2.7T, 4.2 V8 et suspension pneumatique Allroad (34 Correcteur d'assiette)."
     },
     "obdPort": {
       "en": "Under the lower left dashboard trim in the driver's footwell, near the bonnet release.",
@@ -10099,7 +10099,7 @@
     },
     "mileageReality": {
       "en": "On K-line C5 cars (1997-2004), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une C5 en ligne K (1997-2004), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une C5 en K-line (1997-2004), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -10137,7 +10137,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour l'Audi A6 / Allroad C5 (4B) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de l'Audi A6 / Allroad C5 (4B) ?",
@@ -10145,10 +10145,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur l'Audi A6 / Allroad C5 (4B) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -10173,19 +10173,19 @@
     "frName": "l'Audi TT Mk1 (8N)",
     "seoTitle": {
       "en": "Audi TT Mk1 (8N, 1998-2006) K-line diagnostics",
-      "fr": "Diagnostic Audi TT Mk1 (8N, 1998-2006) ligne K"
+      "fr": "Diagnostic Audi TT Mk1 (8N, 1998-2006) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Audi Audi TT Mk1 (8N) (1998-2006): K-line KWP2000 & experimental KWP1281 (vGate MIC3X2X), faults, live blocks, 5-digit coding & adapter guide.",
-      "fr": "VAG Scope sur l'Audi TT Mk1 (8N) (1998-2006) : ligne K KWP2000 et KWP1281 expérimental (vGate MIC3X2X), défauts, mesures, codage 5 chiffres et adaptateur."
+      "fr": "VAG Scope sur l'Audi TT Mk1 (8N) (1998-2006) : K-line KWP2000 et KWP1281 expérimental (vGate MIC3X2X), défauts, mesures, codage 5 chiffres et adaptateur."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Audi Audi TT Mk1 (8N) (1998-2006) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi TT Mk1 (8N) (1998-2006) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge l'Audi TT Mk1 (8N) (1998-2006) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "PQ34 K-line sports coupe/roadster with 1.8T (180/225) and 3.2 VR6 engines, Gen 1 Haldex (22 AWD) and Magneti Marelli cluster (17).",
-      "fr": "Coupé/roadster PQ34 ligne K (1.8T 180/225, 3.2 VR6) avec Haldex Gen 1 (22) et combiné Magneti Marelli (17)."
+      "fr": "Coupé/roadster PQ34 K-line (1.8T 180/225, 3.2 VR6) avec Haldex Gen 1 (22) et combiné Magneti Marelli (17)."
     },
     "obdPort": {
       "en": "Under the driver's side dashboard knee bolster, just to the left of the steering column.",
@@ -10193,7 +10193,7 @@
     },
     "mileageReality": {
       "en": "On K-line PQ34 cars (1998-2006), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PQ34 en ligne K (1998-2006), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PQ34 en K-line (1998-2006), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -10231,7 +10231,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour l'Audi TT Mk1 (8N) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de l'Audi TT Mk1 (8N) ?",
@@ -10239,10 +10239,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur l'Audi TT Mk1 (8N) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -10267,19 +10267,19 @@
     "frName": "la Škoda Octavia 1 (1U)",
     "seoTitle": {
       "en": "Škoda Octavia 1 (1U) K-line OBD diagnostics",
-      "fr": "Diagnostic Škoda Octavia 1 (1U) ligne K"
+      "fr": "Diagnostic Škoda Octavia 1 (1U) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Škoda Octavia 1 (1U) (1996-2010): K-line KWP2000 & experimental KWP1281 (vGate MIC3X2X), faults, live blocks, 5-digit coding & adapter guide.",
-      "fr": "VAG Scope sur la Škoda Octavia 1 (1U) (1996-2010) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur la Škoda Octavia 1 (1U) (1996-2010) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Škoda Octavia 1 (1U) (1996-2010) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Škoda Octavia 1 (1U) (1996-2010) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Škoda Octavia 1 (1U) (1996-2010) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "PQ34 K-line platform sharing Golf 4 mechanicals (1.9 TDI ALH/ASV/ASZ, 1.8T RS) with straightforward K-line modules.",
-      "fr": "Plateforme PQ34 ligne K partageant la mécanique de la Golf 4 (1.9 TDI ALH/ASV/ASZ, 1.8T RS)."
+      "fr": "Plateforme PQ34 K-line partageant la mécanique de la Golf 4 (1.9 TDI ALH/ASV/ASZ, 1.8T RS)."
     },
     "obdPort": {
       "en": "Inside the driver's lower storage tray under the steering wheel (hinged flap on the left side).",
@@ -10287,7 +10287,7 @@
     },
     "mileageReality": {
       "en": "On K-line PQ34 cars (1996-2010), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PQ34 en ligne K (1996-2010), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PQ34 en K-line (1996-2010), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -10325,7 +10325,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour la Škoda Octavia 1 (1U) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de la Škoda Octavia 1 (1U) ?",
@@ -10333,10 +10333,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur la Škoda Octavia 1 (1U) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -10361,19 +10361,19 @@
     "frName": "la Škoda Fabia 1 (6Y)",
     "seoTitle": {
       "en": "Škoda Fabia 1 (6Y) K-line OBD diagnostics",
-      "fr": "Diagnostic Škoda Fabia 1 (6Y) ligne K"
+      "fr": "Diagnostic Škoda Fabia 1 (6Y) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Škoda Fabia 1 (6Y) (1999-2007): K-line KWP2000 & experimental KWP1281 (vGate MIC3X2X), faults, live blocks, 5-digit coding & adapter guide.",
-      "fr": "VAG Scope sur la Škoda Fabia 1 (6Y) (1999-2007) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur la Škoda Fabia 1 (6Y) (1999-2007) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Škoda Fabia 1 (6Y) (1999-2007) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Škoda Fabia 1 (6Y) (1999-2007) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Škoda Fabia 1 (6Y) (1999-2007) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "PQ24 K-line platform (1.2 HTP, 1.4 16V, 1.9 SDI/TDI vRS) with 44 Electro-Hydraulic Power Steering and 09 Central Electronics.",
-      "fr": "Plateforme PQ24 ligne K (1.2 HTP, 1.4 16V, 1.9 SDI/TDI RS) avec 44 Direction assistée électro-hydraulique et 09 Centrale électrique."
+      "fr": "Plateforme PQ24 K-line (1.2 HTP, 1.4 16V, 1.9 SDI/TDI RS) avec 44 Direction assistée électro-hydraulique et 09 Centrale électrique."
     },
     "obdPort": {
       "en": "Inside the small fold-down cubby box below the headlight switch on the driver's side.",
@@ -10381,7 +10381,7 @@
     },
     "mileageReality": {
       "en": "On K-line PQ24 cars (1999-2007), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PQ24 en ligne K (1999-2007), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PQ24 en K-line (1999-2007), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -10419,7 +10419,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour la Škoda Fabia 1 (6Y) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de la Škoda Fabia 1 (6Y) ?",
@@ -10427,10 +10427,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur la Škoda Fabia 1 (6Y) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -10455,19 +10455,19 @@
     "frName": "la Seat Leon / Toledo 1 (1M)",
     "seoTitle": {
       "en": "Seat Leon & Toledo 1 (1M) K-line diagnostics",
-      "fr": "Diagnostic Seat Leon / Toledo 1 (1M) ligne K"
+      "fr": "Diagnostic Seat Leon / Toledo 1 (1M) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Seat Leon / Toledo 1 (1M) (1999-2006): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur la Seat Leon / Toledo 1 (1M) (1999-2006) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur la Seat Leon / Toledo 1 (1M) (1999-2006) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Seat Leon / Toledo 1 (1M) (1999-2006) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Seat Leon / Toledo 1 (1M) (1999-2006) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Seat Leon / Toledo 1 (1M) (1999-2006) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "PQ34 K-line platform including 1.9 TDI 110/130/150 ARL and 1.8T Cupra / Cupra R.",
-      "fr": "Plateforme PQ34 ligne K incluant les 1.9 TDI 110/130/150 ARL et 1.8T Cupra / Cupra R."
+      "fr": "Plateforme PQ34 K-line incluant les 1.9 TDI 110/130/150 ARL et 1.8T Cupra / Cupra R."
     },
     "obdPort": {
       "en": "Behind the removable trim panel under the ashtray in the lower centre console.",
@@ -10475,7 +10475,7 @@
     },
     "mileageReality": {
       "en": "On K-line PQ34 cars (1999-2006), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PQ34 en ligne K (1999-2006), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PQ34 en K-line (1999-2006), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -10513,7 +10513,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour la Seat Leon / Toledo 1 (1M) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de la Seat Leon / Toledo 1 (1M) ?",
@@ -10521,10 +10521,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur la Seat Leon / Toledo 1 (1M) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
@@ -10549,19 +10549,19 @@
     "frName": "la Seat Ibiza / Cordoba 3 (6L)",
     "seoTitle": {
       "en": "Seat Ibiza 3 (6L, 2002-2008) K-line diagnostics",
-      "fr": "Diagnostic Seat Ibiza 3 (6L, 2002-2008) ligne K"
+      "fr": "Diagnostic Seat Ibiza 3 (6L, 2002-2008) K-line"
     },
     "metaDesc": {
       "en": "VAG Scope on Seat Ibiza / Cordoba 3 (6L) (2002-2008): K-line KWP2000 & experimental KWP1281 (vGate), faults, live blocks and 5-digit coding.",
-      "fr": "VAG Scope sur la Seat Ibiza / Cordoba 3 (6L) (2002-2008) : ligne K KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
+      "fr": "VAG Scope sur la Seat Ibiza / Cordoba 3 (6L) (2002-2008) : K-line KWP2000 et KWP1281 (vGate), défauts, mesures et codage 5 chiffres."
     },
     "answer": {
       "en": "Yes (experimental from 1.0.3): VAG Scope supports the Seat Ibiza / Cordoba 3 (6L) (2002-2008) over K-line, 100% offline. KWP2000 K-line modules work with good Bluetooth ELM327/vGate adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT).",
-      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Seat Ibiza / Cordoba 3 (6L) (2002-2008) sur ligne K, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
+      "fr": "Oui (expérimental dès la 1.0.3) : VAG Scope prend en charge la Seat Ibiza / Cordoba 3 (6L) (2002-2008) en K-line, 100 % hors ligne. Les calculateurs KWP2000 fonctionnent avec un bon adaptateur ELM327/vGate Bluetooth, tandis que le protocole KWP1281 nécessite un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT)."
     },
     "note": {
       "en": "PQ24 K-line platform sharing modules with Polo 9N and Fabia 6Y (1.4 16V, 1.8T FR/Cupra, 1.9 TDI 130/160).",
-      "fr": "Plateforme PQ24 ligne K partagée avec Polo 9N et Fabia 6Y (1.4 16V, 1.8T FR/Cupra, 1.9 TDI 130/160)."
+      "fr": "Plateforme PQ24 K-line partagée avec Polo 9N et Fabia 6Y (1.4 16V, 1.8T FR/Cupra, 1.9 TDI 130/160)."
     },
     "obdPort": {
       "en": "Behind the lower left dashboard storage pocket next to the steering column.",
@@ -10569,7 +10569,7 @@
     },
     "mileageReality": {
       "en": "On K-line PQ24 cars (2002-2008), independent mileage storage is limited compared to newer UDS cars: the instrument cluster (17) and some EDC15 diesel ECUs store distance, while older petrol modules often do not. VAG Scope shows whichever readings are available strictly as one clue alongside service records.",
-      "fr": "Sur une PQ24 en ligne K (2002-2008), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
+      "fr": "Sur une PQ24 en K-line (2002-2008), moins de calculateurs stockent un kilométrage indépendant que sur une UDS récente : le combiné (17) et certains calculateurs TDI EDC15 le conservent, rarement les anciens blocs essence. VAG Scope affiche les valeurs disponibles comme simple indice à recouper avec les factures."
     },
     "checkpoints": {
       "en": [
@@ -10607,7 +10607,7 @@
       "fr": [
         {
           "q": "Quel adaptateur Bluetooth faut-il pour la Seat Ibiza / Cordoba 3 (6L) ?",
-          "a": "Les calculateurs KWP2000 ligne K fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la ligne K."
+          "a": "Les calculateurs KWP2000 K-line fonctionnent avec un bon ELM327/vGate Bluetooth (vLinker MC+ ou vGate iCar Pro 2S), tandis que le KWP1281 (expérimental) demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Les clones bon marché ne tiennent pas la K-line."
         },
         {
           "q": "Où se trouve la prise OBD de la Seat Ibiza / Cordoba 3 (6L) ?",
@@ -10615,10 +10615,10 @@
         },
         {
           "q": "Peut-on faire du codage, des adaptations et la remise à zéro entretien sur la Seat Ibiza / Cordoba 3 (6L) ?",
-          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge sur ligne K, avec sauvegarde et confirmation."
+          "a": "Oui : codage court à 5 chiffres, Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d'entretien sont pris en charge en K-line, avec sauvegarde et confirmation."
         },
         {
-          "q": "Le scan du calculateur Airbag 15 est-il sûr en ligne K ?",
+          "q": "Le scan du calculateur Airbag 15 est-il sûr en K-line ?",
           "a": "Sur 1J (Golf 4/Bora) et 9C (New Beetle), VAG Scope ignore automatiquement 15 Airbag lors des scans automatiques pour protéger les boîtiers 6Q0-909-605-A sensibles, et affiche un avertissement avant toute ouverture manuelle."
         }
       ]
