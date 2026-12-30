@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SFD Golf 8, A3 8Y, ID.3 : le point | VAG Scope</title>
-  <meta name="description" content="SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : ce que le verrou bloque, ce qui se lit encore hors ligne et comment s'en rendre compte.">
+  <title>SFD &amp; SFD2 Golf 8, A3 8Y, ID.3 : déverrouillage hors ligne | VAG Scope</title>
+  <meta name="description" content="SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : lecture hors ligne, déverrouillage SFD1 par jeton externe, filtre passerelle et limites.">
   <meta name="theme-color" content="#0b3f4b">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,20 +19,20 @@
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/guides/sfd-protection-vw-audi-2020-plus/">
   <meta property="og:type" content="article">
-  <meta property="article:modified_time" content="2026-12-02">
+  <meta property="article:modified_time" content="2026-12-30">
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://mtmagicapps.github.io/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/">
-  <meta property="og:title" content="SFD Golf 8, A3 8Y, ID.3 : le point | VAG Scope">
-  <meta property="og:description" content="SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : ce que le verrou bloque, ce qui se lit encore hors ligne et comment s'en rendre compte.">
+  <meta property="og:title" content="SFD &amp; SFD2 Golf 8, A3 8Y, ID.3 : déverrouillage hors ligne | VAG Scope">
+  <meta property="og:description" content="SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : lecture hors ligne, déverrouillage SFD1 par jeton externe, filtre passerelle et limites.">
   <meta property="og:image" content="https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope : vérifiez une VW, Audi, Seat ou Škoda d’occasion avant de l’acheter">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"SFD sur Golf 8, A3 8Y, Octavia 4, ID.3 : que peut-on encore faire ?","description":"SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : ce que le verrou bloque, ce qui se lit encore hors ligne et comment s'en rendre compte.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-02","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"SFD sur Golf 8, A3 8Y, Octavia 4, ID.3 : que peut-on encore faire ?","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Peut-on contourner le SFD avec un ELM327 ?","acceptedAnswer":{"@type":"Answer","text":"Non. Le boîtier n'y est pour rien, le jeton vient d'un serveur. VAG Scope n'a pas la permission d'aller sur internet, elle ne peut pas le demander. Si le codage d'une voiture récente est votre priorité, il faut passer par un service en ligne. Pour le reste, une appli sans abonnement suffit."}},{"@type":"Question","name":"Faut-il le SFD pour lire ou effacer des défauts ?","acceptedAnswer":{"@type":"Answer","text":"Pour lire, non. L'effacement passe en général aussi, et l'appli affiche la réponse si un calculateur refuse."}},{"@type":"Question","name":"Le SFD2, c'est différent ?","acceptedAnswer":{"@type":"Answer","text":"Même principe, en plus strict, sur les voitures les plus récentes."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"SFD & SFD2 sur Golf 8, A3 8Y, Octavia 4, ID.3 : ce qui passe hors ligne","description":"SFD et SFD2 sur Golf 8, A3 8Y, Octavia 4, Leon 4, ID.3 et ID.4 : lecture hors ligne, déverrouillage SFD1 par jeton externe, filtre passerelle et limites.","inLanguage":"fr","datePublished":"2026-12-02","dateModified":"2026-12-30","url":"https://mtmagicapps.github.io/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-fr.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/fr/vag-scope/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/fr/vag-scope/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/"},{"@type":"ListItem","position":3,"name":"SFD & SFD2 sur Golf 8, A3 8Y, Octavia 4, ID.3 : ce qui passe hors ligne","item":"https://mtmagicapps.github.io/fr/vag-scope/guides/sfd-protection-vw-audi-2020-plus/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Un ELM327 peut-il contourner le SFD tout seul ?","acceptedAnswer":{"@type":"Answer","text":"Non. Aucun adaptateur Bluetooth ne génère de jeton signé constructeur. VAG Scope permet de récupérer le challenge et d'appliquer un jeton SFD1 signé hors ligne, sans jamais connecter l'appli à internet."}},{"@type":"Question","name":"Faut-il un jeton SFD pour lire les défauts ou vérifier le kilométrage ?","acceptedAnswer":{"@type":"Answer","text":"Non. La lecture des défauts, des freeze-frames, des mesures live et les contrôles kilométrage / VIN passent 100 % hors ligne sans jeton."}},{"@type":"Question","name":"Quelle différence entre SFD1 et SFD2 dans VAG Scope ?","acceptedAnswer":{"@type":"Answer","text":"SFD1 déverrouille un calculateur pour une fenêtre de temps ou de distance et fonctionne hors ligne dans VAG Scope avec un jeton signé externe (y compris la désactivation du filtre passerelle sur les 2024+ capot ouvert). Les lignes marquées [SFD2] demandent une signature constructeur en ligne à chaque écriture et ne sont pas déverrouillables hors ligne."}}]}</script>
   <!-- /build:head -->
 </head>
 <body>
@@ -61,38 +61,46 @@
   <main id="main">
     <article class="wrap doc guide">
       <p class="doc-back"><a href="/fr/vag-scope/guides/">← Tous les guides</a></p>
-      <h1>SFD sur Golf 8, A3 8Y, Octavia 4, ID.3 : que peut-on encore faire ?</h1>
-      <p class="guide-meta">Mis à jour le <time datetime="2026-12-02">2 décembre 2026</time></p>
-      <p class="answer">SFD est un verrou posé par le groupe VW sur l'écriture dans les calculateurs, à partir de 2020 environ. Lire les défauts, suivre des mesures, vérifier kilométrage et VIN reste possible hors ligne. Pour coder ou adapter un module protégé, il faut un déverrouillage signé par le serveur du constructeur.</p>
-      <h2 id="c-est-quoi-le-sfd">C'est quoi, le SFD ?</h2>
-      <p>Schutz Fahrzeugdiagnose, la protection du diagnostic. Avant d'accepter une écriture, le calculateur réclame un jeton signé par le constructeur, valable pour ce calculateur et pour un temps limité. SFD2 est la version plus récente et plus sévère.</p>
-      <p>Un refus SFD n'est pas une panne. Le calculateur est simplement verrouillé d'origine.</p>
-      <h2 id="quelles-voitures-ont-le-sfd">Quelles voitures ont le SFD ?</h2>
-      <p>Golf 8, Octavia 4, Leon 4 et Formentor, A3 8Y, ID.3, ID.4 et les autres modèles MQB-evo et MEB, à partir de 2020. L'A6 C8 est concernée aussi. Sur une même voiture, certains calculateurs sont verrouillés et d'autres non. Les <a href="/fr/vag-scope/models/">pages par modèle</a> l'indiquent.</p>
-      <h2 id="ce-qui-marche-sans-deverrouillage">Ce qui marche sans déverrouillage</h2>
+      <h1>SFD &amp; SFD2 sur Golf 8, A3 8Y, Octavia 4, ID.3 : ce qui passe hors ligne</h1>
+      <p class="guide-meta">Mis à jour le <time datetime="2026-12-30">30 décembre 2026</time></p>
+      <p class="answer">Le SFD verrouille l'écriture dans certains calculateurs VW/Audi/Seat/Škoda à partir de 2020 tant qu'un jeton signé constructeur n'est pas envoyé. Lire les défauts, les mesures live, le kilométrage et le VIN marche toujours hors ligne sans jeton. Dès VAG Scope 1.0.5, l'appli gère aussi le déverrouillage SFD1 hors ligne via un jeton signé externe (Base64/Hex), le reverrouillage (module ou véhicule complet) et la désactivation temporaire du filtre passerelle (19) sur les modèles SFD2 2024+ capot ouvert. La génération automatique de jetons en ligne et les écritures [SFD2] restent hors périmètre.</p>
+      <h2 id="c-est-quoi-sfd-et-sfd2">C'est quoi SFD et SFD2 ?</h2>
+      <p><strong>SFD</strong> (<em>Schutz Fahrzeugdiagnose</em>) verrouille le codage, les adaptations et certains tests actionneurs sur beaucoup de calculateurs MQB-evo et MEB depuis 2020 : le module refuse l'écriture tant qu'on ne lui envoie pas un jeton signé pour ce calculateur et pour une durée limitée.</p>
+      <p><strong>SFD2</strong> (à partir de 2024 environ, norme UNECE R155/R156) ajoute deux couches : un <strong>filtre de diagnostic dans la passerelle (<code>19</code>)</strong> actif capot fermé, et une <strong>protection écriture par écriture (<code>[SFD2]</code>)</strong> sur certains réglages qui demandent une signature en ligne par opération.</p>
+      <p>Un refus SFD n'est pas une panne : le calculateur est simplement verrouillé d'usine.</p>
+      <h2 id="quelles-voitures-sont-concernees">Quelles voitures sont concernées ?</h2>
+      <p>Golf 8, Octavia 4, Leon 4 et Formentor, Audi A3 8Y, A6 C8, ID.3, ID.4, Enyaq et les autres plateformes MQB-evo / MEB / MLB-evo à partir de 2020. Sur une même voiture, tous les calculateurs ne sont pas verrouillés. Les <a href="/fr/vag-scope/models/">pages par modèle</a> indiquent les générations concernées.</p>
+      <h2 id="ce-qui-marche-hors-ligne-dans-vag-scope">Ce qui marche hors ligne dans VAG Scope</h2>
+      <p>VAG Scope n'a <strong>aucune permission internet</strong> (pas de compte, pas de cloud, aucun contact serveur). Voici le détail exact sur les modèles 2020+ :</p>
       <div class="table-wrap"><table>
-        <thead><tr><th scope="col"></th><th scope="col">Hors ligne</th></tr></thead>
+        <thead><tr><th scope="col">Fonction</th><th scope="col">Hors ligne sans jeton</th><th scope="col">Hors ligne avec jeton signé externe (1.0.5+)</th></tr></thead>
         <tbody>
-          <tr><td data-label="">Scan des calculateurs, y compris en CAN 29 bits</td><td data-label="Hors ligne">oui</td></tr>
-          <tr><td data-label="">Codes défaut et contexte</td><td data-label="Hors ligne">oui</td></tr>
-          <tr><td data-label="">Mesures en direct</td><td data-label="Hors ligne">oui</td></tr>
-          <tr><td data-label="">Bilan de santé, kilométrage, VIN</td><td data-label="Hors ligne">oui</td></tr>
-          <tr><td data-label="">Lecture de l'identification et du codage</td><td data-label="Hors ligne">oui</td></tr>
-          <tr><td data-label="">Codage et adaptation d'un module protégé</td><td data-label="Hors ligne">non</td></tr>
-          <tr><td data-label="">Certains tests actionneurs d'un module protégé</td><td data-label="Hors ligne">non</td></tr>
+          <tr><td data-label="Fonction">Scan des calculateurs (CAN 11 et 29 bits)</td><td data-label="Hors ligne sans jeton">Oui</td><td data-label="Hors ligne avec jeton signé externe (1.0.5+)">Oui</td></tr>
+          <tr><td data-label="Fonction">Codes défaut + freeze-frame et mesures live</td><td data-label="Hors ligne sans jeton">Oui</td><td data-label="Hors ligne avec jeton signé externe (1.0.5+)">Oui</td></tr>
+          <tr><td data-label="Fonction">Bilan de santé, <a href="/fr/vag-scope/guides/used-car-mileage-check/">kilométrage</a> et <a href="/fr/vag-scope/guides/vin-check/">VIN</a></td><td data-label="Hors ligne sans jeton">Oui</td><td data-label="Hors ligne avec jeton signé externe (1.0.5+)">Oui</td></tr>
+          <tr><td data-label="Fonction">Codage / adaptation sur module non protégé</td><td data-label="Hors ligne sans jeton">Oui</td><td data-label="Hors ligne avec jeton signé externe (1.0.5+)">Oui</td></tr>
+          <tr><td data-label="Fonction">Demande de challenge SFD1, déverrouillage par jeton externe &amp; reverrouillage</td><td data-label="Hors ligne sans jeton">-</td><td data-label="Hors ligne avec jeton signé externe (1.0.5+)">Oui (jeton Base64 ou Hex)</td></tr>
+          <tr><td data-label="Fonction">Désactivation du filtre passerelle (<code>19</code>) sur SFD2 2024+ (capot ouvert)</td><td data-label="Hors ligne sans jeton">-</td><td data-label="Hors ligne avec jeton signé externe (1.0.5+)">Oui (jusqu'au prochain contact)</td></tr>
+          <tr><td data-label="Fonction">Génération automatique de jeton en ligne</td><td data-label="Hors ligne sans jeton">Non</td><td data-label="Hors ligne avec jeton signé externe (1.0.5+)">Non (zéro permission réseau)</td></tr>
+          <tr><td data-label="Fonction">Éléments protégés <code>[SFD2]</code> écriture par écriture</td><td data-label="Hors ligne sans jeton">Non</td><td data-label="Hors ligne avec jeton signé externe (1.0.5+)">Non (signature en ligne par écriture)</td></tr>
         </tbody>
       </table></div>
-      <p>Pour un achat d'occasion ou une recherche de panne, l'essentiel est donc accessible.</p>
-      <h2 id="comment-savoir-si-c-est-bien-le-sfd-qui-bloque">Comment savoir si c'est bien le SFD qui bloque ?</h2>
-      <p>Si le scan passe, que les défauts se lisent et que seule l'écriture est refusée sur une voiture de 2020 ou plus, ne cherchez pas plus loin. VAG Scope affiche la réponse du calculateur telle quelle, et le journal du protocole garde l'échange complet. Joignez-le si vous posez la question sur un forum.</p>
-      <p>Ne retentez pas dix fois : après plusieurs accès refusés, un calculateur peut se bloquer un moment.</p>
+      <h2 id="comment-marche-le-deverrouillage-sfd1-hors-ligne">Comment marche le déverrouillage SFD1 hors ligne ?</h2>
+      <p>Sur tout calculateur SFD, VAG Scope lit l'état en direct, affiche les badges <code>[SFD]</code> / <code>[SFD2]</code> sur les éléments concernés et propose un écran <strong>Protection SFD</strong> dédié :</p>
+      <ol>
+        <li><strong>Demander le challenge unique</strong> au calculateur, puis le copier, partager ou enregistrer en <code>.txt</code> (Base64 ou Hex). L'appli maintient la session ouverte pendant que vous récupérez votre jeton signé de votre côté.</li>
+        <li><strong>Coller ou charger le jeton signé</strong> : VAG Scope l'envoie au calculateur, affiche le décompte en direct (minutes restantes ou mode 200 km) et enregistre une empreinte locale dans le journal de modifications (le jeton brut n'est jamais stocké).</li>
+        <li><strong>Filtre de diagnostic passerelle (<code>19</code>) sur modèles SFD2 2024+ :</strong> une fois le SFD1 de la passerelle déverrouillé et le <strong>capot ouvert</strong>, vous pouvez désactiver temporairement le filtre jusqu'au prochain cycle de contact pour diagnostiquer et coder normalement les éléments hors SFD2.</li>
+        <li><strong>Reverrouiller à tout moment :</strong> reverrouillage immédiat du module ouvert ou broadcast à tous les calculateurs SFD déverrouillés de la voiture.</li>
+        <li><strong>Testable en mode Démo :</strong> la <strong>VW ID.4 GTX</strong> de démo intégrée simule tout le flux SFD1 + filtre passerelle avec un jeton de test en un clic.</li>
+      </ol>
       <h2 id="questions-frequentes">Questions fréquentes</h2>
-      <h3 id="peut-on-contourner-le-sfd-avec-un-elm327">Peut-on contourner le SFD avec un ELM327 ?</h3>
-      <p>Non. Le boîtier n'y est pour rien, le jeton vient d'un serveur. VAG Scope n'a pas la permission d'aller sur internet, elle ne peut pas le demander. Si le codage d'une voiture récente est votre priorité, il faut passer par un service en ligne. Pour le reste, une <a href="/fr/vag-scope/guides/vag-diagnostics-without-subscription/">appli sans abonnement</a> suffit.</p>
-      <h3 id="faut-il-le-sfd-pour-lire-ou-effacer-des-defauts">Faut-il le SFD pour lire ou effacer des défauts ?</h3>
-      <p>Pour lire, non. L'effacement passe en général aussi, et l'appli affiche la réponse si un calculateur refuse.</p>
-      <h3 id="le-sfd2-c-est-different">Le SFD2, c'est différent ?</h3>
-      <p>Même principe, en plus strict, sur les voitures les plus récentes.</p>
+      <h3 id="un-elm327-peut-il-contourner-le-sfd-tout-seul">Un ELM327 peut-il contourner le SFD tout seul ?</h3>
+      <p>Non. Aucun adaptateur Bluetooth ne génère de jeton signé constructeur. VAG Scope permet de récupérer le challenge et d'appliquer un jeton SFD1 signé hors ligne, sans jamais connecter l'appli à internet.</p>
+      <h3 id="faut-il-un-jeton-sfd-pour-lire-les-defauts-ou-verifier-le-kilometrage">Faut-il un jeton SFD pour lire les défauts ou vérifier le kilométrage ?</h3>
+      <p>Non. La lecture des défauts, des freeze-frames, des mesures live et les contrôles kilométrage / VIN passent 100 % hors ligne sans jeton.</p>
+      <h3 id="quelle-difference-entre-sfd1-et-sfd2-dans-vag-scope">Quelle différence entre SFD1 et SFD2 dans VAG Scope ?</h3>
+      <p>SFD1 déverrouille un calculateur pour une fenêtre de temps ou de distance et fonctionne hors ligne dans VAG Scope avec un jeton signé externe (y compris la désactivation du filtre passerelle sur les 2024+ capot ouvert). Les lignes marquées <code>[SFD2]</code> demandent une signature constructeur en ligne à chaque écriture et ne sont pas déverrouillables hors ligne.</p>
       <h2>Les voitures de ce guide</h2>
       <p class="peer-links"><a href="/fr/vag-scope/models/vw-golf-8/">Volkswagen Golf 8 (depuis 2020)</a> · <a href="/fr/vag-scope/models/audi-a3-8y/">Audi A3 8Y (depuis 2020)</a> · <a href="/fr/vag-scope/models/skoda-octavia-4/">Škoda Octavia 4 (depuis 2020)</a> · <a href="/fr/vag-scope/models/seat-leon-4/">Seat Leon 4 &amp; Cupra (depuis 2020)</a> · <a href="/fr/vag-scope/models/vw-id3/">Volkswagen ID.3 (depuis 2020)</a> · <a href="/fr/vag-scope/models/vw-id4/">Volkswagen ID.4 (depuis 2021)</a> · <a href="/fr/vag-scope/models/audi-a6-c8/">Audi A6 C8 (depuis 2018)</a></p>
       <section class="related-guides" aria-labelledby="related-h">

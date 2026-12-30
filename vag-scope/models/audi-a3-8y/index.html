@@ -19,7 +19,7 @@
   <link rel="alternate" hreflang="fr" href="https://mtmagicapps.github.io/fr/vag-scope/models/audi-a3-8y/">
   <link rel="alternate" hreflang="x-default" href="https://mtmagicapps.github.io/vag-scope/models/audi-a3-8y/">
   <meta property="og:type" content="article">
-  <meta property="article:modified_time" content="2026-12-15">
+  <meta property="article:modified_time" content="2026-12-30">
   <meta property="og:site_name" content="mtmagicapps">
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://mtmagicapps.github.io/vag-scope/models/audi-a3-8y/">
@@ -30,7 +30,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VAG Scope: check a used VW, Audi, Seat or Škoda before you buy">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Audi A3 (8Y) (2020-)","description":"Audi A3 and S3 8Y (2020 on) diagnostics from a phone: 11 and 29-bit UDS scan, faults, live data, mileage and VIN checks, and the SFD limit.","inLanguage":"en","datePublished":"2026-12-15","dateModified":"2026-12-15","url":"https://mtmagicapps.github.io/vag-scope/models/audi-a3-8y/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"Car","name":"Audi A3 (8Y)","brand":{"@type":"Brand","name":"Audi"},"vehicleModelDate":"2020-"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Audi A3 (8Y) (2020-)","description":"Audi A3 and S3 8Y (2020 on) diagnostics from a phone: 11 and 29-bit UDS scan, faults, live data, mileage and VIN checks, and the SFD limit.","inLanguage":"en","datePublished":"2026-12-30","dateModified":"2026-12-30","url":"https://mtmagicapps.github.io/vag-scope/models/audi-a3-8y/","image":"https://mtmagicapps.github.io/assets/img/og-vag-scope-en.jpg","author":{"@type":"Organization","name":"mtmagicapps","url":"https://mtmagicapps.github.io/"},"publisher":{"@type":"Organization","name":"mtmagicapps","logo":{"@type":"ImageObject","url":"https://mtmagicapps.github.io/favicon.svg"}},"about":[{"@type":"SoftwareApplication","name":"VAG Scope","url":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"Car","name":"Audi A3 (8Y)","brand":{"@type":"Brand","name":"Audi"},"vehicleModelDate":"2020-"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"VAG Scope","item":"https://mtmagicapps.github.io/vag-scope/"},{"@type":"ListItem","position":2,"name":"Compatible models","item":"https://mtmagicapps.github.io/vag-scope/models/"},{"@type":"ListItem","position":3,"name":"Audi A3 (8Y) (2020-)","item":"https://mtmagicapps.github.io/vag-scope/models/audi-a3-8y/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I code an Audi A3 8Y with an ELM327?","acceptedAnswer":{"@type":"Answer","text":"Only modules that are not protected. The adapter is not the limit, the SFD token is."}},{"@type":"Question","name":"Does reading also need SFD?","acceptedAnswer":{"@type":"Answer","text":"No. Faults, live data, identification and coding can be read without it."}},{"@type":"Question","name":"Does it time a 0-100 on an S3 8Y?","acceptedAnswer":{"@type":"Answer","text":"Yes, the Performance hub reads speed from the car and the phone sensors."}},{"@type":"Question","name":"Is it the same as a Golf 8?","acceptedAnswer":{"@type":"Answer","text":"Same platform family and the same limits, with Audi units of its own."}}]}</script>
   <!-- /build:head -->
@@ -62,7 +62,7 @@
     <article class="wrap doc model-page">
       <p class="doc-back"><a href="/vag-scope/models/">← All compatible models</a></p>
       <h1>Audi A3 8Y OBD diagnostics (8Y1 / 8YA, 2020 on)</h1>
-      <p class="guide-meta">Updated <time datetime="2026-12-15">15 December 2026</time></p>
+      <p class="guide-meta">Updated <time datetime="2026-12-30">30 December 2026</time></p>
       <p class="answer">Yes, VAG Scope covers the Audi A3 8Y (2020 on) by protocol. Scan, faults, live data, mileage and VIN checks work offline on 11 and 29-bit UDS. Coding a protected module needs an online SFD unlock, which the app does not do.</p>
       <h2>Audi A3 8Y: protocol and specifications</h2>
       <div class="table-wrap"><table>
@@ -74,7 +74,7 @@
           <tr><td data-label="Item">Platform</td><td data-label="Detail">MQB-evo</td></tr>
           <tr><td data-label="Item">Protocol</td><td data-label="Detail">11-bit &amp; 29-bit CAN UDS</td></tr>
           <tr><td data-label="Item">Verification status</td><td data-label="Detail">Protocol supported (testers welcome)</td></tr>
-          <tr><td data-label="Item">SFD write protection</td><td data-label="Detail">SFD on selected 2020+ modules (offline read/scan works; online SFD write unlock not supported)</td></tr>
+          <tr><td data-label="Item">SFD write protection</td><td data-label="Detail">SFD on selected 2020+ modules (offline read/scan works; offline SFD1 external-token unlock &amp; Gateway filter deactivation supported; no automatic online token generation or [SFD2] per-write)</td></tr>
           <tr><td data-label="Item">Recommended adapter</td><td data-label="Detail">Open Bluetooth ELM327 (vLinker MC+ or vGate iCar Pro 2S; Classic or BLE on Android, BLE on iPhone)</td></tr>
         </tbody>
       </table></div>
@@ -96,7 +96,7 @@
         <li>Full control-unit scan, advanced identification and fault clearing with automatic backup and confirmation.</li>
         <li>Searchable live data (measuring blocks / UDS DIDs), 60-second charts, CSV logging and Android Auto dashboards.</li>
         <li>Performance Hub: 0-500 km/h timing (100 Hz OBD + phone IMU fusion), virtual dyno, JPG cards and signed PDF run sheets, without GPS.</li>
-        <li>Coding and adaptations: offline writes work on non-SFD modules; online SFD unlock for protected 2020+ modules is not supported because the app has no network permission.</li>
+        <li>Coding, adaptations and SFD: direct offline writes on unprotected modules, plus offline SFD1 external-token unlock (Base64/Hex), re-lock controls and Gateway diagnostic filter deactivation (hood open). Automatic online token generation and [SFD2] per-write items are not supported.</li>
       </ul>
       <h2>Audi A3 8Y: frequently asked questions</h2>
       <div class="faq-list">
@@ -112,7 +112,7 @@
       <h2>Helpful guides for this car</h2>
       <ul>
         <li><a href="/vag-scope/guides/used-audi-a3-a4-a6-buying-checklist-obd/">Used Audi A3, A4 and A6: the OBD checks worth doing first</a></li>
-        <li><a href="/vag-scope/guides/sfd-protection-vw-audi-2020-plus/">SFD on 2020+ VW, Audi, Seat and Škoda cars: what works offline</a></li>
+        <li><a href="/vag-scope/guides/sfd-protection-vw-audi-2020-plus/">SFD &amp; SFD2 on 2020+ VW, Audi, Seat and Škoda: offline unlock &amp; limits</a></li>
         <li><a href="/vag-scope/guides/used-car-mileage-check/">Clocked car? How to check the mileage of a used VW or Audi</a></li>
         <li><a href="/vag-scope/guides/vin-check/">Where to find the VIN on a VW, Audi, Seat or Škoda, and how to check it</a></li>
         <li><a href="/vag-scope/guides/read-vag-fault-codes-freeze-frames/">Reading VW and Audi fault codes with freeze frames</a></li>

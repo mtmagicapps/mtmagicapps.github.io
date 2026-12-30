@@ -59,9 +59,22 @@
       <p class="doc-back"><a href="./" data-i18n="priv_back">← Back to VAG Scope</a></p>
       <div id="doc-body"><!-- build:md -->
 <h1>Changelog</h1>
+<h2>1.0.5</h2>
+<ul>
+<li>Offline SFD protection screen (Tier-1): request a one-time SFD1 unlock challenge, submit an externally signed Base64/Hex token, view live unlock timer, protected item badges (<code>[SFD]</code> / <code>[SFD2]</code>) and audit log, re-lock a single unit or broadcast vehicle-wide re-lock, and temporarily deactivate the Gateway (<code>19</code>) diagnostic filter once unlocked with the hood open (with full Demo ID.4 SFD walkthrough)</li>
+<li>Free numeric entry for adaptation, basic settings and output tests</li>
+<li><code>Retry</code>, <code>Check logs</code> and <code>Report to developer (.zip)</code> actions on error cards</li>
+<li>Google Play In-App Review prompt on calm return to Home after real-car sessions</li>
+<li>TP 2.0 keep-alive ACK deadlock fix on simultaneous ECU <code>A3</code> / pending frames (e.g. 5F adaptation save) and routine busy NRC retries</li>
+</ul>
+<h2>1.0.4</h2>
+<ul>
+<li>Extensive CAN and K-line protocol parity fixes across TP 2.0, UDS, KWP1281, KWP2000 K-line, gateway mileage fallback, fault decoding and write reliability</li>
+<li>UX polish across home chrome, dashboards, search, disclaimer CTA and Performance Hub</li>
+</ul>
 <h2>1.0.3</h2>
 <ul>
-<li>Experimental Bluetooth KWP2000 K-line and KWP1281 protocol support (vGate Bluetooth adapters only)</li>
+<li>Bluetooth KWP2000 K-line (good ELM327/vGate adapters) and experimental KWP1281 (vGate MIC3X2X vLinker FS BT / MS BT) protocol support, with automatic Airbag 15 skip on 1J/9C chassis</li>
 <li>Golf 4 1.8T K-line demo car</li>
 <li>Offline Dashboards access and &quot;Forget the last car&quot; option in Settings</li>
 <li>CAN, UDS live-data picker/ROD parsing, KWP2000 MVB &gt; 127 upper-bank mapping, and mileage timer fixes</li>

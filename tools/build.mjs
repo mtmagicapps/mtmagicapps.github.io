@@ -351,7 +351,7 @@ const MODEL_UI = {
     cols: ['Model', 'Years', 'Platform', 'Protocol', 'SFD / Status'],
     proto: { kline: 'K-Line (KWP2000 / KWP1281)', tp20: 'CAN TP 2.0', mixed: 'Mixed TP 2.0 + 11-bit UDS', uds11: '11-bit CAN UDS', uds29: '11-bit & 29-bit CAN UDS' },
     status: { real_car: 'Tested on real car + demo', demo: 'Built-in demo car + protocol support', protocol: 'Protocol supported (testers welcome)' },
-    sfdYes: 'SFD on selected 2020+ modules (offline read/scan works; online SFD write unlock not supported)',
+    sfdYes: 'SFD on selected 2020+ modules (offline read/scan works; offline SFD1 external-token unlock & Gateway filter deactivation supported; no automatic online token generation or [SFD2] per-write)',
     sfdNo: 'No SFD write lock (offline reading and coding supported)',
     sfdShortYes: 'Read/scan offline · SFD write lock',
     sfdShortNo: 'Full offline read & coding',
@@ -364,13 +364,13 @@ const MODEL_UI = {
       ['2004-2010', 'CAN TP 2.0', 'PQ35 (Golf 5, A3 8P), C6 (4F)', 'Full offline scan, measuring blocks, coding, adaptations, mileage/VIN checks and Performance Hub.'],
       ['2009-2014', 'Mixed TP 2.0 + 11-bit UDS', 'Golf 6, Passat B7, A1 8X, T5.1', 'Automatic unit-by-unit protocol switching across both old and new modules.'],
       ['2012-2020', '11-bit CAN UDS', 'MQB (Golf 7, A3 8V, Leon 5F), MLB / B9', 'Full offline scan, rich multi-unit mileage/VIN checks, live data, coding and Performance Hub with no SFD lock.'],
-      ['2020+', '11-bit & 29-bit CAN UDS (4-hex)', 'MQB-evo (Golf 8, Formentor), MEB (ID.4, Enyaq)', 'Offline scan, 29-bit EV/hybrid modules, live data, health/mileage/VIN checks and Performance Hub. Online SFD write unlock is not supported.'],
+      ['2020+', '11-bit & 29-bit CAN UDS (4-hex)', 'MQB-evo (Golf 8, Formentor), MEB (ID.4, Enyaq)', 'Offline scan, 29-bit EV/hybrid modules, live data, health/mileage/VIN checks, Performance Hub, plus offline SFD1 external-token unlock & Gateway filter deactivation (no automatic online tokens or [SFD2] per-write).'],
     ],
     hubFaqH: 'Common compatibility questions',
     hubFaqs: [
       { q: 'My exact VW, Audi, Seat, Škoda or Cupra model is not in the table. Will it still work?', a: 'Yes, if it uses K-line (KWP2000, or experimental KWP1281 with a vGate MIC3X2X adapter), CAN TP 2.0 (roughly 2004-2010) or UDS on 11-bit or 29-bit CAN ids (roughly 2012 onwards). You can also preview the five built-in demo cars (Audi RS6 C6, Audi S3 8V, Audi A1 8X, VW ID.4 GTX, VW Golf 4 1.8T) straight from the home screen before buying an adapter.' },
       { q: 'Does VAG Scope work on pre-2004 K-line cars like a Golf 4 or Audi A4 B6?', a: 'Yes (experimental from 1.0.3). KWP2000 over K-line works with good ELM327/vGate Bluetooth adapters, while legacy KWP1281 modules require a vGate MIC3X2X Bluetooth adapter (vLinker FS BT or MS BT). On 1J (Golf 4/Bora) and 9C (New Beetle), Airbag 15 is automatically skipped during scans to protect sensitive 6Q0-909-605-A controllers.' },
-      { q: 'What does SFD protection change on 2020+ MQB-evo and MEB cars?', a: 'SFD/SFD2 requires an online server-signed token to unlock protected write commands. Because VAG Scope has zero network permission by design, it works 100% offline for scanning, fault codes, live data, mileage/VIN checks and Performance Hub, and deliberately does not perform online SFD unlocks.' },
+      { q: 'What does SFD protection change on 2020+ MQB-evo and MEB cars?', a: 'SFD/SFD2 requires a manufacturer-signed token to unlock protected writes. VAG Scope has zero network permission by design: reading, scanning, live data, mileage/VIN checks and Performance Hub work 100% offline without a token, and since 1.0.5 you can also request an SFD1 challenge, submit an externally signed Base64/Hex token offline, re-lock units, and deactivate the Gateway diagnostic filter on MY 2024+ cars (hood open). Automatic online token generation and [SFD2] per-write items are not supported.' },
       { q: 'Which adapter works on Android vs iPhone?', a: 'For CAN TP 2.0, UDS and KWP2000 K-line on Android, Classic Bluetooth and BLE ELM327 adapters both work (built and tested with vLinker MC+ and vGate iCar Pro 2S); experimental KWP1281 requires a vGate MIC3X2X Bluetooth adapter (vLinker FS BT / MS BT). The upcoming iPhone version requires a BLE adapter.' },
     ],
     specCols: ['Item', 'Detail'],
@@ -381,7 +381,7 @@ const MODEL_UI = {
     peersH: 'Other models from',
     guidesH: 'Helpful guides for this car',
     faultsH: 'Common OBD fault codes on this car',
-    updated: '2026-12-15',
+    updated: '2026-12-30',
   },
   fr: {
     hub: 'Modèles compatibles', all: '← Tous les modèles compatibles',
@@ -398,7 +398,7 @@ const MODEL_UI = {
     cols: ['Modèle', 'Années', 'Plateforme', 'Protocole', 'SFD / Statut'],
     proto: { kline: 'K-line (KWP2000 / KWP1281)', tp20: 'CAN TP 2.0', mixed: 'Mixte TP 2.0 + UDS 11 bits', uds11: 'UDS CAN 11 bits', uds29: 'UDS CAN 11 et 29 bits' },
     status: { real_car: 'Testée sur vraie voiture + démo', demo: 'Voiture de démo intégrée + protocole', protocol: 'Prise en charge par protocole' },
-    sfdYes: 'Protection SFD sur certains modules 2020+ (lecture/scan hors ligne OK ; pas de déverrouillage SFD en ligne)',
+    sfdYes: 'Protection SFD sur certains modules 2020+ (lecture/scan hors ligne OK ; déverrouillage SFD1 par jeton externe et filtre passerelle gérés ; pas de jeton auto en ligne ni écriture [SFD2])',
     sfdNo: 'Pas de verrouillage SFD (lecture et codage hors ligne)',
     sfdShortYes: 'Lecture/scan hors ligne · SFD en écriture',
     sfdShortNo: 'Lecture et codage hors ligne',
@@ -411,13 +411,13 @@ const MODEL_UI = {
       ['2004-2010', 'CAN TP 2.0', 'PQ35 (Golf 5, A3 8P), C6 (4F)', 'Scan complet hors ligne, blocs de mesures, codage, adaptations, contrôles kilométrage/VIN et Hub performance.'],
       ['2009-2014', 'Mixte TP 2.0 + UDS 11 bits', 'Golf 6, Passat B7, A1 8X, T5.1', 'Bascule automatique calculateur par calculateur entre les deux protocoles.'],
       ['2012-2020', 'UDS CAN 11 bits', 'MQB (Golf 7, A3 8V, Leon 5F), MLB / B9', 'Scan complet hors ligne, nombreux relevés kilométrage/VIN, mesures en direct, codage et Hub performance, sans verrou SFD.'],
-      ['2020+', 'UDS CAN 11 et 29 bits (4 hexa)', 'MQB-evo (Golf 8, Formentor), MEB (ID.4, Enyaq)', 'Scan hors ligne, modules électriques/hybrides 29 bits, mesures en direct, bilans santé/kilométrage/VIN et Hub performance. Pas de déverrouillage SFD en ligne.'],
+      ['2020+', 'UDS CAN 11 et 29 bits (4 hexa)', 'MQB-evo (Golf 8, Formentor), MEB (ID.4, Enyaq)', 'Scan hors ligne, modules électriques/hybrides 29 bits, mesures en direct, bilans santé/kilométrage/VIN, Hub performance, plus déverrouillage SFD1 par jeton externe et filtre passerelle (pas de jeton en ligne ni [SFD2]).'],
     ],
     hubFaqH: 'Questions fréquentes sur la compatibilité',
     hubFaqs: [
       { q: 'Mon modèle VW, Audi, Seat, Škoda ou Cupra n’est pas dans le tableau, est-il compatible ?', a: 'Oui s’il utilise la K-line (KWP2000, ou KWP1281 expérimental avec adaptateur vGate MIC3X2X), CAN TP 2.0 (environ 2004-2010) ou UDS sur CAN 11 ou 29 bits (environ 2012 et après). Vous pouvez aussi tester les cinq voitures de démonstration intégrées (Audi RS6 C6, Audi S3 8V, Audi A1 8X, VW ID.4 GTX, VW Golf 4 1.8T) dès l’écran d’accueil.' },
       { q: 'VAG Scope fonctionne-t-elle sur une voiture d’avant 2004 en K-line (Golf 4, A4 B6) ?', a: 'Oui (support expérimental dès la 1.0.3). Le KWP2000 en K-line fonctionne avec un bon ELM327/vGate Bluetooth ; les calculateurs KWP1281 nécessitent un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT ou MS BT). Sur 1J (Golf 4/Bora) et 9C (New Beetle), l’airbag 15 est ignoré automatiquement lors du scan pour protéger les boîtiers 6Q0-909-605-A sensibles.' },
-      { q: 'Que change la protection SFD sur les modèles 2020+ (MQB-evo et MEB) ?', a: 'SFD/SFD2 impose un jeton signé par les serveurs du constructeur pour débloquer certaines écritures. Comme VAG Scope n’a aucune permission réseau par conception, la lecture, le scan, le bilan de santé, le kilométrage, le VIN et le Hub performance fonctionnent 100 % hors ligne, sans déverrouillage SFD en ligne.' },
+      { q: 'Que change la protection SFD sur les modèles 2020+ (MQB-evo et MEB) ?', a: 'SFD/SFD2 exige un jeton signé constructeur pour débloquer certaines écritures. Sans aucune permission réseau, VAG Scope lit, scanne et vérifie kilométrage/VIN 100 % hors ligne sans jeton, et gère dès la 1.0.5 le déverrouillage SFD1 hors ligne par jeton externe (Base64/Hex), le reverrouillage et le filtre passerelle (capot ouvert). La génération auto en ligne et les écritures [SFD2] ne sont pas gérées.' },
       { q: 'Quel adaptateur faut-il sur Android et sur iPhone ?', a: 'Pour CAN TP 2.0, UDS et KWP2000 K-line sur Android, Bluetooth classique et BLE fonctionnent (testée avec vLinker MC+ et vGate iCar Pro 2S) ; le KWP1281 expérimental demande un adaptateur Bluetooth vGate MIC3X2X (vLinker FS BT / MS BT). La future version iPhone demandera impérativement le BLE.' },
     ],
     specCols: ['Élément', 'Détail'],
@@ -428,7 +428,7 @@ const MODEL_UI = {
     peersH: 'Autres modèles',
     guidesH: 'Guides utiles pour cette voiture',
     faultsH: 'Codes défaut fréquents sur ce modèle',
-    updated: '2026-12-15',
+    updated: '2026-12-30',
   },
   de: {
     hub: 'Kompatible Modelle', all: '← Alle kompatiblen Modelle',
@@ -445,7 +445,7 @@ const MODEL_UI = {
     cols: ['Modell', 'Baujahre', 'Plattform', 'Protokoll', 'SFD / Umfang'],
     proto: { kline: 'K-Leitung (KWP2000 / KWP1281)', tp20: 'CAN TP 2.0', mixed: 'Mischverbau TP 2.0 + 11-Bit-UDS', uds11: '11-Bit-CAN-UDS', uds29: '11- & 29-Bit-CAN-UDS' },
     status: { real_car: 'Am echten Fahrzeug getestet + Demo', demo: 'Integriertes Demofahrzeug + Protokoll', protocol: 'Protokoll unterstützt' },
-    sfdYes: 'SFD auf ausgewählten Modulen ab ca. 2020 (Lesen/Scan offline möglich; keine Online-SFD-Schreibfreischaltung)',
+    sfdYes: 'SFD auf ausgewählten Modulen ab ca. 2020 (Lesen/Scan offline; Offline-SFD1-Freischaltung per externem Token & Gateway-Filter unterstützt; keine automatische Online-Token-Erzeugung oder [SFD2])',
     sfdNo: 'Kein SFD-Schreibschutz (Lesen und Codieren komplett offline)',
     sfdShortYes: 'Lesen/Scan offline · SFD-Schreibschutz',
     sfdShortNo: 'Lesen & Codieren komplett offline',
@@ -458,16 +458,16 @@ const MODEL_UI = {
       ['2004-2010', 'CAN TP 2.0', 'PQ35 (Golf 5, A3 8P), C6 (4F)', 'Komplettscan offline, Messwertblöcke, Codierung, Anpassung, Kilometerstand-/FIN-Check und Performance-Hub.'],
       ['2009-2014', 'Mischverbau TP 2.0 + 11-Bit-UDS', 'Golf 6, Passat B7, A1 8X, T5.2', 'Automatische Protokollwahl Steuergerät für Steuergerät.'],
       ['2012-2020', '11-Bit-CAN-UDS', 'MQB (Golf 7, A3 8V, Leon 5F), MLB / B9', 'Komplettscan offline, breiter Kilometerstand-/FIN-Abgleich, Live-Daten, Codierung und Performance-Hub ohne SFD-Sperre.'],
-      ['ab 2020', '11- & 29-Bit-CAN-UDS (4-Hex)', 'MQB-evo (Golf 8, Formentor), MEB (ID.4, Enyaq)', 'Offline-Scan inkl. 29-Bit-Hochvoltmodule, Live-Daten, Fahrzeugcheck und Performance-Hub. Keine Online-SFD-Schreibfreischaltung.'],
+      ['ab 2020', '11- & 29-Bit-CAN-UDS (4-Hex)', 'MQB-evo (Golf 8, Formentor), MEB (ID.4, Enyaq)', 'Offline-Scan inkl. 29-Bit-Hochvoltmodule, Live-Daten, Fahrzeugcheck, Performance-Hub sowie Offline-SFD1-Freischaltung per externem Token & Gateway-Filter (keine Online-Tokens / [SFD2]).'],
     ],
     hubFaqH: 'Häufige Fragen zur Fahrzeugkompatibilität',
     hubFaqs: [
       { q: 'Mein genaues Modell steht nicht in der Liste - funktioniert es trotzdem?', a: 'Ja, sofern es K-Leitung (KWP2000 oder experimentelles KWP1281 mit vGate-MIC3X2X-Adapter), CAN TP 2.0 (ca. 2004-2010) oder UDS über 11- bzw. 29-Bit-CAN (ab ca. 2012) nutzt. Auf dem Startbildschirm können Sie fünf komplette Demofahrzeuge (Audi RS6 C6, Audi S3 8V, Audi A1 8X, VW ID.4 GTX, VW Golf 4 1.8T) ohne Adapter ausprobieren.' },
       { q: 'Funktioniert VAG Scope bei Fahrzeugen vor 2004 mit K-Leitung (Golf 4, Audi A4 B6)?', a: 'Ja (experimentell ab 1.0.3). KWP2000 über K-Leitung läuft mit guten ELM327/vGate-Bluetooth-Adaptern; ältere KWP1281-Steuergeräte erfordern einen vGate-MIC3X2X-Bluetooth-Adapter (vLinker FS BT oder MS BT). Bei 1J (Golf 4/Bora) und 9C (New Beetle) wird Airbag 15 beim Scan automatisch übersprungen.' },
-      { q: 'Was bedeutet SFD bei Fahrzeugen ab Baujahr 2020 (Golf 8, Octavia NX, ID.3/ID.4)?', a: 'SFD verlangt für geschützte Schreibzugriffe ein Online-Token vom Herstellerserver. Da VAG Scope bewusst keinerlei Internet-Berechtigung besitzt, laufen Komplettscan, Fehlerspeicher, Live-Daten, Kilometerstand-/FIN-Check und Performance-Hub zu 100 % offline, ohne Online-SFD-Schreibfreischaltung.' },
+      { q: 'Was bedeutet SFD bei Fahrzeugen ab Baujahr 2020 (Golf 8, Octavia NX, ID.3/ID.4)?', a: 'SFD/SFD2 verlangt für geschützte Schreibzugriffe ein signiertes Hersteller-Token. VAG Scope arbeitet ohne Internet-Berechtigung: Scan, Fehlerspeicher, Live-Daten, Kilometerstand-/FIN-Check und Performance-Hub laufen komplett offline ohne Token; ab 1.0.5 unterstützt die App zudem Offline-SFD1-Freischaltung per extern signiertem Base64/Hex-Token, Wiederverriegelung und Deaktivierung des Gateway-Diagnosefilters (Motorhaube offen). Automatische Online-Tokens und [SFD2]-Einzelschreibfreigaben werden nicht unterstützt.' },
       { q: 'Welcher Adapter passt für Android und iPhone?', a: 'Für CAN TP 2.0, UDS und KWP2000 K-Leitung unter Android funktionieren Classic und BLE (getestet mit vLinker MC+ und vGate iCar Pro 2S); experimentelles KWP1281 erfordert einen vGate-MIC3X2X-Adapter (vLinker FS BT / MS BT). Die kommende iPhone-Version benötigt zwingend BLE.' },
     ],
-    updated: '2026-12-15',
+    updated: '2026-12-30',
   },
 };
 
@@ -799,7 +799,7 @@ ${ctaBlock(badges)}
       isKline
         ? 'Codage court à 5 chiffres (Soft Coding), Login-11, adaptations, réglages de base, tests actionneurs séquentiels et remise à zéro d’entretien (sauvegarde et relecture automatiques).'
         : m.sfd
-          ? 'Écriture et codage : possibles hors ligne sur les calculateurs non verrouillés SFD ; le déverrouillage SFD en ligne n’est pas géré (aucune permission réseau).'
+          ? 'Écriture, codage et SFD : écriture directe sur modules non verrouillés ; déverrouillage SFD1 hors ligne par jeton signé externe (Base64/Hex), reverrouillage et désactivation du filtre passerelle (capot ouvert) gérés. Pas de génération auto en ligne ni d’écriture [SFD2].'
           : 'Codage, codage long, liste d’installation passerelle, adaptations, réglages de base, tests actionneurs et remise à zéro d’entretien (sauvegarde et relecture automatiques).',
     ] : [
       'Pre-purchase health check: fault codes, cross-module mileage comparison and VIN check in one signed PDF report.',
@@ -813,7 +813,7 @@ ${ctaBlock(badges)}
       isKline
         ? '5-digit Soft Coding, Login-11, adaptations, basic settings, sequential output tests and service reset with automatic backup and read-back.'
         : m.sfd
-          ? 'Coding and adaptations: offline writes work on non-SFD modules; online SFD unlock for protected 2020+ modules is not supported because the app has no network permission.'
+          ? 'Coding, adaptations and SFD: direct offline writes on unprotected modules, plus offline SFD1 external-token unlock (Base64/Hex), re-lock controls and Gateway diagnostic filter deactivation (hood open). Automatic online token generation and [SFD2] per-write items are not supported.'
           : 'Coding, long coding, gateway installation list, adaptations, basic settings, output tests and service reset with automatic backup and read-back.',
     ];
     const platformPeers = MODEL_PAGES.filter((x) => x.platform === m.platform && x.slug !== m.slug).slice(0, 8);
